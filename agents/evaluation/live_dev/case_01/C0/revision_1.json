@@ -1,0 +1,66 @@
+{
+  "basic": {
+    "name": "虚构候选人1",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "后端开发｜Python / FastAPI",
+    "summary": "计算机科学硕士，掌握 Python 与 FastAPI，具备检索服务项目经验，参与检索接口开发与功能测试。",
+    "headline_evidence_ids": [
+      "profile:skills"
+    ],
+    "summary_evidence_ids": [
+      "profile:education",
+      "profile:skills",
+      "profile:b_0"
+    ],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "e6js9yd",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_0",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_0",
+          "text": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试。",
+          "evidence_ids": [
+            "profile:b_0"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Python",
+        "FastAPI"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "FastAPI"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

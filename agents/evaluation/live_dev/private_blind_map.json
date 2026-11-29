@@ -1,0 +1,170 @@
+[
+  {
+    "blind_id": "8718ff116c36a76e98f6",
+    "case_id": "case_01",
+    "arm": "A",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "8718ff116c36a76e98f6",
+    "case_id": "case_01",
+    "arm": "A",
+    "phase": "final"
+  },
+  {
+    "blind_id": "8718ff116c36a76e98f6",
+    "case_id": "case_01",
+    "arm": "B",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "b42601704aea69fcdaf9",
+    "case_id": "case_01",
+    "arm": "B",
+    "phase": "final"
+  },
+  {
+    "blind_id": "c49b591fcae823347731",
+    "case_id": "case_01",
+    "arm": "C",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "8cc587b76afe7884c079",
+    "case_id": "case_01",
+    "arm": "C0",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "c100551a597620fe0f50",
+    "case_id": "case_01",
+    "arm": "C0",
+    "phase": "final"
+  },
+  {
+    "blind_id": "479cfbdb68a22da18fc4",
+    "case_id": "case_02",
+    "arm": "A",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "479cfbdb68a22da18fc4",
+    "case_id": "case_02",
+    "arm": "A",
+    "phase": "final"
+  },
+  {
+    "blind_id": "af1323983c9a641e4138",
+    "case_id": "case_02",
+    "arm": "B",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "4e1caf274afa345c7956",
+    "case_id": "case_02",
+    "arm": "B",
+    "phase": "final"
+  },
+  {
+    "blind_id": "64f5f18ac1319b18ffeb",
+    "case_id": "case_02",
+    "arm": "C",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "efdfc2685b6ae4ee6e27",
+    "case_id": "case_02",
+    "arm": "C0",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "d827a4836011722a632f",
+    "case_id": "case_02",
+    "arm": "C0",
+    "phase": "final"
+  },
+  {
+    "blind_id": "c35771789523c191588c",
+    "case_id": "case_03",
+    "arm": "A",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "c35771789523c191588c",
+    "case_id": "case_03",
+    "arm": "A",
+    "phase": "final"
+  },
+  {
+    "blind_id": "7e6c4ed674dcc91190fe",
+    "case_id": "case_03",
+    "arm": "B",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "9d3c1b33aa1514b0e55a",
+    "case_id": "case_03",
+    "arm": "B",
+    "phase": "final"
+  },
+  {
+    "blind_id": "5dab5086997263359ad1",
+    "case_id": "case_03",
+    "arm": "C",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "253fd8abcbe3dbb0ce96",
+    "case_id": "case_03",
+    "arm": "C0",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "304edf66667629a34218",
+    "case_id": "case_03",
+    "arm": "C0",
+    "phase": "final"
+  },
+  {
+    "blind_id": "ec06915cc8076816b533",
+    "case_id": "case_04",
+    "arm": "A",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "ec06915cc8076816b533",
+    "case_id": "case_04",
+    "arm": "A",
+    "phase": "final"
+  },
+  {
+    "blind_id": "ec06915cc8076816b533",
+    "case_id": "case_04",
+    "arm": "B",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "8d37d596995a0e277ce4",
+    "case_id": "case_04",
+    "arm": "B",
+    "phase": "final"
+  },
+  {
+    "blind_id": "da1cab4c6b4e0205f736",
+    "case_id": "case_04",
+    "arm": "C",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "2177d5b0ff56c2c93db3",
+    "case_id": "case_04",
+    "arm": "C0",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "c6e385562d89c19279ef",
+    "case_id": "case_04",
+    "arm": "C0",
+    "phase": "final"
+  }
+]

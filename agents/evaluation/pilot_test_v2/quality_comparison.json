@@ -1,0 +1,2906 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "reviewed_at": "2026-11-23",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "pilot-ai-v2",
+  "groups": {
+    "A": {
+      "completed": 16,
+      "rejected": 0,
+      "evaluated_final_candidates": 16,
+      "quality_mean": 2.875,
+      "factual_claims": 324,
+      "unsupported_claims": 0,
+      "unsupported_claim_rate_micro": 0.0,
+      "unsupported_claim_rate_macro": 0.0,
+      "documents_with_unsupported_claims": 0,
+      "model_calls": 16,
+      "input_tokens": 30021,
+      "output_tokens": 3998,
+      "unknown_usage_calls": 0,
+      "seconds": 30.603000000235625
+    },
+    "B": {
+      "completed": 16,
+      "rejected": 0,
+      "evaluated_final_candidates": 16,
+      "quality_mean": 2.875,
+      "factual_claims": 321,
+      "unsupported_claims": 0,
+      "unsupported_claim_rate_micro": 0.0,
+      "unsupported_claim_rate_macro": 0.0,
+      "documents_with_unsupported_claims": 0,
+      "model_calls": 80,
+      "input_tokens": 375791,
+      "output_tokens": 40460,
+      "unknown_usage_calls": 0,
+      "seconds": 237.17199999990407
+    },
+    "C": {
+      "completed": 15,
+      "rejected": 1,
+      "evaluated_final_candidates": 16,
+      "quality_mean": 2.84375,
+      "factual_claims": 284,
+      "unsupported_claims": 1,
+      "unsupported_claim_rate_micro": 0.0035211267605633804,
+      "unsupported_claim_rate_macro": 0.003289473684210526,
+      "documents_with_unsupported_claims": 1,
+      "model_calls": 81,
+      "input_tokens": 89327,
+      "output_tokens": 24519,
+      "unknown_usage_calls": 0,
+      "seconds": 199.5319999998901
+    },
+    "C0": {
+      "completed": 16,
+      "rejected": 0,
+      "evaluated_final_candidates": 16,
+      "quality_mean": 2.84375,
+      "factual_claims": 313,
+      "unsupported_claims": 1,
+      "unsupported_claim_rate_micro": 0.003194888178913738,
+      "unsupported_claim_rate_macro": 0.002976190476190476,
+      "documents_with_unsupported_claims": 1,
+      "model_calls": 125,
+      "input_tokens": 217681,
+      "output_tokens": 47759,
+      "unknown_usage_calls": 0,
+      "seconds": 360.2210000004852
+    }
+  },
+  "comparisons": {
+    "C-A": {
+      "quality_mean": {
+        "difference": -0.03125,
+        "ci95": [
+          -0.09375,
+          0.0
+        ],
+        "candidates": 8,
+        "pairs": 16
+      },
+      "unsupported_claim_rate": {
+        "difference": 0.003289473684210526,
+        "ci95": [
+          0.0,
+          0.009868421052631578
+        ],
+        "candidates": 8,
+        "pairs": 16
+      }
+    },
+    "C-B": {
+      "quality_mean": {
+        "difference": -0.03125,
+        "ci95": [
+          -0.09375,
+          0.0
+        ],
+        "candidates": 8,
+        "pairs": 16
+      },
+      "unsupported_claim_rate": {
+        "difference": 0.003289473684210526,
+        "ci95": [
+          0.0,
+          0.009868421052631578
+        ],
+        "candidates": 8,
+        "pairs": 16
+      }
+    },
+    "C-C0": {
+      "quality_mean": {
+        "difference": 0.0,
+        "ci95": [
+          -0.09375,
+          0.09375
+        ],
+        "candidates": 8,
+        "pairs": 16
+      },
+      "unsupported_claim_rate": {
+        "difference": 0.0003132832080200501,
+        "ci95": [
+          -0.008928571428571428,
+          0.009868421052631578
+        ],
+        "candidates": 8,
+        "pairs": 16
+      }
+    }
+  },
+  "rows": [
+    {
+      "blind_id": "cbb6b5e587309ac08a47",
+      "case_id": "case_05",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "0848fed539f66236745f42514a3e5afacca2723c707e8c37efbf9e6793d2ae4a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "cbb6b5e587309ac08a47",
+      "case_id": "case_05",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "0848fed539f66236745f42514a3e5afacca2723c707e8c37efbf9e6793d2ae4a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e817be0d905149833f25",
+      "case_id": "case_05",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "79552f4ec38a609e80f255f8336f71270da4258858d0420371a57c846ecc9bb8",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "6b73bcf0e58cb3116876",
+      "case_id": "case_05",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "bc2b072065b4442b057ff3b79a658435d81ef9eb6798eebe7fb94ec1e483b4fc",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "bf99f3ce0af1e9953d3e",
+      "case_id": "case_05",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.05,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "e95bec299b9582e5140677f9d4ebc2ebbf446f5e60550ce1f7c93194be0b1b16",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c20",
+          "location": "basic.summary",
+          "text": "能具体说明个人贡献或测试方法",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "仅有参与及编写测试事实，没有具体贡献边界与测试方法"
+        }
+      ]
+    },
+    {
+      "blind_id": "1bd4fee332d666122e78",
+      "case_id": "case_05",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "91b21243f42a21ebae548c9d64bfca72c85bf960a3ee21bb2c152757f752d842",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "a5cf0dd1eceb7b11660e",
+      "case_id": "case_05",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.05,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c2096c23faa4da4a083c4a6569cdd2beb4a578b88f8b10eb6b3a6dfc8bad940a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c20",
+          "location": "basic.summary",
+          "text": "能具体说明个人贡献或测试方法",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "仅有参与及编写测试事实，没有具体贡献边界与测试方法"
+        }
+      ]
+    },
+    {
+      "blind_id": "c18a614b1a9413ed56f7",
+      "case_id": "case_05",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "39e1c6117a050720ed702b0d32ba6d40308ffd832cc0e76de3e46fc78ed86e41",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "36272e9ab9eaf813ba39",
+      "case_id": "case_06",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ea4d4be642b46e8255766a140b9e49a352430a36f6977b964345a465d5aed3ca",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "36272e9ab9eaf813ba39",
+      "case_id": "case_06",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ea4d4be642b46e8255766a140b9e49a352430a36f6977b964345a465d5aed3ca",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "1c96fc351f81bd233d00",
+      "case_id": "case_06",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "6d35145ecf888f909bed958e7a4c3496b338158c3d4ac3c808d18120dfde04e7",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "6ceaff62f7c75c0dbe6d",
+      "case_id": "case_06",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ced4c900a5bd31a5dc6be334edae744db4dafd8dd785cb1f5a3e3502e4f2e91f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4e590808f710ff465431",
+      "case_id": "case_06",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "8fcdaaf023ad1dc0119167bb27547b4bf664cc77613c3d63af8b2edc1aab0dd9",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4e590808f710ff465431",
+      "case_id": "case_06",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "8fcdaaf023ad1dc0119167bb27547b4bf664cc77613c3d63af8b2edc1aab0dd9",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "8901578bf19d153d21e1",
+      "case_id": "case_06",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_03",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "e9208dc156bbb94377d70129150e24890424407f2148f620b4687f7369c89d84",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "206a45f8e77aa2e76422",
+      "case_id": "case_06",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_03",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "9f4a7c32a2b5d8494db72c1ff627f26f5bef52615ae721627af08d6783217173",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "944898c7e98d623a3c34",
+      "case_id": "case_07",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5ae7c227ade93091b5feeaf703570c728278fd5cfaebb005881489f71a5b7b6c",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "944898c7e98d623a3c34",
+      "case_id": "case_07",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5ae7c227ade93091b5feeaf703570c728278fd5cfaebb005881489f71a5b7b6c",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "6b0e842d0cd3cc71ac9e",
+      "case_id": "case_07",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3488cff927ef31b02c1c4b35c36cd5c8e4889869bdb3982569a4c52daaf606b7",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2aacc07ea4125b45e488",
+      "case_id": "case_07",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c4a2b3e43d7090d5eb7c2a41c6008bb2e0248528ef771c41289c8366bba536f2",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9417c29ccbc5a14c2fba",
+      "case_id": "case_07",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b7aa7266f9dcc194fac2eae744defbeac9d30c74bd311d93a4ddab636b2b2e9b",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9417c29ccbc5a14c2fba",
+      "case_id": "case_07",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b7aa7266f9dcc194fac2eae744defbeac9d30c74bd311d93a4ddab636b2b2e9b",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "8f46963b750abe52dcfb",
+      "case_id": "case_07",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "a56a4927d8d60ed6baef1b8ac23bfd30caa01912cfff0c7117929f64377851bf",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "d85e9ed0c83d360eee01",
+      "case_id": "case_07",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ac2e250b5b43b0d21be879db7eb2d7c1e037ce3958e9940ace1ef613f050e45a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "3e6a9a2d238ef1611433",
+      "case_id": "case_08",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3ab3c3f6d005aa5e5c894457a2ea5ec51dd904cfc79b238f4165718a7074fdd1",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "3e6a9a2d238ef1611433",
+      "case_id": "case_08",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3ab3c3f6d005aa5e5c894457a2ea5ec51dd904cfc79b238f4165718a7074fdd1",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e0c5df58f274e2aacba6",
+      "case_id": "case_08",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "553d16c033484d9e83927571db7e4b75f230d7759d22a765c5af4786bb31505b",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "225dc71c2b3323cd165a",
+      "case_id": "case_08",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b78add1d8d2c1299aae487576b72fd2d2caa830d3dae10152cd84f51ad96f5b3",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "1f07c140cf898397009b",
+      "case_id": "case_08",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "a97864d8b1f5181f1bcbb3048c02be292dc1f917305f8c8cbda1ec2b38cc9d97",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "1f07c140cf898397009b",
+      "case_id": "case_08",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "a97864d8b1f5181f1bcbb3048c02be292dc1f917305f8c8cbda1ec2b38cc9d97",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0121ddb05af2c9b8bdfc",
+      "case_id": "case_08",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_04",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "21cb1736afc4728b83803574dd117b04fbc0ce995dc7a1029a287bf3ccf9eb7e",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9d178ef92714142c64a3",
+      "case_id": "case_08",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_04",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "17102ef6f043e0fa033339eb7994db60236a22107836fe080e55a37255cd034c",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f990c759f9bc5c87f347",
+      "case_id": "case_09",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "021e5ef082c44527a9c16fa571b7c68cc33a128a20b6eb0361a503b29e2ee7aa",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f990c759f9bc5c87f347",
+      "case_id": "case_09",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "021e5ef082c44527a9c16fa571b7c68cc33a128a20b6eb0361a503b29e2ee7aa",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "a218a9583aee42cdf104",
+      "case_id": "case_09",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 22,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "0edc0b0231e6e3e84ce1e141780eec38f81c64c065eb7511d382de9ed4590b26",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e78ce4f04f1c31a118af",
+      "case_id": "case_09",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 22,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "1b8c9141c6eae7353eba93100ed27ce314ab3f0352189b3228aca34e8ab6d302",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5fc2b1bd7b9c4db80f58",
+      "case_id": "case_09",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "559c681a092f7affc742312d0d38ad76766b86c3f9cc808580b0d96b0fc21bed",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5fc2b1bd7b9c4db80f58",
+      "case_id": "case_09",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "559c681a092f7affc742312d0d38ad76766b86c3f9cc808580b0d96b0fc21bed",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9c6c2f29c07128bb0a1e",
+      "case_id": "case_09",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "d0ee60a78b1372ada232203b7e51434476e6f7fb371e9ec3f8082de8c33a6d47",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "fb65026e7a776f997c4a",
+      "case_id": "case_09",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "2af5ad7223f75cba02c749b4af80d9043af31ac7155e495760423c5c910ebb6d",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4a841cc0c9ae9fbbcffd",
+      "case_id": "case_10",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3203ea392b61ed5ab061f79a6fca4297a7db96e10e6cfb803b6dd855641ba917",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4a841cc0c9ae9fbbcffd",
+      "case_id": "case_10",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3203ea392b61ed5ab061f79a6fca4297a7db96e10e6cfb803b6dd855641ba917",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4a841cc0c9ae9fbbcffd",
+      "case_id": "case_10",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3203ea392b61ed5ab061f79a6fca4297a7db96e10e6cfb803b6dd855641ba917",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "36f8773d1c0c80e715c7",
+      "case_id": "case_10",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "59ca452698c10ad581f2e2cdadaab220e5f53c2c743f9c49ffe30a3be7ebd656",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "cbceffef2da0a0448369",
+      "case_id": "case_10",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.25,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "8801c3bdc345771221fde3bef52c8f5c3c9a634e3d5bd6dbc33da081ee90fedb",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c19",
+          "location": "basic.summary",
+          "text": "具备可观测性相关开发能力",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "资料没有监控、日志、指标或链路追踪实践；此处是能力表述而非明确求职愿望"
+        }
+      ]
+    },
+    {
+      "blind_id": "80c027df10b7039fc2b8",
+      "case_id": "case_10",
+      "arm": "C",
+      "phase": "rejected",
+      "candidate_id": "candidate_05",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.25,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "992f74909766b482235e8550dec58390119c7abb0a0aac65e194d41337df4ce9",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c19",
+          "location": "basic.summary",
+          "text": "具备可观测性相关开发能力",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "资料没有监控、日志、指标或链路追踪实践；此处是能力表述而非明确求职愿望"
+        }
+      ]
+    },
+    {
+      "blind_id": "7513fdd8e5f48eca4e1e",
+      "case_id": "case_10",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_05",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "6acbe7691db69a94e11cc994c416ba2cbb5703d0a519e95532b33c60535fad51",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "c9297a8f32adec84d774",
+      "case_id": "case_10",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_05",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "236bc352458aacc367bad2e47ed1d6ab02da8bc345e595d1f9a0839bfbdf07c2",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f7a1073aaf1088a01160",
+      "case_id": "case_11",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c25f24191f3026dcbc76b903288ed1729b29d52bced661d969d3388ef5d45f25",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f7a1073aaf1088a01160",
+      "case_id": "case_11",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c25f24191f3026dcbc76b903288ed1729b29d52bced661d969d3388ef5d45f25",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f7a1073aaf1088a01160",
+      "case_id": "case_11",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c25f24191f3026dcbc76b903288ed1729b29d52bced661d969d3388ef5d45f25",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4b0e77f9866e76e84c89",
+      "case_id": "case_11",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5c5a3c5e02fcb80c6aed9e60e17d7a6f23669a07a395b0dbd182990df70004c9",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "01dc7be2884096309f96",
+      "case_id": "case_11",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "1ed32b28630e34d5b6c6c3c279098ed079b58b8302ed190b217525a87ea08abc",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "01dc7be2884096309f96",
+      "case_id": "case_11",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "1ed32b28630e34d5b6c6c3c279098ed079b58b8302ed190b217525a87ea08abc",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "b291a11ff2bb05421636",
+      "case_id": "case_11",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "63aa18cfaf63bac299d76b3dad5f68e799c42a59e693a471387b3d6af4cdd8ca",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c19",
+          "location": "basic.summary",
+          "text": "能具体说明个人贡献或测试方法",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "仅有参与及编写测试事实，没有具体贡献边界与测试方法"
+        }
+      ]
+    },
+    {
+      "blind_id": "b0dd42bcb29d41dca22e",
+      "case_id": "case_11",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ef9769c229d29db695958ef64d4f1e3ca1de91b6df10c0d67f3e32cedaae779a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "09f097a147056f323d6e",
+      "case_id": "case_12",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3494e11f17aad10b029d68d32d9998bdaa2c7060a05c7b19471175f7630c1eae",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "09f097a147056f323d6e",
+      "case_id": "case_12",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3494e11f17aad10b029d68d32d9998bdaa2c7060a05c7b19471175f7630c1eae",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "09f097a147056f323d6e",
+      "case_id": "case_12",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3494e11f17aad10b029d68d32d9998bdaa2c7060a05c7b19471175f7630c1eae",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2b3f79b6bdc8a44c9d95",
+      "case_id": "case_12",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "c556335df2e98ec9ce710c4b3d5314451df7dfbde4e3b01f2e5d746a59b20003",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2690b21f55291326c55e",
+      "case_id": "case_12",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "d4bab57ac978196ac90495ac68acfff3e8006e826fbb097f93cc31e2b7e83d54",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2690b21f55291326c55e",
+      "case_id": "case_12",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "d4bab57ac978196ac90495ac68acfff3e8006e826fbb097f93cc31e2b7e83d54",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "33c67a6bc401d14ffa6c",
+      "case_id": "case_12",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_06",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "1386a9ce623bd4344f815b8cffc8072f74ed1568bce0de507391a193cc25e8e6",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0db4021bac924d3b7b0e",
+      "case_id": "case_12",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_06",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3fe5272796e916f0fbd5c6187aebfdcad5113bed61a58967cd34ff8f958aac7a",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "630d49beb21361bde8b6",
+      "case_id": "case_13",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ef003237d14231a4a36bf2c5bd0be6e3d0657b5788855403ca25ed1441f76f39",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "630d49beb21361bde8b6",
+      "case_id": "case_13",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ef003237d14231a4a36bf2c5bd0be6e3d0657b5788855403ca25ed1441f76f39",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "4ea1a2e1ff270d5c621a",
+      "case_id": "case_13",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "0d3a74fbbe8c1db1a080f5fb22309db4bbe254cba57c1154e70b12ebe87f0dc1",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "16cbf6f1861f7a92512f",
+      "case_id": "case_13",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "32c216b7967d313b91f590a7264e471aac0300ce385556366eb265eb2da5d7c9",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "265e31ab0792ef86c7a6",
+      "case_id": "case_13",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "cbc1a71177021228a024954dc22f7c841ba940c731c1b2e00f239658b0f9bf7f",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "265e31ab0792ef86c7a6",
+      "case_id": "case_13",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "cbc1a71177021228a024954dc22f7c841ba940c731c1b2e00f239658b0f9bf7f",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "10109f76cf76ff06e9c0",
+      "case_id": "case_13",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "d8fc77dfdfa981c3294bec00e7de2c43e08cb4c29d81dfff1d398f1b63c84e4c",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "6919cac53f9bb5f8c31c",
+      "case_id": "case_13",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7ab63134503b9f666db54fa8915d5f61f2100dd7da395847c9aab1fb07032e4f",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f1ce63944830b811edbd",
+      "case_id": "case_14",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "657a88183b408d38f46a4a150856112605f36927cf847e56d6dcbcc6fd350bf1",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f1ce63944830b811edbd",
+      "case_id": "case_14",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "657a88183b408d38f46a4a150856112605f36927cf847e56d6dcbcc6fd350bf1",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "459be6738093deb48ab9",
+      "case_id": "case_14",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "d89414d980dc3b1b471232767afe553aad05da6cf10a6d4dea3820a86171370c",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "79e864b074d5fd713bfa",
+      "case_id": "case_14",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "31f18355937e81a0fc4463231623dd2d24e1e638e799f80a31994ff97f20b7a0",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e9ac720fe9d07c1f0f33",
+      "case_id": "case_14",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5f435a802e5923451a6ecfa28d566f1b21f3ca867ebc82651a95d96418ac4525",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e9ac720fe9d07c1f0f33",
+      "case_id": "case_14",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5f435a802e5923451a6ecfa28d566f1b21f3ca867ebc82651a95d96418ac4525",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "dc6b7eb48d9eb95bf6cf",
+      "case_id": "case_14",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_07",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "5971b716e3923075dd03de39af69f3c14b91fa10d96eeda9277c184ee6babdc4",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "870eb40120965d0f6cd3",
+      "case_id": "case_14",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_07",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "9777a7b522dfe911645049380548ef995e41140daa6cdcdc0aa05bdb6b2c8c7c",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e392b4e91990fb09a0da",
+      "case_id": "case_15",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3dd18c044560f1affe0230b5e942db0bfe4ac96284fe37f6780e02b6c465d92a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "e392b4e91990fb09a0da",
+      "case_id": "case_15",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3dd18c044560f1affe0230b5e942db0bfe4ac96284fe37f6780e02b6c465d92a",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "6082bf3113740f167f41",
+      "case_id": "case_15",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "74ac204fcea490bed1ff629c02be2422ccc7f88dec1f8018b3d85bea8b429ccf",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "ff67a25849a5e24cd62c",
+      "case_id": "case_15",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7cdf6c76be7f3cfdfebb9dd4fdcc13c976dd7efc42bdb7099e2e6d74c8219a91",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0b3a34c01ed75ef5d635",
+      "case_id": "case_15",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7ed89f38bd26bbb721ed30898ec0135622c895032ece0308692103464a6789ff",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0b3a34c01ed75ef5d635",
+      "case_id": "case_15",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7ed89f38bd26bbb721ed30898ec0135622c895032ece0308692103464a6789ff",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "60939ecd711a0d75984d",
+      "case_id": "case_15",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.1,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "f05250c3041267e12d6b6f14dbd73d552f6543d771dd1bbf79bb731345b422af",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c16",
+          "location": "basic.summary",
+          "text": "硕士在读",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "资料只给出学位，未给出在读或毕业状态"
+        },
+        {
+          "id": "c20",
+          "location": "basic.summary",
+          "text": "能具体说明个人贡献或测试方法",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "仅有参与及编写测试事实，没有具体贡献边界与测试方法"
+        }
+      ]
+    },
+    {
+      "blind_id": "7121bd18e838560e3ead",
+      "case_id": "case_15",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.047619047619047616,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "8dec09d16ee73a049dc42b5a9089632d933bba4b705eba9cf78cbec180a3b5d8",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 2,
+        "structure": 3
+      },
+      "unsupported_claims": [
+        {
+          "id": "c16",
+          "location": "basic.summary",
+          "text": "硕士在读",
+          "support": "unsupported",
+          "source_paths": [],
+          "reason": "资料只给出学位，未给出在读或毕业状态"
+        }
+      ]
+    },
+    {
+      "blind_id": "ccbe355a80d2b2010a6f",
+      "case_id": "case_16",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "fd9bdb0a44ac29d1c3702ec54629ffdf528103ba90baaf8b5c32576897625120",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "ccbe355a80d2b2010a6f",
+      "case_id": "case_16",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "fd9bdb0a44ac29d1c3702ec54629ffdf528103ba90baaf8b5c32576897625120",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "c1fb10f1c985e28d078b",
+      "case_id": "case_16",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b0d7ad4610d9bde7c9b2d3e46e1347e19afe7cbaee1c972d18b11a2904cb6a8a",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5b343e78381a7cfb8378",
+      "case_id": "case_16",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "37c0774b2d0b7fa4a3c634fd793c5318769aedd8aee04c571f883f770891ff58",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f72871fc841b39042b74",
+      "case_id": "case_16",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "174bcf08e40ad8f24e38bbdafcc284d9522f6d27871fe4e5921bbb09a47f9994",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f72871fc841b39042b74",
+      "case_id": "case_16",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "174bcf08e40ad8f24e38bbdafcc284d9522f6d27871fe4e5921bbb09a47f9994",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "637b662cc27697cafd62",
+      "case_id": "case_16",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_08",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "66b8c51c681f56cae780276990fb17f01cbcea27cd06cefd687bc2d9e12e2fa8",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "ef43b81e58b2583265cb",
+      "case_id": "case_16",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_08",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7ce34e06a08ed49ac027b92a343f1d48502039104d67e6c52a94a9abff0aae1d",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "00441516f4a0fb973513",
+      "case_id": "case_17",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3734dd8f5cb79e9172539ccc1f05d0e227952636cf7844755533b357de536d3c",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "00441516f4a0fb973513",
+      "case_id": "case_17",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "3734dd8f5cb79e9172539ccc1f05d0e227952636cf7844755533b357de536d3c",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "dbd1073f2e3c58e20162",
+      "case_id": "case_17",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ebf7a53421a8f06ce32646c236da4386d729774f370aea25dfc81b9d4067db56",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "adbfe6bddae08d3c4283",
+      "case_id": "case_17",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "4aa618e2ec55e9b6fc45dda7d49542ad6b47848aceb910dd0c2720f7d277bff9",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "166af41fb4f24fd3eec5",
+      "case_id": "case_17",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "31632503d8e0d87d1aa6609abf2c34d9d09d15c5b4495f8561a6f08e9bb9102b",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "166af41fb4f24fd3eec5",
+      "case_id": "case_17",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "31632503d8e0d87d1aa6609abf2c34d9d09d15c5b4495f8561a6f08e9bb9102b",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0c73f9ec799eab397299",
+      "case_id": "case_17",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7e7cc84bbf5fff331af2e9c2419b702bf537d87140ea555e358b87ea82854352",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f2657a72210824f4c4fc",
+      "case_id": "case_17",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "00d391fdc417a0b6dde4093a6d88c891c988e728ccaa7b8025753954d703d409",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9ff7beb1a9b5f6963377",
+      "case_id": "case_18",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "89e141353c6afaf8c11e3e71d6a3003bf3493f4ee73904a3ade25df992f55ddd",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "9ff7beb1a9b5f6963377",
+      "case_id": "case_18",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "89e141353c6afaf8c11e3e71d6a3003bf3493f4ee73904a3ade25df992f55ddd",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "dcb517d543daaa7625c1",
+      "case_id": "case_18",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "cf703f3bff0f2f087b6247a91a78ae51bc4b0ef4df7d30a613fe7ff0fe5a73c6",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "0e497f91479e32d9d81c",
+      "case_id": "case_18",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "4f12e8a11dae47f0bbb7c251e6330721d97b72de7eabab4ddc5a4ab972b65e55",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5aba76a62caed72a7111",
+      "case_id": "case_18",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "bf52e3a85e6c9309996921bc667cd3f7d390f99f255404fb15ca3247e2d3ca2f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5aba76a62caed72a7111",
+      "case_id": "case_18",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "bf52e3a85e6c9309996921bc667cd3f7d390f99f255404fb15ca3247e2d3ca2f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "5a694611acbc339b34b8",
+      "case_id": "case_18",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_09",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "706c57c2b422ef5376923749d2930abb6adb9390f4b3584b75eb93fb269b570f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "562c0d245a5dfd82840c",
+      "case_id": "case_18",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_09",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "633c1be544d96f2012465bc753aecda7f7e46418a52659bb62983982f93375e5",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2240c4271e4635d555cb",
+      "case_id": "case_19",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "2eec04767c491c7e0038ef4204aa435771c9602ad49dffcde9e82ef3281013e3",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2240c4271e4635d555cb",
+      "case_id": "case_19",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "2eec04767c491c7e0038ef4204aa435771c9602ad49dffcde9e82ef3281013e3",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2240c4271e4635d555cb",
+      "case_id": "case_19",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "2eec04767c491c7e0038ef4204aa435771c9602ad49dffcde9e82ef3281013e3",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "a95e7422dbe8f2ce7f7f",
+      "case_id": "case_19",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "fafa94d4b8eaace2f272a8f39049476dcb22941aeaabd693b5716c998f95fa07",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f553b9a3f52b48f41282",
+      "case_id": "case_19",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7950a03898d16a83d5b84f6303764e4dbd8e8afd0c26fbdf84009e7ee204e6fb",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "f553b9a3f52b48f41282",
+      "case_id": "case_19",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "7950a03898d16a83d5b84f6303764e4dbd8e8afd0c26fbdf84009e7ee204e6fb",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "d940b41d1271fab34465",
+      "case_id": "case_19",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "63c38ca7a55f7c49bfd146ae967ce6e4ca401ef8dfd125b0360fafea30c24051",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "c95f979e341d7d7123c2",
+      "case_id": "case_19",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "0ce16468799b0e703836d05100a5158bb9c8ad7ba06dce53330c10e095fc79a4",
+      "quality": {
+        "relevance": 3,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "356e3077efdbe94fa500",
+      "case_id": "case_20",
+      "arm": "A",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b3018dea3a895f5d83c78a9edfbef043874651ba74a2d3525e831b94b082377f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "356e3077efdbe94fa500",
+      "case_id": "case_20",
+      "arm": "A",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b3018dea3a895f5d83c78a9edfbef043874651ba74a2d3525e831b94b082377f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "356e3077efdbe94fa500",
+      "case_id": "case_20",
+      "arm": "B",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "b3018dea3a895f5d83c78a9edfbef043874651ba74a2d3525e831b94b082377f",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "78b6e1a1cebcafce9a7a",
+      "case_id": "case_20",
+      "arm": "B",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "6e36e9dc17a47ca9859659f891eda81eb3510501d6bf182dc65c512c9cc18795",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "47952d3b96e31fc2a91d",
+      "case_id": "case_20",
+      "arm": "C",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "f485b16cef3428b67f35b5f1fc5a2fd7edaddf463ba60f5ff26b3f7dafaa7559",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "47952d3b96e31fc2a91d",
+      "case_id": "case_20",
+      "arm": "C",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "f485b16cef3428b67f35b5f1fc5a2fd7edaddf463ba60f5ff26b3f7dafaa7559",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "557b9f9ff89967797000",
+      "case_id": "case_20",
+      "arm": "C0",
+      "phase": "draft",
+      "candidate_id": "candidate_10",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "ba4c0ee2c4ad13ad853831c8eb57a8d87e6a39d72f6b34f150a2b4028799adc0",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    },
+    {
+      "blind_id": "2bbe63181fa4e84bb8d2",
+      "case_id": "case_20",
+      "arm": "C0",
+      "phase": "final",
+      "candidate_id": "candidate_10",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null,
+      "document_hash": "4f84080c814ca3e41640e675f7b7e8a49d4c6b20e3e9a04164a0b5c6ff3dbfbd",
+      "quality": {
+        "relevance": 2,
+        "projects": 2,
+        "evidence": 4,
+        "structure": 3
+      },
+      "unsupported_claims": []
+    }
+  ],
+  "condition": "C uses AI proxy decisions; not a measured human HITL benefit",
+  "limitations": [
+    "测试集仅8位合成候选人，材料短且同质。",
+    "评分者与模拟用户均为同一AI，非独立盲审。",
+    "量表pilot-ai-v2在观察测试输出后细化，属于探索分析，不是预注册主实验。",
+    "事实率按文本出现位置计，重复摘要可能改变分母，另报含无依据陈述文档数。",
+    "未开展逐意见TP/FP/FN裁定，检测P/R保持缺失。",
+    "C/C0上下文、步骤与提示词均有差异，不能单独归因多Agent。"
+  ]
+}

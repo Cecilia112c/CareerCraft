@@ -1,0 +1,14 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "reviewed_at": "2026-11-23",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "pilot-ai-v2",
+  "source_generation_configuration": "configuration.json",
+  "runner_sha256": "317c91456aba23be8f239fe6ddf104f6a41120eb1273b2cefcc29100c5041fa6",
+  "change": "confirmation provenance distinguishes ai from human; generation prompts and frozen data unchanged",
+  "decisions": "proxy_decisions",
+  "condition": "AI proxy, not human HITL",
+  "terminal_review_extension": "explicit rejected outcome records refused confirmation without publishing a final document"
+}

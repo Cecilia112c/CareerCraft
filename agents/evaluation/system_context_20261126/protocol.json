@@ -1,0 +1,20 @@
+{
+  "rounds": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "conditions": [
+    "full",
+    "summary",
+    "retrieval",
+    "budget"
+  ],
+  "expected": "BLUE29",
+  "budget": 1200,
+  "retrieval_limit": 5,
+  "scope": "version-correction fixture, real production ContextBuilder/working summarizer/FTS plus real model",
+  "quality": "exact latest ticket value, not resume quality",
+  "summary_cost": "included"
+}

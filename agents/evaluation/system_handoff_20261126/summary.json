@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    {
+      "condition": "strong_blue",
+      "evidence_id": "art_45df6cfb0b674c37beff969debb3ad67",
+      "status": "done",
+      "result": {
+        "resume_id": 1,
+        "version": 1,
+        "warnings": [
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「运维诊断 Runtime」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+          "「公文抽取工作流」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+          "个人简介缺少可引用的已确认依据，已保留原文"
+        ]
+      },
+      "initial_request_hashes": [
+        "2b0ea08de945b3e9ff6b93ca13e235e26d75257b14a30e420df72757f4ce239a",
+        "b03ade782195f8a4627f0f74af999bcf0d94c492b69fe249e19b8687768c756d"
+      ],
+      "marker_visible": false
+    },
+    {
+      "condition": "none_red",
+      "evidence_id": "art_fc79bf9151484a30b84d9d02897cdc63",
+      "status": "done",
+      "result": {
+        "resume_id": 1,
+        "version": 1,
+        "warnings": [
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+          "「运维诊断 Runtime」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+          "「公文抽取工作流」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+          "个人简介缺少可引用的已确认依据，已保留原文"
+        ]
+      },
+      "initial_request_hashes": [
+        "2b0ea08de945b3e9ff6b93ca13e235e26d75257b14a30e420df72757f4ce239a",
+        "b03ade782195f8a4627f0f74af999bcf0d94c492b69fe249e19b8687768c756d"
+      ],
+      "marker_visible": false
+    }
+  ],
+  "initial_inputs_equal": true,
+  "scope": "whether matched artifact content actually reaches production writer; no invented communication bus"
+}

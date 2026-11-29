@@ -1,0 +1,43 @@
+[
+  {
+    "case": "normal",
+    "accepted": true,
+    "parent_version": 1
+  },
+  {
+    "case": "missing_required_field",
+    "rejected": true,
+    "error": "ValidationError"
+  },
+  {
+    "case": "upstream_correction",
+    "old_producer_status": "superseded",
+    "dependent_status": "stale",
+    "corrected_version": 2
+  },
+  {
+    "case": "consume_stale_input",
+    "accepted": false,
+    "http_status": 409,
+    "error": "HTTPException",
+    "upstream_status": "stale"
+  },
+  {
+    "case": "delayed_handoff",
+    "accepted": true,
+    "injected_delay_seconds": 0.03,
+    "observed_seconds": 0.03461109986528754
+  },
+  {
+    "case": "schema_valid_semantic_mismatch",
+    "source_requirement": "Python",
+    "artifact_requirement": "Rust",
+    "schema_accepted": true,
+    "scope": "schema service does not validate semantic agreement with raw source"
+  },
+  {
+    "case": "eventual_new_version",
+    "new_evidence_version": 2,
+    "old_evidence_status": "stale"
+  }
+]

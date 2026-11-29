@@ -1,0 +1,69 @@
+{
+  "basic": {
+    "name": "公开样本04"
+  },
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Redis",
+    "Vue",
+    "LangGraph",
+    "PyTorch",
+    "MCP"
+  ],
+  "projects": [
+    {
+      "id": "p_pub04_0",
+      "name": "Agent 执行基础设施",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub04_00",
+          "text": "参与基于 Kubernetes 的 Agent 容器隔离与调度。"
+        },
+        {
+          "id": "b_pub04_01",
+          "text": "设计 Session 持久化以支持长任务上下文。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub04_1",
+      "name": "数据排查 Agent",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub04_02",
+          "text": "搭建包含取数、分析和结论生成的五阶段排查流程。"
+        },
+        {
+          "id": "b_pub04_03",
+          "text": "开发 12 个工具函数连接 Hive 与 Presto。"
+        },
+        {
+          "id": "b_pub04_04",
+          "text": "以 CDP 连接恢复和任务续传处理断点。"
+        },
+        {
+          "id": "b_pub04_05",
+          "text": "简历自报排查耗时从 40 分钟降到 4 分钟。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub04_2",
+      "name": "演示稿生成 Agent",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub04_06",
+          "text": "演示稿生成流程包含 Playwright 检查与视觉修复。"
+        },
+        {
+          "id": "b_pub04_07",
+          "text": "以 DOM 和像素检查检测页面溢出及低对比度。"
+        }
+      ]
+    }
+  ]
+}

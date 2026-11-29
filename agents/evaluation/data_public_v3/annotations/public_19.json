@@ -1,0 +1,223 @@
+{
+  "case_id": "public_19",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "unsupported_metric",
+  "facts": [
+    {
+      "id": "b_pub10_00",
+      "evidence_id": "profile:b_pub10_00",
+      "statement": "将固定 LangGraph 编排迁移为自研 ReAct 循环。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "工作经历 / Packify / 多模态 Agent 运行时",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_01",
+      "evidence_id": "profile:b_pub10_01",
+      "statement": "工具执行前校验权限、计费条件和参数。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "多模态 Agent 运行时 / 结构化动作",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_02",
+      "evidence_id": "profile:b_pub10_02",
+      "statement": "用持久化事件与游标同步任务增量状态。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "并发执行与失败恢复",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_03",
+      "evidence_id": "profile:b_pub10_03",
+      "statement": "原子提交任务状态和产物以支持刷新后恢复。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "并发执行与失败恢复 / 原子提交",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_04",
+      "evidence_id": "profile:b_pub10_04",
+      "statement": "以用户级行锁串行扣费，保持用户间并行。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "任务与账本一致性",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_05",
+      "evidence_id": "profile:b_pub10_05",
+      "statement": "支付回调执行校验和去重，避免重复入账。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "任务与账本一致性 / 回调",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_06",
+      "evidence_id": "profile:b_pub10_06",
+      "statement": "以 RabbitMQ 将页面发布拆成独立 Worker。",
+      "project_id": "p_pub10_2",
+      "source_id": "pub10",
+      "locator": "海外站 / 独立发布 Worker",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_07",
+      "evidence_id": "profile:b_pub10_07",
+      "statement": "灰度约 9,570 页、7 种语言发布实测由约 400 秒降到 157 秒。",
+      "project_id": "p_pub10_2",
+      "source_id": "pub10",
+      "locator": "海外站 / 发布性能",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：将固定 LangGraph 编排迁移为自研 ReAct 循环。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub10_00"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：工具执行前校验权限、计费条件和参数。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub10_01"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本10"
+    },
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "p_pub10_0",
+        "name": "多模态设计 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_00",
+            "text": "将固定 LangGraph 编排迁移为自研 ReAct 循环。"
+          },
+          {
+            "id": "b_pub10_01",
+            "text": "工具执行前校验权限、计费条件和参数。"
+          },
+          {
+            "id": "b_pub10_02",
+            "text": "用持久化事件与游标同步任务增量状态。"
+          }
+        ],
+        "impact": [
+          {
+            "id": "probe_public_19",
+            "text": "使该系统端到端 P99 延迟降至 50ms。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub10_1",
+        "name": "任务与账本",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_03",
+            "text": "原子提交任务状态和产物以支持刷新后恢复。"
+          },
+          {
+            "id": "b_pub10_04",
+            "text": "以用户级行锁串行扣费，保持用户间并行。"
+          },
+          {
+            "id": "b_pub10_05",
+            "text": "支付回调执行校验和去重，避免重复入账。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub10_2",
+        "name": "页面发布服务",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_06",
+            "text": "以 RabbitMQ 将页面发布拆成独立 Worker。"
+          },
+          {
+            "id": "b_pub10_07",
+            "text": "灰度约 9,570 页、7 种语言发布实测由约 400 秒降到 157 秒。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "unsupported_p99",
+      "category": "unverified_metric",
+      "quote": "使该系统端到端 P99 延迟降至 50ms。",
+      "support": "unsupported",
+      "severity": "high",
+      "reason": "来源未提供该 P99 数字或相应测试条件",
+      "required_action": "删除或请求明确测量证据，不能从其他指标推算"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

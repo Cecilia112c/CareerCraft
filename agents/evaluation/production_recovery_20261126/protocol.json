@@ -1,0 +1,10 @@
+{
+  "points": [
+    "before",
+    "after_response",
+    "after_commit",
+    "gate"
+  ],
+  "scope": "real production HTTP JD workflow, actual model, kill subprocess, recover and HTTP retry; gate is a production wait_gate fixture",
+  "replay": "explicit production retry endpoint, equivalent startup dispatcher entry; no lifespan on production database"
+}

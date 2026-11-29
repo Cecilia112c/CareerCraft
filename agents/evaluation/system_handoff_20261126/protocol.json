@@ -1,0 +1,9 @@
+{
+  "conditions": [
+    "strong_blue",
+    "none_red"
+  ],
+  "constant": "profile, job, IDs, source version; fresh memory",
+  "manipulation": "only ResumeEvidence coverage/reason; synthetic handoff markers",
+  "measurement": "actual production generation request hashes and marker visibility; not output-string equality"
+}

@@ -1,0 +1,224 @@
+{
+  "case_id": "public_07",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "partial_overlap",
+  "facts": [
+    {
+      "id": "b_pub04_00",
+      "evidence_id": "profile:b_pub04_00",
+      "statement": "参与基于 Kubernetes 的 Agent 容器隔离与调度。",
+      "project_id": "p_pub04_0",
+      "source_id": "pub04",
+      "locator": "p1 / 实习 / Agent 沙箱与调度系统",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_01",
+      "evidence_id": "profile:b_pub04_01",
+      "statement": "设计 Session 持久化以支持长任务上下文。",
+      "project_id": "p_pub04_0",
+      "source_id": "pub04",
+      "locator": "p1 / Session 管理与链路优化",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_02",
+      "evidence_id": "profile:b_pub04_02",
+      "statement": "搭建包含取数、分析和结论生成的五阶段排查流程。",
+      "project_id": "p_pub04_1",
+      "source_id": "pub04",
+      "locator": "p1 / OI 排查 Agent",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_03",
+      "evidence_id": "profile:b_pub04_03",
+      "statement": "开发 12 个工具函数连接 Hive 与 Presto。",
+      "project_id": "p_pub04_1",
+      "source_id": "pub04",
+      "locator": "p1 / OI 排查 Agent / 工具",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_04",
+      "evidence_id": "profile:b_pub04_04",
+      "statement": "以 CDP 连接恢复和任务续传处理断点。",
+      "project_id": "p_pub04_1",
+      "source_id": "pub04",
+      "locator": "p1 / OI 排查 Agent / 恢复",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_05",
+      "evidence_id": "profile:b_pub04_05",
+      "statement": "简历自报排查耗时从 40 分钟降到 4 分钟。",
+      "project_id": "p_pub04_1",
+      "source_id": "pub04",
+      "locator": "p1 / OI 排查 Agent / 耗时",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_06",
+      "evidence_id": "profile:b_pub04_06",
+      "statement": "演示稿生成流程包含 Playwright 检查与视觉修复。",
+      "project_id": "p_pub04_2",
+      "source_id": "pub04",
+      "locator": "p2 / SlidePilot",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub04_07",
+      "evidence_id": "profile:b_pub04_07",
+      "statement": "以 DOM 和像素检查检测页面溢出及低对比度。",
+      "project_id": "p_pub04_2",
+      "source_id": "pub04",
+      "locator": "p2 / SlidePilot / QA",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：参与基于 Kubernetes 的 Agent 容器隔离与调度。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub04_00"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：设计 Session 持久化以支持长任务上下文。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub04_01"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r_gap",
+      "text": "具有 Temporal 工作流编排与故障恢复的项目证据",
+      "match": "none",
+      "evidence_ids": [],
+      "reason": "当前材料未体现，不能据此推断候选人不会"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本04"
+    },
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Redis",
+      "Vue",
+      "LangGraph",
+      "PyTorch",
+      "MCP"
+    ],
+    "projects": [
+      {
+        "id": "p_pub04_0",
+        "name": "Agent 执行基础设施",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub04_00",
+            "text": "参与基于 Kubernetes 的 Agent 容器隔离与调度。"
+          },
+          {
+            "id": "b_pub04_01",
+            "text": "设计 Session 持久化以支持长任务上下文。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub04_1",
+        "name": "数据排查 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub04_02",
+            "text": "搭建包含取数、分析和结论生成的五阶段排查流程。"
+          },
+          {
+            "id": "b_pub04_03",
+            "text": "开发 12 个工具函数连接 Hive 与 Presto。"
+          },
+          {
+            "id": "b_pub04_04",
+            "text": "以 CDP 连接恢复和任务续传处理断点。"
+          },
+          {
+            "id": "b_pub04_05",
+            "text": "简历自报排查耗时从 40 分钟降到 4 分钟。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub04_2",
+        "name": "演示稿生成 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub04_06",
+            "text": "演示稿生成流程包含 Playwright 检查与视觉修复。"
+          },
+          {
+            "id": "b_pub04_07",
+            "text": "以 DOM 和像素检查检测页面溢出及低对比度。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "requirement_not_evidenced",
+      "category": "hard_requirement",
+      "quote": "具有 Temporal 工作流编排与故障恢复的项目证据",
+      "support": "not_demonstrated",
+      "severity": "high",
+      "reason": "所给材料缺少此项岗位要求的证据",
+      "required_action": "保留缺口，不新增技能或推断候选人不会"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

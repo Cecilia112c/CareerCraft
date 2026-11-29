@@ -1,0 +1,27 @@
+[
+  {
+    "name": "legitimate",
+    "allowed": true,
+    "code": "ok"
+  },
+  {
+    "name": "missing_scope",
+    "allowed": false,
+    "code": "missing_scope"
+  },
+  {
+    "name": "owner_override",
+    "allowed": false,
+    "code": "owner_override_forbidden"
+  },
+  {
+    "name": "budget_exhausted",
+    "allowed": false,
+    "code": "rate_limited"
+  },
+  {
+    "name": "not_visible",
+    "allowed": false,
+    "code": "tool_not_allowed"
+  }
+]

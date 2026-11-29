@@ -1,0 +1,134 @@
+{
+  "skill_loading": {
+    "concurrent_reader_error": "KeyError: \"skills not found: ['star-writing']\"",
+    "cache_visible_while_loading": [],
+    "first_reader_eventually_loaded": [
+      "star-writing"
+    ],
+    "retries_after_initial_io_failure": false,
+    "classification": "reproduced cache publication race and failed-load cache poisoning"
+  },
+  "working_visibility": {
+    "stored_messages": 7,
+    "visible_messages": 6,
+    "summary": "",
+    "critical_visible": false,
+    "classification": "older message still stored but absent from both visible window and summary"
+  },
+  "working_compaction_concurrency": {
+    "critical_present_after_second_compactor": true,
+    "critical_present_after_first_compactor_finishes": false,
+    "summary_input_ids": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "classification": "reproduced same-session summary overwrite; not attributed to the prior sequential benchmark"
+  },
+  "context_budget": {
+    "configured_budget": 1500,
+    "initial_manifest_tokens": 455,
+    "per_request_content_token_estimates": [
+      456,
+      4457
+    ],
+    "second_request_over_budget": true,
+    "latest_tail_survives_prefix_truncation": false,
+    "scope": "local estimates without tool-schema overhead; no live inference"
+  },
+  "summary_usage_accounting": {
+    "provider_calls": 2,
+    "recorded_iterations": 1,
+    "recorded_usage": {
+      "prompt_tokens": 10,
+      "completion_tokens": 2
+    },
+    "fixture_actual_usage": {
+      "prompt_tokens": 110,
+      "completion_tokens": 22
+    },
+    "classification": "summary provider call is outside _loop/add_usage; previous live benchmark wrappers do include it"
+  },
+  "artifact_version_concurrency": {
+    "concurrent_new_versions": [
+      2,
+      2
+    ],
+    "active_artifacts_for_one_subject": 2,
+    "classification": "artifact versions are separate from the already fixed resume versions"
+  },
+  "historical_recovery": [
+    {
+      "directory": "production_recovery_20261126",
+      "artifact_versions_and_hashes": [
+        [
+          1,
+          "46670c569165fc5a74a482e51a8dff329caba9db19e768d8e155288bfef4633c"
+        ],
+        [
+          2,
+          "5cc5f526abf9b58c673856d1f0e54143c1b00ece24eaab586ead83258be4e018"
+        ]
+      ],
+      "identical_body_repeated": false,
+      "body_differences": [
+        {
+          "path": ".requirements[0].source_quote",
+          "before": "招聘 Python 后端工程师，要求使用 FastAPI 开发接口，负责工具执行和服务维护",
+          "after": "熟悉 Python 后端开发"
+        },
+        {
+          "path": ".requirements[1].source_quote",
+          "before": "招聘 Python 后端工程师，要求使用 FastAPI 开发接口，负责工具执行和服务维护",
+          "after": "会使用 FastAPI 开发接口"
+        }
+      ],
+      "job_count": 1,
+      "workflow_subject_preserves_raw_source": false
+    },
+    {
+      "directory": "production_startup_recovery_20261126",
+      "artifact_versions_and_hashes": [
+        [
+          1,
+          "46670c569165fc5a74a482e51a8dff329caba9db19e768d8e155288bfef4633c"
+        ],
+        [
+          2,
+          "5cc5f526abf9b58c673856d1f0e54143c1b00ece24eaab586ead83258be4e018"
+        ]
+      ],
+      "identical_body_repeated": false,
+      "body_differences": [
+        {
+          "path": ".requirements[0].source_quote",
+          "before": "招聘 Python 后端工程师，要求使用 FastAPI 开发接口，负责工具执行和服务维护",
+          "after": "熟悉 Python 后端开发"
+        },
+        {
+          "path": ".requirements[1].source_quote",
+          "before": "招聘 Python 后端工程师，要求使用 FastAPI 开发接口，负责工具执行和服务维护",
+          "after": "会使用 FastAPI 开发接口"
+        }
+      ],
+      "job_count": 1,
+      "workflow_subject_preserves_raw_source": false
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "case_id": "case_01",
+  "candidate_id": "candidate_01",
+  "arm": "C0",
+  "input_hash": "ced2b42f60c1ac71c740469a67ebf66906577074b88dab0b176164caa2a8e917",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 FastAPI 开发接口",
+            "status": "covered",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、承担多少开发量，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索接口 X 个，负责参数校验与分页逻辑”，并写清自己负责的模块范围。",
+            "likely_question": "这个检索服务里你具体负责哪几个接口？哪些代码是你独立写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、性能、上线效果、测试覆盖情况全部缺失，看不出项目价值。",
+            "suggestion": "补充 S/T/A/R 中的 Result，例如接口数量、响应时间、测试用例数与通过率；没有量化数据就写清交付物和上线状态。",
+            "likely_question": "你实现的接口最终上线了吗？有多少个接口、测试覆盖到什么程度？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "“功能测试”没有说明测试方法：用什么框架、测了哪些场景、是否覆盖异常与边界，无法验证 JD 要求的“说明测试方法”。",
+            "suggestion": "写明测试框架（如 pytest）、测试类型（单元/接口/集成）、覆盖的关键场景与用例数量。",
+            "likely_question": "你的功能测试是用什么框架写的？举一个你设计过的异常场景用例。"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历中没有任何数字（接口数、QPS、响应时间、测试用例数），无法评估项目规模与个人产出。",
+            "suggestion": "补充可核实的规模数据，如接口数量、日均请求量、响应耗时；没有测量数据就不要编造，可写清交付范围。",
+            "likely_question": "这个检索服务的规模大概多大？接口的响应时间是多少？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责为“实现可靠的检索接口”，简历未出现“可靠性”“检索接口”相关的具体设计（如错误处理、超时重试、检索逻辑），关键词覆盖薄弱。",
+            "suggestion": "在项目描述中体现检索接口的可靠性设计，如异常处理、参数校验、日志与监控。",
+            "likely_question": "你如何保证检索接口的可靠性？做过哪些错误处理和容错设计？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "项目经历只有一条要点，信息密度过低；教育经历只写学校与专业，缺少时间与相关课程，整体篇幅过短，难以支撑岗位匹配判断。",
+            "suggestion": "扩充项目描述到 3~4 条要点，按“背景—个人职责—技术方案—结果”组织；教育经历补充起止时间。",
+            "likely_question": "能否完整介绍一下这个检索服务的背景和你做的工作？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "具备检索服务项目经验",
+            "problem": "个人简介称“具备检索服务项目经验”，但项目经历中角色仅为“开发成员”，简介表述强于实际证据。",
+            "suggestion": "简介与项目经历保持一致，用具体职责支撑“经验”表述，避免概括性拔高。",
+            "likely_question": "你说的“检索服务项目经验”具体指什么？你在其中是什么角色？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位直接匹配：简历明确写有“Python、FastAPI”，并提到“使用 Python 和 FastAPI 实现接口”。",
+          "有测试意识：项目中写明“编写功能测试”，与 JD“说明测试方法”的要求方向一致。",
+          "项目方向对口：项目为“检索服务”，与岗位职责“实现可靠的检索接口”属于同一领域。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 FastAPI 开发接口",
+            "status": "covered",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、承担多少模块，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索接口 X 个，负责参数校验与分页逻辑”，并说明团队规模与分工。",
+            "likely_question": "这个检索服务团队有几个人？你具体负责哪几个接口，哪部分是你独立完成的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有说明场景、难点和结果，看不出接口规模、性能或上线效果。",
+            "suggestion": "补充 S/T/A/R：业务场景是什么、接口的 QPS/延迟要求、你做了什么设计、最终结果如何（需有真实数据才写）。",
+            "likely_question": "你实现的检索接口大概承载多少请求量？有没有延迟或吞吐方面的指标要求，最后达到了吗？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "“功能测试”没有说明测试框架、覆盖范围、用例数量和是否自动化，无法验证测试能力。",
+            "suggestion": "写明使用的测试工具（如 pytest/httpx）、覆盖的接口与场景、用例数量及是否接入 CI；没有的信息不要编造。",
+            "likely_question": "你的功能测试是用什么框架写的？覆盖了哪些场景，比如异常入参、空结果、分页边界？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历中没有任何可量化的结果（接口数量、测试覆盖率、性能指标），全部是定性描述。",
+            "suggestion": "补充真实可核验的数字，如实现接口数、测试用例数、覆盖率、响应时间；若确实没有测量，面试中要能说明原因。",
+            "likely_question": "你负责的这部分工作，有没有可以量化的产出或效果指标？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Python / FastAPI / 测试",
+            "problem": "JD 职责是“实现可靠的检索接口”，简历未出现可靠性相关表述（如异常处理、日志、重试、幂等、监控）。",
+            "suggestion": "若做过可靠性相关工作，补充具体做法；若没做过，面试前准备说明你对接口可靠性的理解与可落地的方案。",
+            "likely_question": "“可靠的检索接口”你怎么理解？你会从哪些方面保证接口的可靠性？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历篇幅过短，项目经历只有一条职责句，教育经历无时间与课程信息，整体信息密度不足以支撑岗位匹配判断。",
+            "suggestion": "扩充项目背景、技术选型理由、个人职责与结果；教育经历补充起止时间（不写与岗位无关的个人信息）。",
+            "likely_question": "除了这一个项目，你还有没有其他后端开发经历可以介绍？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "在检索服务项目中担任开发成员",
+            "problem": "“开发成员”与“参与”搭配，角色定位模糊，既可能是核心开发也可能是边缘协助，存在表述与实际贡献不符的风险。",
+            "suggestion": "明确角色与产出对应关系，用“负责 X 模块，独立完成 Y”替代笼统的“开发成员”。",
+            "likely_question": "你在这个项目里是核心开发还是协助角色？哪部分代码是你亲手写的？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对口：简历明确写有“Python、FastAPI”，并提到“使用 Python 和 FastAPI 实现接口”。",
+          "有测试意识：简历提到“编写功能测试”，与 JD“能够说明个人贡献和测试方法”中的测试部分方向一致。",
+          "项目方向匹配岗位职责：参与的是“检索服务”开发，与 JD“实现可靠的检索接口”属于同一类业务。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 18.641000000061467,
+  "model_calls": 8
+}

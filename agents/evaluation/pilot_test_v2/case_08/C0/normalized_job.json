@@ -1,0 +1,25 @@
+{
+  "source_url": "",
+  "title": "平台工程",
+  "company": "虚构企业",
+  "city": "",
+  "salary": "",
+  "experience": "",
+  "education": "",
+  "published_text": "",
+  "published_at": null,
+  "responsibilities": [
+    "建设服务测试与可观测性"
+  ],
+  "requirements": [
+    "具备 CUDA 内核优化经验",
+    "能够说明个人贡献和测试方法"
+  ],
+  "keywords": [
+    "CUDA",
+    "内核优化",
+    "服务测试",
+    "可观测性"
+  ],
+  "summary": "负责平台服务的测试与可观测性建设"
+}

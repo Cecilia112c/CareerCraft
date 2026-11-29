@@ -1,0 +1,36 @@
+{
+  "purpose": "Source-faithful resume generation and evidence gap/conflict evaluation",
+  "public_profiles": 10,
+  "candidate_job_pairs": 20,
+  "facts": 80,
+  "dev_pairs": 4,
+  "test_pairs": 16,
+  "scenario_counts": {
+    "strong_fit": 4,
+    "partial_overlap": 4,
+    "missing_skill": 4,
+    "unsupported_metric": 4,
+    "conflict": 4
+  },
+  "input_language": "zh",
+  "source_languages": [
+    "zh",
+    "en"
+  ],
+  "privacy": "Pseudonymized model inputs; source audit URLs make records linkable, not anonymous.",
+  "excluded_fields": [
+    "real names",
+    "email",
+    "phone",
+    "birth date",
+    "home address",
+    "personal accounts"
+  ],
+  "rights": "No blanket license inferred. Curated short factual paraphrases only; not a licensed public redistribution release.",
+  "verification": "Public self-report provenance is checked; actual employment and numerical performance are not independently verified.",
+  "source_integrity": "Hash covers curated records, not full fetched HTML/PDF bytes. No claim of full web archive reproducibility.",
+  "bias": "Convenience sample of searchable AI resumes, not representative of job applicants; public resumes may be known to the model.",
+  "perturbations": "P99 metric and responsibility conflicts are controlled synthetic probes, not claims attributed to source authors.",
+  "personal_reference": "Separate personal_reference.json; excluded from public cohort and main metrics.",
+  "legacy_dataset": "Original data/ and pilot_test_v2/ remain separate and unchanged."
+}

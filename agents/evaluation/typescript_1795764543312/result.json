@@ -1,0 +1,12 @@
+{
+  "protocol_version": 4,
+  "implementation": "typescript",
+  "type": "deterministic_system_regression",
+  "real_model": false,
+  "exit_code": 0,
+  "tests": 21,
+  "passed": 21,
+  "failed": 0,
+  "duration_ms": 9862,
+  "status": "passed"
+}

@@ -1,0 +1,134 @@
+{
+  "id": "pub08",
+  "url": "https://shenmishajing.github.io/assets/resume.pdf",
+  "kind": "author_resume_pdf",
+  "skills": [
+    "Python",
+    "PyTorch",
+    "CUDA",
+    "Docker"
+  ],
+  "projects": [
+    "长程 Agent 评测",
+    "自适应更新系统",
+    "模型预训练"
+  ],
+  "facts": [
+    {
+      "id": "b_pub08_00",
+      "evidence_id": "profile:b_pub08_00",
+      "statement": "用工具依赖树程序化生成长程任务评测。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_01",
+      "evidence_id": "profile:b_pub08_01",
+      "statement": "任务包含文档检索、图像推理与代码分析。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark / tasks",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_02",
+      "evidence_id": "profile:b_pub08_02",
+      "statement": "研究交互次数和每步难度对 Agent 性能的影响。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark / scaling",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_03",
+      "evidence_id": "profile:b_pub08_03",
+      "statement": "以 CUSUM 触发器决定部署模型是否更新。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_04",
+      "evidence_id": "profile:b_pub08_04",
+      "statement": "复用监控轨迹选择批次在线学习数据。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin / rollouts",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_05",
+      "evidence_id": "profile:b_pub08_05",
+      "statement": "简历自报相对总是更新策略，更新任务减少 93%。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin / update jobs",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_06",
+      "evidence_id": "profile:b_pub08_06",
+      "statement": "用 Megatron-LM 与 TxT360 进行 1B 模型预训练。",
+      "project_id": "p_pub08_2",
+      "source_id": "pub08",
+      "locator": "p2 / 1B Model Pretraining",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_07",
+      "evidence_id": "profile:b_pub08_07",
+      "statement": "以小模型过滤语料并探索训练配置。",
+      "project_id": "p_pub08_2",
+      "source_id": "pub08",
+      "locator": "p2 / 1B Model Pretraining / data",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "e39bbcf6778722a4751ff3499132ef4f641cf1f55524992de3ea9081f06a97c6"
+}

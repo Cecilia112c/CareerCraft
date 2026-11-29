@@ -1,0 +1,16 @@
+[
+  {
+    "span": 1,
+    "step_id": "step_2d7b9f0faadb4dadbb09438444303233",
+    "started": 1121284.0782791,
+    "input_hash": "348a0f0931373669ba0f4346438e29dfd421ad1efaa1746d8c42426f2d7a6c72",
+    "message_characters": 1982,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 833,
+      "completion_tokens": 122
+    },
+    "seconds": 2.104744200129062
+  }
+]

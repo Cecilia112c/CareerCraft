@@ -1,0 +1,187 @@
+{
+  "case_id": "case_20",
+  "candidate_id": "candidate_10",
+  "arm": "C0",
+  "input_hash": "937c1ae152a9e7eb672da813c3c8fcab9074aa7d1158a0a64f19653c6ce96f02",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Java 和 MySQL 开发接口",
+            "status": "partial",
+            "quote": "使用 Java 和 MySQL 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Java 和 MySQL 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "用“参与”描述职责，看不出候选人具体负责哪些模块、写了哪些接口、承担多少工作量，个人贡献边界不清。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索结果分页与过滤接口 X 个”，并说明自己在团队中的分工范围。",
+            "likely_question": "这个检索服务里，哪几个接口是你亲手写的？从需求到上线你负责了哪一段？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Java 和 MySQL 实现接口并编写功能测试",
+            "problem": "只有动作没有结果：没有说明接口的业务场景、数据规模、上线效果，也没有说明测试覆盖了什么、发现了什么问题。",
+            "suggestion": "按 S/T/A/R 补全：项目背景与目标、接口的具体功能、测试用例设计与执行结果（如覆盖场景数、发现并修复的缺陷）。",
+            "likely_question": "你写的功能测试覆盖了哪些场景？有没有测出过真实缺陷，举一个例子。"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "",
+            "problem": "JD 职责要求“建设服务测试与可观测性”，简历只在个人简介中写了“聚焦服务测试与可观测性建设”，项目经历中完全没有可观测性（日志、指标、链路追踪、告警）相关内容。",
+            "suggestion": "若项目中有日志埋点、监控指标或告警配置经历，请具体写出用了什么、监控了什么指标；若确实没有，面试前需补齐可观测性基础知识并准备说明学习路径。",
+            "likely_question": "你做过哪些可观测性建设？比如给服务加过哪些指标或告警？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "“编写功能测试”没有说明测试方法（单元测试、接口测试、边界与异常用例）、框架和判定标准，无法判断测试能力深度。",
+            "suggestion": "补充测试框架（如 JUnit）、用例设计思路、覆盖的正常/异常场景数量及通过情况。",
+            "likely_question": "你的功能测试是怎么设计的？正常路径和异常路径各覆盖了哪些？用什么框架跑的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Java / MySQL",
+            "problem": "JD 关键词“接口”“测试方法”“可观测性”在简历中仅以名词罗列或一句话带过，没有落地描述，关键词密度低且缺乏支撑。",
+            "suggestion": "在项目条目中把关键词嵌入具体动作，例如“基于 Java 实现 REST 接口”“用 MySQL 设计检索结果表并优化查询”。",
+            "likely_question": "你实现的接口是 REST 风格吗？MySQL 表结构是怎么设计的？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "整份简历篇幅过短，项目经历仅一条且只有一行职责，教育经历无时间与课程信息，无法支撑“具备检索服务项目经验”的判断。",
+            "suggestion": "扩充项目条目为 3~5 条要点，补充项目周期、团队规模、技术栈使用细节；教育经历补充起止时间。",
+            "likely_question": "这个检索服务项目做了多久？团队几个人？你投入了多少时间？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "目标平台工程岗位，聚焦服务测试与可观测性建设",
+            "problem": "求职目标与项目经历之间缺少连接：简介声称聚焦测试与可观测性，但项目中没有对应的具体动作和成果。",
+            "suggestion": "在项目经历中补一条与测试/可观测性直接相关的要点，形成“目标—经历—成果”的闭环。",
+            "likely_question": "你说聚焦服务测试与可观测性，简历里哪段经历能证明这一点？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "具备检索服务项目经验",
+            "problem": "个人简介称“具备检索服务项目经验”，但项目经历中仅以“开发成员”身份出现且描述极简，经验深度可能被高估。",
+            "suggestion": "用可验证的细节支撑“经验”二字，如接口数量、数据量级、上线后的使用情况。",
+            "likely_question": "这个检索服务上线了吗？有多少用户或多少数据量？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对口：明确写出“Java、MySQL”，并在项目中“使用 Java 和 MySQL 实现接口”。",
+          "有测试意识：项目中提到“编写功能测试”，与 JD“说明测试方法”的要求方向一致。",
+          "求职目标清晰：个人简介写明“目标平台工程岗位，聚焦服务测试与可观测性建设”，与 JD 职责方向吻合。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Java 和 MySQL 开发接口",
+            "status": "covered",
+            "quote": "使用 Java 和 MySQL 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Java 和 MySQL 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、承担多少模块，无法判断个人贡献边界。",
+            "suggestion": "改为“独立负责 X 个接口（列出接口名或功能），完成从设计到联调的哪几步”，并明确团队规模与本人分工。",
+            "likely_question": "这个检索服务团队有几个人？你独立负责的是哪几个接口，从需求到上线你具体做了哪些环节？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Java 和 MySQL 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、QPS、响应时间、测试覆盖情况、发现并修复了什么问题都未体现。",
+            "suggestion": "补充结果层：接口数量与复杂度、测试用例条数、覆盖场景、上线后是否出过问题；没有量化数据就写清具体功能与验证结论。",
+            "likely_question": "你写的功能测试覆盖了哪些场景？有没有测出过真实缺陷，举一个例子。"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "“功能测试”没有说明测试方法（等价类、边界值、接口自动化、Postman/JUnit 等）和判定标准，无法验证测试能力。",
+            "suggestion": "写明测试手段与工具、用例设计方法、通过标准，以及是否做过回归或自动化。",
+            "likely_question": "你的功能测试是怎么设计和执行的？用的是手工还是自动化，用什么工具？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责为“建设服务测试与可观测性”，简历完全没有出现可观测性相关关键词（日志、指标、链路追踪、监控告警）。",
+            "suggestion": "若项目中有日志埋点、监控或告警经验，补充具体做法；若确实没有，面试前准备可观测性基础知识并说明学习计划，不要虚构。",
+            "likely_question": "你了解可观测性吗？日志、指标、链路追踪三者在排查线上问题时分别怎么用？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述缺少背景与规模（S/T）：检索服务面向什么业务、数据量多大、为什么需要这个接口，读者无法判断项目含金量。",
+            "suggestion": "补一句项目背景：服务对象、数据规模、接口承载的调用量，再写个人动作与结果。",
+            "likely_question": "这个检索服务是给谁用的？数据量和调用量大概是什么级别？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "技术关键词：Java / MySQL / 接口开发 / 功能测试",
+            "problem": "项目末尾重复罗列技能关键词，与“专业技能”栏内容重复，占用篇幅且无信息增量。",
+            "suggestion": "删除重复的关键词行，把篇幅让给项目背景、个人职责和结果。",
+            "likely_question": "（此条为简历结构问题，面试中一般不直接提问）"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历未体现 MySQL 的深度使用（表设计、索引、SQL 优化），仅出现“MySQL”一词，与“使用 MySQL 开发接口”的硬要求只算弱支撑。",
+            "suggestion": "补充接口中涉及的表结构设计、SQL 写法或索引使用情况；没有优化经验就如实写清使用范围。",
+            "likely_question": "你设计的接口涉及哪些表？有没有写过联表查询或加过索引，为什么这么加？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出“使用 Java 和 MySQL 实现接口并编写功能测试”，与 JD 的 Java/MySQL 接口开发要求直接对应。",
+          "项目经历中包含测试环节（“编写功能测试”），与岗位职责“建设服务测试”方向一致。",
+          "教育背景为计算机科学硕士，专业与平台工程岗位匹配。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 22.391000000061467,
+  "model_calls": 8
+}

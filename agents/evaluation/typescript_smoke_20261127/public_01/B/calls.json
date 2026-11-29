@@ -1,0 +1,26 @@
+[
+  {
+    "spec": "evaluation.draft",
+    "input_hash": "a46e00bf31e4d7255aec25ee6fba1013ca224ce9d2434e83e4ae7272f4a61460",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:21.928Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 5
+  },
+  {
+    "spec": "evaluation.review",
+    "input_hash": "d9b852f4872056d12a7938e92a22b0b6f8fc28f9f2299894c9c2f545dfd3161c",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:21.939Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 3
+  }
+]

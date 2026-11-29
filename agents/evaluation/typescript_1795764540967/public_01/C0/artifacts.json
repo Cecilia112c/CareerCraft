@@ -1,0 +1,128 @@
+[
+  {
+    "id": "9abef1d6-b284-4e80-9cdd-cf3597022fe5",
+    "user_id": 1,
+    "kind": "ResumeDraft",
+    "version": 1,
+    "subject": {
+      "resume_id": 1
+    },
+    "produced_by": {
+      "agent": "resume",
+      "spec_id": "resume.version"
+    },
+    "inputs": [
+      {
+        "id": "ac4af665-6c16-4aa3-b794-e0179518605b",
+        "version": 1,
+        "content_hash": "1e9a415da84b62760462881dc98abe84a0ebd524392c92f9f3e4e7fc5cca0d16"
+      },
+      {
+        "id": "09f8bb11-0c37-4a0f-b9ba-e8390edaa3d5",
+        "version": 1,
+        "content_hash": "25f5198669a510bbce32443af75b90d0c4bf9a3f1bf81d5cff0657acd2170716"
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "content_hash": "04748651acf11dafcde91fd209850d4efd19394a746015cbd893e38f2db12a7d",
+    "body": {
+      "resume_version": 1,
+      "job_id": 1
+    },
+    "created_at": "2026-11-27T07:29:01.513Z",
+    "schema_version": "1"
+  },
+  {
+    "id": "09f8bb11-0c37-4a0f-b9ba-e8390edaa3d5",
+    "user_id": 1,
+    "kind": "ResumeEvidence",
+    "version": 1,
+    "subject": {
+      "job_id": 1
+    },
+    "produced_by": {
+      "agent": "resume",
+      "spec_id": "resume.match",
+      "workflow_id": "d5339d3a-d557-41f2-9e14-093924f22737",
+      "step_id": "7871db47-d422-4412-88a0-3626151cff38"
+    },
+    "inputs": [
+      {
+        "id": "ac4af665-6c16-4aa3-b794-e0179518605b",
+        "version": 1,
+        "content_hash": "1e9a415da84b62760462881dc98abe84a0ebd524392c92f9f3e4e7fc5cca0d16"
+      }
+    ],
+    "sources": [],
+    "status": "active",
+    "content_hash": "25f5198669a510bbce32443af75b90d0c4bf9a3f1bf81d5cff0657acd2170716",
+    "body": {
+      "job_id": 1,
+      "matches": [
+        {
+          "req_id": "req_73ea7a312e9b",
+          "requirement": "熟悉 TypeScript 和 SQLite",
+          "coverage": "strong",
+          "evidence": [
+            {
+              "id": "profile:b_pub01_00",
+              "evidence_id": "profile:b_pub01_00",
+              "statement": "以 BM25、向量召回和 RRF 组合商品检索。",
+              "project_id": "p_pub01_0",
+              "shared_terms": []
+            }
+          ],
+          "reason": "资料包含相关技术"
+        }
+      ],
+      "missing_req_ids": [],
+      "fact_snapshot_hash": "d8a2c9652e10dddb52121336e1be58ea6792faec50d702509bea072ea21bdf6f"
+    },
+    "created_at": "2026-11-27T07:29:01.483Z",
+    "schema_version": "1"
+  },
+  {
+    "id": "ac4af665-6c16-4aa3-b794-e0179518605b",
+    "user_id": 1,
+    "kind": "JobBrief",
+    "version": 1,
+    "subject": {
+      "job_id": 1
+    },
+    "produced_by": {
+      "agent": "jd",
+      "spec_id": "jd.normalize"
+    },
+    "inputs": [],
+    "sources": [],
+    "status": "active",
+    "content_hash": "1e9a415da84b62760462881dc98abe84a0ebd524392c92f9f3e4e7fc5cca0d16",
+    "body": {
+      "title": "TypeScript Engineer",
+      "company": "Example Inc",
+      "city": "深圳",
+      "responsibilities": [
+        "开发用户接口"
+      ],
+      "skills": [
+        "TypeScript",
+        "SQLite"
+      ],
+      "summary": "{\"title\":\"AI Agent 应用工程师\",\"company\":\"实验设计岗位\",\"requirements\":[\"能说明并实现：以 BM25、向量召回和 RRF 组合商品检索。\",\"能说明并实现：商品检索使用 WANDS 的 42,994 件商品与 480 条查询。\"],\"responsibilities\":[\"负责商品检索 RAG相关模块的实现与验证\",\"能够区分个人职责、测试条件和未经确认的补充信息\"]}",
+      "requirements": [
+        {
+          "req_id": "req_73ea7a312e9b",
+          "text": "熟悉 TypeScript 和 SQLite",
+          "category": "must",
+          "skills": [
+            "TypeScript"
+          ],
+          "source_quote": ""
+        }
+      ]
+    },
+    "created_at": "2026-11-27T07:29:01.465Z",
+    "schema_version": "1"
+  }
+]

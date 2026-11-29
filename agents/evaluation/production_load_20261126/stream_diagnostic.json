@@ -1,0 +1,30 @@
+[
+  {
+    "trial": 0,
+    "ttft_seconds": 0.4167681001126766,
+    "total_seconds": 1.618229400133714,
+    "characters": 355,
+    "status": "ok"
+  },
+  {
+    "trial": 1,
+    "ttft_seconds": 0.5984620999079198,
+    "total_seconds": 1.737003899877891,
+    "characters": 337,
+    "status": "ok"
+  },
+  {
+    "trial": 2,
+    "ttft_seconds": 0.49694709992036223,
+    "total_seconds": 1.885818300070241,
+    "characters": 370,
+    "status": "ok"
+  },
+  {
+    "trial": 3,
+    "ttft_seconds": 0.6818294001277536,
+    "total_seconds": 1.8975281999446452,
+    "characters": 353,
+    "status": "ok"
+  }
+]

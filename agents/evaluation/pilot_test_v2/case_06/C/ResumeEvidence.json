@@ -1,0 +1,28 @@
+{
+  "job_id": null,
+  "matches": [
+    {
+      "req_id": "req_1_ac69992585",
+      "requirement": "能够使用 TypeScript 和 Vue 开发接口",
+      "coverage": "strong",
+      "evidence": [
+        {
+          "evidence_id": "profile:b_2",
+          "statement": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。",
+          "shared_terms": 2
+        }
+      ],
+      "reason": "证据 profile:b_2 明确说明使用 TypeScript 和 Vue 实现接口，直接满足该要求。"
+    },
+    {
+      "req_id": "req_2_2223575e15",
+      "requirement": "能够说明个人贡献和测试方法",
+      "coverage": "none",
+      "evidence": [],
+      "reason": "没有找到相关的已确认事实"
+    }
+  ],
+  "missing_req_ids": [
+    "req_2_2223575e15"
+  ]
+}

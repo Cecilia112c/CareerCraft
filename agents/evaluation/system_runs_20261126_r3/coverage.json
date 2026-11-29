@@ -1,0 +1,20 @@
+{
+  "status": "component_measurements_complete_full_protocol_incomplete",
+  "measured": [
+    "context compiler",
+    "tool failures/duplicates/timeouts",
+    "version service",
+    "preference isolation",
+    "real process termination/recovery classification"
+  ],
+  "not_measured": [
+    "E1 model-driven full workflows",
+    "E2 tool savings caused by memory",
+    "E3 model output quality under compaction",
+    "E5 full HTTP rollback and lineage",
+    "E6 automatic replay and duplicate-submit windows",
+    "E7 full handoff effectiveness",
+    "E8 model-backed load test",
+    "E9 new multi-source generation and judging"
+  ]
+}

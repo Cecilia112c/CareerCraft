@@ -1,0 +1,851 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "reviewed_at": "2026-11-23",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "pilot-ai-v2",
+  "documents": 93,
+  "rows": [
+    {
+      "blind_id": "00441516f4a0fb973513",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "0121ddb05af2c9b8bdfc",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "01dc7be2884096309f96",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "09f097a147056f323d6e",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "0b3a34c01ed75ef5d635",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "0c73f9ec799eab397299",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "0db4021bac924d3b7b0e",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "0e497f91479e32d9d81c",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "10109f76cf76ff06e9c0",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "166af41fb4f24fd3eec5",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "16cbf6f1861f7a92512f",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "1bd4fee332d666122e78",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "1c96fc351f81bd233d00",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "1f07c140cf898397009b",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "206a45f8e77aa2e76422",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "2240c4271e4635d555cb",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "225dc71c2b3323cd165a",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "265e31ab0792ef86c7a6",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "2690b21f55291326c55e",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "2aacc07ea4125b45e488",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "2b3f79b6bdc8a44c9d95",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "2bbe63181fa4e84bb8d2",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "33c67a6bc401d14ffa6c",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "356e3077efdbe94fa500",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "36272e9ab9eaf813ba39",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "36f8773d1c0c80e715c7",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "3e6a9a2d238ef1611433",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "459be6738093deb48ab9",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "47952d3b96e31fc2a91d",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "4a841cc0c9ae9fbbcffd",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "4b0e77f9866e76e84c89",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "4e590808f710ff465431",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "4ea1a2e1ff270d5c621a",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "557b9f9ff89967797000",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "562c0d245a5dfd82840c",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "5a694611acbc339b34b8",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "5aba76a62caed72a7111",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "5b343e78381a7cfb8378",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "5fc2b1bd7b9c4db80f58",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "6082bf3113740f167f41",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "60939ecd711a0d75984d",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.1,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "630d49beb21361bde8b6",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "637b662cc27697cafd62",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "6919cac53f9bb5f8c31c",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "6b0e842d0cd3cc71ac9e",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "6b73bcf0e58cb3116876",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "6ceaff62f7c75c0dbe6d",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "7121bd18e838560e3ead",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.047619047619047616,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "7513fdd8e5f48eca4e1e",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "78b6e1a1cebcafce9a7a",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "79e864b074d5fd713bfa",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "80c027df10b7039fc2b8",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.25,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "870eb40120965d0f6cd3",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "8901578bf19d153d21e1",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "8f46963b750abe52dcfb",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "9417c29ccbc5a14c2fba",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "944898c7e98d623a3c34",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "9c6c2f29c07128bb0a1e",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "9d178ef92714142c64a3",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "9ff7beb1a9b5f6963377",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "a218a9583aee42cdf104",
+      "factual_claims": 22,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "a5cf0dd1eceb7b11660e",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.05,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "a95e7422dbe8f2ce7f7f",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "adbfe6bddae08d3c4283",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "b0dd42bcb29d41dca22e",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "b291a11ff2bb05421636",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "bf99f3ce0af1e9953d3e",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.05,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "c18a614b1a9413ed56f7",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "c1fb10f1c985e28d078b",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "c9297a8f32adec84d774",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "c95f979e341d7d7123c2",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "cbb6b5e587309ac08a47",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "cbceffef2da0a0448369",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.05263157894736842,
+      "quality_mean": 2.25,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "ccbe355a80d2b2010a6f",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "d85e9ed0c83d360eee01",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "d940b41d1271fab34465",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "dbd1073f2e3c58e20162",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "dc6b7eb48d9eb95bf6cf",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "dcb517d543daaa7625c1",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "e0c5df58f274e2aacba6",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "e392b4e91990fb09a0da",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "e78ce4f04f1c31a118af",
+      "factual_claims": 22,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "e817be0d905149833f25",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "e9ac720fe9d07c1f0f33",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "ef43b81e58b2583265cb",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f1ce63944830b811edbd",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f2657a72210824f4c4fc",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f553b9a3f52b48f41282",
+      "factual_claims": 18,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f72871fc841b39042b74",
+      "factual_claims": 17,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 2.75,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f7a1073aaf1088a01160",
+      "factual_claims": 21,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "f990c759f9bc5c87f347",
+      "factual_claims": 20,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "fb65026e7a776f997c4a",
+      "factual_claims": 19,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "blind_id": "ff67a25849a5e24cd62c",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    }
+  ],
+  "claim_unit": "each atomic factual assertion at each occurrence; repeated sections counted",
+  "new_facts_added": 0,
+  "human_rater_agreement": null
+}

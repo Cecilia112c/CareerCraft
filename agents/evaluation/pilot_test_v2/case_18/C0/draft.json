@@ -1,0 +1,61 @@
+{
+  "basic": {
+    "name": "虚构候选人9",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "平台工程｜Python / SQL",
+    "summary": "计算机科学硕士，掌握 Python 与 SQL，参与检索服务项目。目标平台工程岗位，关注服务测试与可观测性建设。",
+    "headline_evidence_ids": [],
+    "summary_evidence_ids": [],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "ehmgyn0",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_8",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_8",
+          "text": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试。",
+          "evidence_ids": [
+            "profile:b_8"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Python",
+        "SQL",
+        "功能测试"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

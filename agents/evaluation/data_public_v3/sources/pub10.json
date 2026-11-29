@@ -1,0 +1,137 @@
+{
+  "id": "pub10",
+  "url": "https://blog.aiyly.com/about/",
+  "kind": "author_community_blog_resume",
+  "skills": [
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "FastAPI",
+    "Redis",
+    "RabbitMQ",
+    "Docker"
+  ],
+  "projects": [
+    "多模态设计 Agent",
+    "任务与账本",
+    "页面发布服务"
+  ],
+  "facts": [
+    {
+      "id": "b_pub10_00",
+      "evidence_id": "profile:b_pub10_00",
+      "statement": "将固定 LangGraph 编排迁移为自研 ReAct 循环。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "工作经历 / Packify / 多模态 Agent 运行时",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_01",
+      "evidence_id": "profile:b_pub10_01",
+      "statement": "工具执行前校验权限、计费条件和参数。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "多模态 Agent 运行时 / 结构化动作",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_02",
+      "evidence_id": "profile:b_pub10_02",
+      "statement": "用持久化事件与游标同步任务增量状态。",
+      "project_id": "p_pub10_0",
+      "source_id": "pub10",
+      "locator": "并发执行与失败恢复",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_03",
+      "evidence_id": "profile:b_pub10_03",
+      "statement": "原子提交任务状态和产物以支持刷新后恢复。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "并发执行与失败恢复 / 原子提交",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_04",
+      "evidence_id": "profile:b_pub10_04",
+      "statement": "以用户级行锁串行扣费，保持用户间并行。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "任务与账本一致性",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_05",
+      "evidence_id": "profile:b_pub10_05",
+      "statement": "支付回调执行校验和去重，避免重复入账。",
+      "project_id": "p_pub10_1",
+      "source_id": "pub10",
+      "locator": "任务与账本一致性 / 回调",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_06",
+      "evidence_id": "profile:b_pub10_06",
+      "statement": "以 RabbitMQ 将页面发布拆成独立 Worker。",
+      "project_id": "p_pub10_2",
+      "source_id": "pub10",
+      "locator": "海外站 / 独立发布 Worker",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub10_07",
+      "evidence_id": "profile:b_pub10_07",
+      "statement": "灰度约 9,570 页、7 种语言发布实测由约 400 秒降到 157 秒。",
+      "project_id": "p_pub10_2",
+      "source_id": "pub10",
+      "locator": "海外站 / 发布性能",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "7b3a2f50f17ab5b3a1c8f3c1839088ab50dc9d04422b60dcfeb9ef6492d58dc6"
+}

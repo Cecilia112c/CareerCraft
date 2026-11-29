@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-26",
+  "cases": [
+    "public_01",
+    "public_02",
+    "public_03",
+    "public_04",
+    "public_05",
+    "public_06",
+    "public_07",
+    "public_08",
+    "public_09",
+    "public_10",
+    "public_11",
+    "public_12",
+    "public_13",
+    "public_14",
+    "public_15",
+    "public_16",
+    "public_17",
+    "public_18",
+    "public_19",
+    "public_20"
+  ],
+  "model": "deepseek-chat",
+  "scope": "production HTTP path completion, not A/B quality regrading",
+  "auth": "isolated identity dependency; production resource authorization retained",
+  "pending_supplements": "not sent; no claim this reruns v3 controlled-conflict comparison",
+  "api_routes": [
+    "jobs/import",
+    "resumes",
+    "workflow/resume",
+    "versions",
+    "rollback",
+    "interviews"
+  ],
+  "roundtrip": "v1 -> edit -> rollback v1 -> edit again",
+  "source_hash": "20a1e1af9dd71ebbd681c25656a36d5927d91c3edccb62638eceba5651f5ddd9"
+}

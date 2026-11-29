@@ -1,0 +1,38 @@
+{
+  "none": {
+    "correct": 5,
+    "tasks": 5,
+    "tool_executions": 5,
+    "model_attempts": 10,
+    "seconds": 8.584341999609023,
+    "prompt_tokens": 7656,
+    "completion_tokens": 233
+  },
+  "working": {
+    "correct": 5,
+    "tasks": 5,
+    "tool_executions": 5,
+    "model_attempts": 10,
+    "seconds": 6.714424300240353,
+    "prompt_tokens": 8448,
+    "completion_tokens": 234
+  },
+  "long": {
+    "correct": 5,
+    "tasks": 5,
+    "tool_executions": 5,
+    "model_attempts": 10,
+    "seconds": 7.966136999661103,
+    "prompt_tokens": 7656,
+    "completion_tokens": 233
+  },
+  "both": {
+    "correct": 5,
+    "tasks": 5,
+    "tool_executions": 5,
+    "model_attempts": 10,
+    "seconds": 8.838105100439861,
+    "prompt_tokens": 8448,
+    "completion_tokens": 233
+  }
+}

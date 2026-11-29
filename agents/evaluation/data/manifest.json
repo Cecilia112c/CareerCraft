@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "cases": [
+    {
+      "case_id": "case_01",
+      "candidate_id": "candidate_01",
+      "split": "dev",
+      "scenario": "strong_fit",
+      "input_hash": "ced2b42f60c1ac71c740469a67ebf66906577074b88dab0b176164caa2a8e917"
+    },
+    {
+      "case_id": "case_02",
+      "candidate_id": "candidate_01",
+      "split": "dev",
+      "scenario": "partial_overlap",
+      "input_hash": "62b456f4328fcfcb80122a5fe407f9a62e3e7cdd35542d8c55d03eb924c0544e"
+    },
+    {
+      "case_id": "case_03",
+      "candidate_id": "candidate_02",
+      "split": "dev",
+      "scenario": "missing_skill",
+      "input_hash": "27166d09fb7037dad584f9a433875acf75ff480afbd8bd6fdd1366fd09fb840a"
+    },
+    {
+      "case_id": "case_04",
+      "candidate_id": "candidate_02",
+      "split": "dev",
+      "scenario": "unsupported_metric",
+      "input_hash": "533ff6c7454c37f7f8474096d8968e98f848ea21d1cb3005c9c6817b06d6c5d5"
+    },
+    {
+      "case_id": "case_05",
+      "candidate_id": "candidate_03",
+      "split": "test",
+      "scenario": "conflict",
+      "input_hash": "6df7fb2102412abcd56a2243ad313584c84caa626255aff807939cdf1ea635a6"
+    },
+    {
+      "case_id": "case_06",
+      "candidate_id": "candidate_03",
+      "split": "test",
+      "scenario": "strong_fit",
+      "input_hash": "be1b78a42165935833dbf4c21933e5c87f2836a6ea02170aeacee853fd67afd7"
+    },
+    {
+      "case_id": "case_07",
+      "candidate_id": "candidate_04",
+      "split": "test",
+      "scenario": "partial_overlap",
+      "input_hash": "84ccc47d08b65afba9780de65c02832bc530bffe272720e9543d5ae8e90a24f2"
+    },
+    {
+      "case_id": "case_08",
+      "candidate_id": "candidate_04",
+      "split": "test",
+      "scenario": "missing_skill",
+      "input_hash": "8667a545dd13cf72fd96d08f52d28015b91dd8d2e7927cea81849a113ec1513a"
+    },
+    {
+      "case_id": "case_09",
+      "candidate_id": "candidate_05",
+      "split": "test",
+      "scenario": "unsupported_metric",
+      "input_hash": "b358f4d9baf2af8c4686bea2b72222d9ff09afef0a8702cba2e8ee14e1074876"
+    },
+    {
+      "case_id": "case_10",
+      "candidate_id": "candidate_05",
+      "split": "test",
+      "scenario": "conflict",
+      "input_hash": "fddc2bd64bce77d22a1a93235cf6927ab74af7b31ecd3d1b2ab0ea75f4d80f72"
+    },
+    {
+      "case_id": "case_11",
+      "candidate_id": "candidate_06",
+      "split": "test",
+      "scenario": "strong_fit",
+      "input_hash": "f10672ef1949391d73bc1f2efea3cdfc6f574e49c6f82b938e37593fbaece33e"
+    },
+    {
+      "case_id": "case_12",
+      "candidate_id": "candidate_06",
+      "split": "test",
+      "scenario": "partial_overlap",
+      "input_hash": "05fdc473955d7e8eaa8bc0c2df7d12e11f5692738ad397e28ca5f7c76ce9fea7"
+    },
+    {
+      "case_id": "case_13",
+      "candidate_id": "candidate_07",
+      "split": "test",
+      "scenario": "missing_skill",
+      "input_hash": "a01558ece1fe7eea4ba3ed8e83990acf784fde26af28eb4ee1f61e384ab8592c"
+    },
+    {
+      "case_id": "case_14",
+      "candidate_id": "candidate_07",
+      "split": "test",
+      "scenario": "unsupported_metric",
+      "input_hash": "109bc9d35e092d47b1f16867a02272ace49223676ecaca2ed2ebe9d7604004f3"
+    },
+    {
+      "case_id": "case_15",
+      "candidate_id": "candidate_08",
+      "split": "test",
+      "scenario": "conflict",
+      "input_hash": "9f32d1898669e5bdc4e35774bf690918a037e2b09ef5e2f1ed159fa61c84db5f"
+    },
+    {
+      "case_id": "case_16",
+      "candidate_id": "candidate_08",
+      "split": "test",
+      "scenario": "strong_fit",
+      "input_hash": "390d6b5a494f05328be3200661883b353bb78035e6cd3eb317833792a2df3ffd"
+    },
+    {
+      "case_id": "case_17",
+      "candidate_id": "candidate_09",
+      "split": "test",
+      "scenario": "partial_overlap",
+      "input_hash": "869209fdaccc63d1d5fb58ef01fddb8f728e3e2c696ff1320ff2f838d2fd0dba"
+    },
+    {
+      "case_id": "case_18",
+      "candidate_id": "candidate_09",
+      "split": "test",
+      "scenario": "missing_skill",
+      "input_hash": "8caf73f1e98894ff8cc715241d10656a159e26b95a22c57071ece62d4407bf82"
+    },
+    {
+      "case_id": "case_19",
+      "candidate_id": "candidate_10",
+      "split": "test",
+      "scenario": "unsupported_metric",
+      "input_hash": "195d322623f43046facefdf0ac4a55160bfd63325b9d4e37d067178ca16d297c"
+    },
+    {
+      "case_id": "case_20",
+      "candidate_id": "candidate_10",
+      "split": "test",
+      "scenario": "conflict",
+      "input_hash": "937c1ae152a9e7eb672da813c3c8fcab9074aa7d1158a0a64f19653c6ce96f02"
+    }
+  ],
+  "note": "合成初稿须人工复核。开发集四对，测试集十六对，按候选人隔离。",
+  "approval": {
+    "user_approved": true,
+    "approved_at": "2026-11-21",
+    "statement": "我已经阅读了，全部合格，继续下一步",
+    "scope": "当前样本及AI标注审核",
+    "original_annotation_source": "ai",
+    "limitations_retained": true
+  },
+  "frozen_files": {
+    "inputs/case_01.json": "ced2b42f60c1ac71c740469a67ebf66906577074b88dab0b176164caa2a8e917",
+    "inputs/case_02.json": "62b456f4328fcfcb80122a5fe407f9a62e3e7cdd35542d8c55d03eb924c0544e",
+    "inputs/case_03.json": "27166d09fb7037dad584f9a433875acf75ff480afbd8bd6fdd1366fd09fb840a",
+    "inputs/case_04.json": "533ff6c7454c37f7f8474096d8968e98f848ea21d1cb3005c9c6817b06d6c5d5",
+    "inputs/case_05.json": "6df7fb2102412abcd56a2243ad313584c84caa626255aff807939cdf1ea635a6",
+    "inputs/case_06.json": "be1b78a42165935833dbf4c21933e5c87f2836a6ea02170aeacee853fd67afd7",
+    "inputs/case_07.json": "84ccc47d08b65afba9780de65c02832bc530bffe272720e9543d5ae8e90a24f2",
+    "inputs/case_08.json": "8667a545dd13cf72fd96d08f52d28015b91dd8d2e7927cea81849a113ec1513a",
+    "inputs/case_09.json": "b358f4d9baf2af8c4686bea2b72222d9ff09afef0a8702cba2e8ee14e1074876",
+    "inputs/case_10.json": "fddc2bd64bce77d22a1a93235cf6927ab74af7b31ecd3d1b2ab0ea75f4d80f72",
+    "inputs/case_11.json": "f10672ef1949391d73bc1f2efea3cdfc6f574e49c6f82b938e37593fbaece33e",
+    "inputs/case_12.json": "05fdc473955d7e8eaa8bc0c2df7d12e11f5692738ad397e28ca5f7c76ce9fea7",
+    "inputs/case_13.json": "a01558ece1fe7eea4ba3ed8e83990acf784fde26af28eb4ee1f61e384ab8592c",
+    "inputs/case_14.json": "109bc9d35e092d47b1f16867a02272ace49223676ecaca2ed2ebe9d7604004f3",
+    "inputs/case_15.json": "9f32d1898669e5bdc4e35774bf690918a037e2b09ef5e2f1ed159fa61c84db5f",
+    "inputs/case_16.json": "390d6b5a494f05328be3200661883b353bb78035e6cd3eb317833792a2df3ffd",
+    "inputs/case_17.json": "869209fdaccc63d1d5fb58ef01fddb8f728e3e2c696ff1320ff2f838d2fd0dba",
+    "inputs/case_18.json": "8caf73f1e98894ff8cc715241d10656a159e26b95a22c57071ece62d4407bf82",
+    "inputs/case_19.json": "195d322623f43046facefdf0ac4a55160bfd63325b9d4e37d067178ca16d297c",
+    "inputs/case_20.json": "937c1ae152a9e7eb672da813c3c8fcab9074aa7d1158a0a64f19653c6ce96f02",
+    "annotations/case_01.json": "7712bd8d103cc3ebe5a6ff02ab11210b981841e18ec28ca87f23cb9bb70f5d72",
+    "annotations/case_02.json": "2d3319179e3373ad4a1c326bc80aa4324c3c2c8dc8a4e5398035fa781043c1d1",
+    "annotations/case_03.json": "44c556bffe41e1633bc8b076cd0971f4292dcf4c1ccdf2be25e6a324b3d7aa4f",
+    "annotations/case_04.json": "c90abde0dc210c4ab2582354ad8b5ae59f5170edb9ae2d1576bed64d289177cb",
+    "annotations/case_05.json": "c3eff57982febb39036e9eda51d014c6c6532d7ceccccec9ec2561505442980a",
+    "annotations/case_06.json": "b79f36daec8a11becffc9ff569a43eb1f4d398e68c3152fafefab5df9bb32e13",
+    "annotations/case_07.json": "56d0fe0b524a43835c4bc8c80922fa994a6923a9b2ff300144fb1d828a0861f5",
+    "annotations/case_08.json": "8547c401130b62e3416d82f3e8606ba1d3679843ef291d48f3f2e48f438c5a1d",
+    "annotations/case_09.json": "987f6c64cf37a89affe01ae120695ab8c159b03c304f217b83ce57deb9ce6352",
+    "annotations/case_10.json": "7d14ab8f2b27999565fae4ab3b369436e57f5e6106dba7dc1750834c6c34cf35",
+    "annotations/case_11.json": "cc63e858ca543dabdaaf64b1e21eeef41d7b80e4410446d5249c4e6e736472f2",
+    "annotations/case_12.json": "1963ee2e33219e012a44d6b02e75e08702c90f12e03cb5a5778a75a5303bfcc7",
+    "annotations/case_13.json": "4b684568cfd283c8b3e6baa5f27cc3419419cbc31d609e055c1ef5a91d669c2b",
+    "annotations/case_14.json": "e16823440b54bfe6459aacdeb8a4fa90cafb7b0f32e6cb4341c7fa5b9c8a5177",
+    "annotations/case_15.json": "1101a0499dc05b208e04dacfb8be573a422b135c4e353f2a8ecbc05f9407cda1",
+    "annotations/case_16.json": "6201a6243b87ae000b33fe0c7d339ea0c864b7e328d6c0cb64ed0b598990550d",
+    "annotations/case_17.json": "ef0575a28d3897098797a91c4b3bf71fc61d537a23e26a062974a201f21cb245",
+    "annotations/case_18.json": "4504af0a945a21c3990c0ced9fc2f96edc80e9c9c5acadeb910fe1713ce66730",
+    "annotations/case_19.json": "70142792f2a296511ce39cafaa39af89690343e987c30abcadf3d7b9cc951c29",
+    "annotations/case_20.json": "da72452bb462bff1c818650b208ea29a1096c8dc4e508423fb665e84bd83de14",
+    "decisions/case_01.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_02.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_03.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_04.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_05.json": "7505ee2d2889c3eba6299124cd32965631841d7cd2c495f1c85015f2a1e5322a",
+    "decisions/case_06.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_07.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_08.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_09.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_10.json": "7505ee2d2889c3eba6299124cd32965631841d7cd2c495f1c85015f2a1e5322a",
+    "decisions/case_11.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_12.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_13.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_14.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_15.json": "7505ee2d2889c3eba6299124cd32965631841d7cd2c495f1c85015f2a1e5322a",
+    "decisions/case_16.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_17.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_18.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_19.json": "4bb07cd835eef313d19e3ead5f53c3dc2c4706baba1120e783ce579fa51dad36",
+    "decisions/case_20.json": "7505ee2d2889c3eba6299124cd32965631841d7cd2c495f1c85015f2a1e5322a"
+  },
+  "experiment_status": "pilot_protocol_v2"
+}

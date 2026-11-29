@@ -1,0 +1,44 @@
+{
+  "conditions": [
+    {
+      "condition": "strong_blue",
+      "evidence_id": "art_1b76b6a107b24580a04c151adf4a0c31",
+      "status": "done",
+      "result": {
+        "resume_id": 1,
+        "version": 1,
+        "warnings": [
+          "个人简介缺少可引用的已确认依据，已保留原文"
+        ]
+      },
+      "initial_request_hashes": [
+        "7abf4223ba527392ff98e5571328e1995703238efe8100ba520f494d73537ca6",
+        "94eb6da94ac1f7803922436950f0d811a5ce5efd7069fc6ecb3fa3e024d6b0af",
+        "a9aeae8451219bc8a658657e4e1f36dc10f978352cde7c62527385fa94463b71",
+        "aa38fd828e6e2ded0552675064f02ed6a7222786c1078e1f6f6b9ffa4d2a944f"
+      ],
+      "marker_visible": true
+    },
+    {
+      "condition": "none_red",
+      "evidence_id": "art_63f3b072991c46519c882c89d6bb4dc9",
+      "status": "done",
+      "result": {
+        "resume_id": 1,
+        "version": 1,
+        "warnings": [
+          "个人简介缺少可引用的已确认依据，已保留原文"
+        ]
+      },
+      "initial_request_hashes": [
+        "1cf5799bbb00c71de78e49977578ec06e44415e1a880f77abf9eb0cf32ee5cd1",
+        "c2f6cf1d2036464cdf5eb7810bac99de12d377a9a38ea5ccbc7646d8ac2741d7",
+        "cf9885f0e1c2ea16d5211e74ac02a9b2726814c4f018ed44b79ce45c3299ec1b",
+        "ef1724ae924eaec8791ef3416e73b76bf860d078520fb16006b5970f688753e3"
+      ],
+      "marker_visible": true
+    }
+  ],
+  "initial_inputs_equal": false,
+  "scope": "whether matched artifact content actually reaches production writer; no invented communication bus"
+}

@@ -1,0 +1,205 @@
+{
+  "case_id": "public_06",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "strong_fit",
+  "facts": [
+    {
+      "id": "b_pub03_00",
+      "evidence_id": "profile:b_pub03_00",
+      "statement": "扩展代码 Agent 的并行工具调用。",
+      "project_id": "p_pub03_0",
+      "source_id": "pub03",
+      "locator": "Experience / Zerg AI / ZTC",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_01",
+      "evidence_id": "profile:b_pub03_01",
+      "statement": "使用 worktree 隔离后台 Agent 的代码修改。",
+      "project_id": "p_pub03_0",
+      "source_id": "pub03",
+      "locator": "Zerg AI / ZTC",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_02",
+      "evidence_id": "profile:b_pub03_02",
+      "statement": "加入上下文压缩与跨会话流恢复。",
+      "project_id": "p_pub03_0",
+      "source_id": "pub03",
+      "locator": "Zerg AI / ZTC",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_03",
+      "evidence_id": "profile:b_pub03_03",
+      "statement": "以 Rust FUSE 客户端连接云端 Agent 文件工作区。",
+      "project_id": "p_pub03_1",
+      "source_id": "pub03",
+      "locator": "Zerg AI / ZergBox",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_04",
+      "evidence_id": "profile:b_pub03_04",
+      "statement": "文件协议支持撤销访问和并发修改检测。",
+      "project_id": "p_pub03_1",
+      "source_id": "pub03",
+      "locator": "ZergBox / filesystem protocol",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_05",
+      "evidence_id": "profile:b_pub03_05",
+      "statement": "构建带检查点恢复的 CI runner 池。",
+      "project_id": "p_pub03_1",
+      "source_id": "pub03",
+      "locator": "Zerg AI / Zergstack",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_06",
+      "evidence_id": "profile:b_pub03_06",
+      "statement": "通过专家裁剪与 mxfp4 量化压缩模型。",
+      "project_id": "p_pub03_2",
+      "source_id": "pub03",
+      "locator": "Projects / Apple Silicon LLMs",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub03_07",
+      "evidence_id": "profile:b_pub03_07",
+      "statement": "自报模型由 69GB 压缩到 14GB，目标为 24GB 设备无交换运行。",
+      "project_id": "p_pub03_2",
+      "source_id": "pub03",
+      "locator": "Apple Silicon LLMs / Ornith",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：以 Rust FUSE 客户端连接云端 Agent 文件工作区。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub03_03"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：文件协议支持撤销访问和并发修改检测。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub03_04"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本03"
+    },
+    "skills": [
+      "TypeScript",
+      "Rust",
+      "PostgreSQL",
+      "MLX",
+      "GitHub Actions"
+    ],
+    "projects": [
+      {
+        "id": "p_pub03_0",
+        "name": "代码 Agent Runtime",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_00",
+            "text": "扩展代码 Agent 的并行工具调用。"
+          },
+          {
+            "id": "b_pub03_01",
+            "text": "使用 worktree 隔离后台 Agent 的代码修改。"
+          },
+          {
+            "id": "b_pub03_02",
+            "text": "加入上下文压缩与跨会话流恢复。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub03_1",
+        "name": "Agent 云工作区",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_03",
+            "text": "以 Rust FUSE 客户端连接云端 Agent 文件工作区。"
+          },
+          {
+            "id": "b_pub03_04",
+            "text": "文件协议支持撤销访问和并发修改检测。"
+          },
+          {
+            "id": "b_pub03_05",
+            "text": "构建带检查点恢复的 CI runner 池。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub03_2",
+        "name": "端侧模型压缩",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_06",
+            "text": "通过专家裁剪与 mxfp4 量化压缩模型。"
+          },
+          {
+            "id": "b_pub03_07",
+            "text": "自报模型由 69GB 压缩到 14GB，目标为 24GB 设备无交换运行。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

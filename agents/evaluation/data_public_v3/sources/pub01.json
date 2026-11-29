@@ -1,0 +1,136 @@
+{
+  "id": "pub01",
+  "url": "https://www.zhengyang.xin/resume",
+  "kind": "author_resume_html",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "SQLite",
+    "BM25",
+    "RRF"
+  ],
+  "projects": [
+    "商品检索 RAG",
+    "运维诊断 Runtime",
+    "公文抽取工作流"
+  ],
+  "facts": [
+    {
+      "id": "b_pub01_00",
+      "evidence_id": "profile:b_pub01_00",
+      "statement": "以 BM25、向量召回和 RRF 组合商品检索。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "核心项目 / Commerce Search RAG",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_01",
+      "evidence_id": "profile:b_pub01_01",
+      "statement": "商品检索使用 WANDS 的 42,994 件商品与 480 条查询。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "Commerce Search RAG / 数据口径",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_02",
+      "evidence_id": "profile:b_pub01_02",
+      "statement": "固定 Top-10 评测中 nDCG@10 由 0.6667 变为 0.7476。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "Commerce Search RAG / 指标",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_03",
+      "evidence_id": "profile:b_pub01_03",
+      "statement": "将单 Agent 调查与确定性 Runtime 分离。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 架构",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_04",
+      "evidence_id": "profile:b_pub01_04",
+      "statement": "写动作经过人工审批，并在执行后验证。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 执行控制",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_05",
+      "evidence_id": "profile:b_pub01_05",
+      "statement": "Runtime 评测覆盖 10 个场景，设置独立复核与来源检查。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 评测",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_06",
+      "evidence_id": "profile:b_pub01_06",
+      "statement": "组合规则、置信度判断和 LLM 复核完成标题姓名抽取。",
+      "project_id": "p_pub01_2",
+      "source_id": "pub01",
+      "locator": "Agentic Workflow",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_07",
+      "evidence_id": "profile:b_pub01_07",
+      "statement": "标题抽取在冻结测试集上自报准确率 99.8%。",
+      "project_id": "p_pub01_2",
+      "source_id": "pub01",
+      "locator": "Agentic Workflow / 指标",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "29abcdcaeb4d349a7c4764b84f9593184081d0f0feb0f7277d53175cdd3f63d7"
+}

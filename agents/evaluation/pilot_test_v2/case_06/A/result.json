@@ -1,0 +1,14 @@
+{
+  "case_id": "case_06",
+  "candidate_id": "candidate_03",
+  "arm": "A",
+  "input_hash": "be1b78a42165935833dbf4c21933e5c87f2836a6ea02170aeacee853fd67afd7",
+  "rounds": [],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "one_shot",
+  "seconds": 1.9060000000754371,
+  "model_calls": 1
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-23",
+  "frozen_files_verified": 60,
+  "unique_runs": 64,
+  "reviewed_documents": 93,
+  "scored_document_mappings": 128,
+  "regression_tests_passed": 40,
+  "command": "D:/Anaconda/envs/agent/python.exe -m pytest agents/evaluation tests/test_workflow_gate.py tests/test_grounding_plan_d.py tests/test_isolation.py tests/test_parallel_workflow_context.py tests/test_interview_projection.py tests/test_harness.py -q",
+  "real_process_crash_tests_run": false,
+  "scope": "pilot_with_ai_proxy_review",
+  "planned_runs": 64,
+  "recorded_runs": 64,
+  "done": 63,
+  "rejected": 1,
+  "waiting_user": 0,
+  "failed": 0,
+  "running": 0
+}

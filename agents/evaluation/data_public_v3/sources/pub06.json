@@ -1,0 +1,137 @@
+{
+  "id": "pub06",
+  "url": "https://rayhanpatel.com/Rayhan_Patel_Resume.pdf",
+  "kind": "author_resume_pdf",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "MCP",
+    "pytest",
+    "vLLM",
+    "Docker",
+    "PostgreSQL"
+  ],
+  "projects": [
+    "多租户 Agent 记忆",
+    "购物对话与评测",
+    "端侧语音视觉 Agent"
+  ],
+  "facts": [
+    {
+      "id": "b_pub06_00",
+      "evidence_id": "profile:b_pub06_00",
+      "statement": "以 Lambda 与 DynamoDB 实现多租户记忆 MCP 服务核心。",
+      "project_id": "p_pub06_0",
+      "source_id": "pub06",
+      "locator": "p1 / 3E / agent-memory",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_01",
+      "evidence_id": "profile:b_pub06_01",
+      "statement": "记忆写入使用版本控制并默认拒绝跨租户访问。",
+      "project_id": "p_pub06_0",
+      "source_id": "pub06",
+      "locator": "p1 / agent-memory / access control",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_02",
+      "evidence_id": "profile:b_pub06_02",
+      "statement": "在 LoCoMo 和 LongMemEval 上比较三套记忆系统。",
+      "project_id": "p_pub06_0",
+      "source_id": "pub06",
+      "locator": "p1 / memory benchmarks",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_03",
+      "evidence_id": "profile:b_pub06_03",
+      "statement": "固定提示词并校验评测问题集哈希。",
+      "project_id": "p_pub06_0",
+      "source_id": "pub06",
+      "locator": "p1 / locked protocol",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_04",
+      "evidence_id": "profile:b_pub06_04",
+      "statement": "以 FastAPI 异步服务实现购物 Agent 意图路由。",
+      "project_id": "p_pub06_1",
+      "source_id": "pub06",
+      "locator": "p1 / Euler AI",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_05",
+      "evidence_id": "profile:b_pub06_05",
+      "statement": "构建 G-Eval 批处理以检查产品幻觉。",
+      "project_id": "p_pub06_1",
+      "source_id": "pub06",
+      "locator": "p1 / Euler AI / evaluator",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_06",
+      "evidence_id": "profile:b_pub06_06",
+      "statement": "四人活动项目中设计六工具函数调用接口。",
+      "project_id": "p_pub06_2",
+      "source_id": "pub06",
+      "locator": "p1 / HVAC Copilot",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub06_07",
+      "evidence_id": "profile:b_pub06_07",
+      "statement": "端侧与在线调用的边界由调度器强制执行。",
+      "project_id": "p_pub06_2",
+      "source_id": "pub06",
+      "locator": "p1 / HVAC Copilot / boundary",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "f994e69fcebadb9b71e8f9474d4fd6e1528c6744fa59bddeaefa92584dc8e148"
+}

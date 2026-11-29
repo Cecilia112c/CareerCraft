@@ -1,0 +1,23 @@
+[
+  {
+    "span": 1,
+    "step_id": "step_642d5f177fa34a41bc0bfd026460a4e1",
+    "started": 1121274.1847751,
+    "input_hash": "348a0f0931373669ba0f4346438e29dfd421ad1efaa1746d8c42426f2d7a6c72",
+    "message_characters": 1982
+  },
+  {
+    "span": 2,
+    "step_id": "step_642d5f177fa34a41bc0bfd026460a4e1",
+    "started": 1121274.7005042,
+    "input_hash": "348a0f0931373669ba0f4346438e29dfd421ad1efaa1746d8c42426f2d7a6c72",
+    "message_characters": 1982,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 833,
+      "completion_tokens": 117
+    },
+    "seconds": 2.3842324998695403
+  }
+]

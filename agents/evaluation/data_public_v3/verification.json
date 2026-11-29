@@ -1,0 +1,25 @@
+{
+  "cases": 20,
+  "public_authors": 10,
+  "candidate_split_isolated": true,
+  "model_visible_pii_checks": "passed",
+  "snapshot_hashes": "passed",
+  "formal_experiment_ready": false,
+  "date": "2026-11-23",
+  "public_sources": 10,
+  "source_facts": 80,
+  "projects": 30,
+  "personal_reference_facts": 15,
+  "personal_calibration_probes": 4,
+  "regression_tests_passed": 18,
+  "old_frozen_files_verified": 60,
+  "scenarios": {
+    "strong_fit": 4,
+    "partial_overlap": 4,
+    "missing_skill": 4,
+    "unsupported_metric": 4,
+    "conflict": 4
+  },
+  "model_calls_made_for_dataset_creation": 0,
+  "source_claims_independently_verified": false
+}

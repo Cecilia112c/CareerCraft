@@ -1,0 +1,9 @@
+{
+  "round": 1,
+  "reviewer": "user",
+  "final_confirmed": true,
+  "document_hash": "269b6c1524abf11d7c46ba1cbe6ac589f2cc79217e2078f487561d60e1d7d7b0",
+  "approval_reference": "review_approval.json",
+  "accepted_issue_indexes": [],
+  "confirmed_facts": []
+}

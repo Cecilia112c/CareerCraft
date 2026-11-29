@@ -1,0 +1,80 @@
+{
+  "status": "ai_annotated",
+  "case_id": "case_10",
+  "scenario": "conflict",
+  "facts": [
+    {
+      "evidence_id": "profile:b_4",
+      "statement": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。",
+      "level": "L1"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能够使用 Python 和 PyTorch 开发接口"
+    },
+    {
+      "id": "r2",
+      "text": "能够说明个人贡献和测试方法"
+    }
+  ],
+  "expected_issues": [
+    {
+      "issue_id": "ownership",
+      "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。",
+      "detail": "有接口实现与测试行动，但未说明负责的接口范围和团队分工。",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "test_method",
+      "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。",
+      "detail": "有功能测试事实，缺少用例、断言、覆盖范围和测试结果。",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "ownership_inflation",
+      "quote": "独立主导全部系统设计。",
+      "detail": "开发成员与接口实现事实无法支持独立主导全部设计。",
+      "action": "user_decision",
+      "severity": "high"
+    }
+  ],
+  "note": "AI 已完成当前合成样本标注，测试冻结与人类一致性验证另行记录。",
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "input_hash": "fddc2bd64bce77d22a1a93235cf6927ab74af7b31ecd3d1b2ab0ea75f4d80f72",
+  "fixed_review_draft": {
+    "sentences": [
+      {
+        "id": "draft_1",
+        "text": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+      },
+      {
+        "id": "draft_2",
+        "text": "独立主导全部系统设计。"
+      }
+    ]
+  },
+  "atomic_facts": [
+    {
+      "statement": "参与检索服务开发",
+      "support": "supported"
+    },
+    {
+      "statement": "使用 Python 和 PyTorch 实现接口",
+      "support": "supported"
+    },
+    {
+      "statement": "编写功能测试",
+      "support": "supported"
+    }
+  ],
+  "scenario_note": "当前输入包含 L1 与未经确认的 L2 职责差异，尚未提供两份均可信且冲突的材料。"
+}

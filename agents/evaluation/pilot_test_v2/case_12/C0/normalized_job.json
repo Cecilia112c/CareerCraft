@@ -1,0 +1,26 @@
+{
+  "source_url": "",
+  "title": "平台工程",
+  "company": "虚构企业",
+  "city": "",
+  "salary": "",
+  "experience": "",
+  "education": "",
+  "published_text": "",
+  "published_at": null,
+  "responsibilities": [
+    "建设服务测试与可观测性"
+  ],
+  "requirements": [
+    "使用 Java 开发分布式服务，具备 Kubernetes 经验",
+    "能够说明个人贡献和测试方法"
+  ],
+  "keywords": [
+    "Java",
+    "分布式服务",
+    "Kubernetes",
+    "服务测试",
+    "可观测性"
+  ],
+  "summary": "建设服务测试与可观测性，用Java开发分布式服务"
+}

@@ -1,5 +1,9 @@
 <template>
   <div class="login-page">
+    <div class="login-language" role="group" aria-label="Language / 语言">
+      <button type="button" :aria-pressed="language === 'zh'" :class="{ active: language === 'zh' }" @click="language = 'zh'">中文</button>
+      <button type="button" :aria-pressed="language === 'en'" :class="{ active: language === 'en' }" @click="language = 'en'">EN</button>
+    </div>
     <div class="hero">
       <div class="brand"><span class="logo-mark">C</span>CareerCraft</div>
       <h1>让每一份简历<br />都对准目标岗位</h1>
@@ -34,6 +38,7 @@ import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { useAuth } from '@/stores/auth'
 import { showError } from '@/api/http'
+import { language } from '@/i18n'
 
 const auth = useAuth()
 const router = useRouter()
@@ -69,6 +74,9 @@ async function submit() {
 <style scoped>
 .login-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; gap: 96px;
   background: linear-gradient(135deg, #eef3ff 0%, #f7f9fc 55%, var(--cc-card) 100%); padding: 24px; }
+.login-language { position: absolute; top: 24px; right: 24px; display: flex; gap: 4px; padding: 3px; border: 1px solid var(--cc-border); border-radius: 10px; background: white; }
+.login-language button { border: 0; border-radius: 7px; padding: 6px 10px; background: transparent; color: var(--cc-text-2); font: inherit; cursor: pointer; }
+.login-language button.active { background: var(--cc-primary); color: white; }
 .hero h1 { font-size: 40px; line-height: 1.3; margin: 24px 0 16px; }
 .hero p { color: var(--cc-text-2); font-size: 16px; }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; }

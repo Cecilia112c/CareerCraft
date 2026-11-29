@@ -1,0 +1,23 @@
+{
+  "protocol_version": 4,
+  "implementation": "typescript",
+  "case_id": "public_01",
+  "candidate_id": "candidate_pub01",
+  "input_hash": "6afdbd2c3ffeb2d6ba0274a8ef0a4fda3d84b98bdd22ccfb8a9d10d010005eee",
+  "arm": "A",
+  "status": "done",
+  "rounds": [],
+  "exploratory": true,
+  "human_confirmation": false,
+  "metrics": {
+    "model_calls": 1,
+    "input_tokens": 100,
+    "output_tokens": 50,
+    "tool_calls": 0,
+    "context_peak": 3024,
+    "quality": null,
+    "issue_precision": null,
+    "issue_recall": null
+  },
+  "duration_ms": 16
+}

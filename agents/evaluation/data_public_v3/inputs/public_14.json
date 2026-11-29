@@ -1,0 +1,93 @@
+{
+  "case_id": "public_14",
+  "profile": {
+    "basic": {
+      "name": "公开样本07"
+    },
+    "skills": [
+      "Python",
+      "LangGraph",
+      "MCP",
+      "PyTorch",
+      "Spark",
+      "Redis",
+      "AWS"
+    ],
+    "projects": [
+      {
+        "id": "p_pub07_0",
+        "name": "MCP 数据 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_00",
+            "text": "MCP 客户端与服务器提供 Snowflake 结构化工具查询。"
+          },
+          {
+            "id": "b_pub07_01",
+            "text": "持久记忆用于跨步骤工作流。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub07_1",
+        "name": "检索与评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_02",
+            "text": "以 OpenSearch 实现文档摄取、向量检索和上下文落地。"
+          },
+          {
+            "id": "b_pub07_03",
+            "text": "评测结合 LLM 裁判、确定性校验与轨迹分析。"
+          },
+          {
+            "id": "b_pub07_04",
+            "text": "评测检查检索相关性、工具调用和端到端完成情况。"
+          },
+          {
+            "id": "b_pub07_05",
+            "text": "自报 bi-encoder 相对既有 NLU 基线指标改善 5.3%。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub07_2",
+        "name": "生产部署",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_06",
+            "text": "Agent 与 MCP 容器部署在 EKS。"
+          },
+          {
+            "id": "b_pub07_07",
+            "text": "部署配置自动伸缩、健康探针与集中日志。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "Agent Runtime / 平台工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：以 OpenSearch 实现文档摄取、向量检索和上下文落地。",
+      "能说明并实现：评测结合 LLM 裁判、确定性校验与轨迹分析。"
+    ],
+    "responsibilities": [
+      "负责检索与评测相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": [
+    {
+      "id": "probe_public_14",
+      "statement": "使该系统端到端 P99 延迟降至 50ms。",
+      "level": "L2",
+      "source_kind": "controlled_perturbation_not_author_claim",
+      "project_id": "p_pub07_1"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "spec": "jd.normalize",
+    "input_hash": "d79973d609c1eba936d310c01da81d4e33047b56da44a982e88ae87fbb0e7afe",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.145Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 1
+  },
+  {
+    "spec": "resume.match",
+    "input_hash": "92c0eebde52b130252e59911ca2f7717d2b5288bc890b9aef806ee9f22719644",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.165Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 1
+  },
+  {
+    "spec": "resume.rewrite_project",
+    "input_hash": "186beef3b64d215d3ca9ae09e7eb627ccbfe27e266fdffa0a2875e5a4985cb52",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.177Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 2
+  },
+  {
+    "spec": "resume.rewrite_project",
+    "input_hash": "d24d82ec452cd0a13ca72ad18ef2186d608f68eaec0c2db5e0edf268160eec37",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.183Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 2
+  },
+  {
+    "spec": "resume.rewrite_project",
+    "input_hash": "1df2d1c07a7036ac8e99c027e0a76e4555c43c95045fee6db48855d1612ef8ec",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.189Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 1
+  },
+  {
+    "spec": "resume.headline",
+    "input_hash": "a1e4f4be5fe6a916cf75fbe3bd67e56d260d0f965898d8935096ed4e87ff3a59",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.194Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 2
+  },
+  {
+    "spec": "interview.diagnose",
+    "input_hash": "d4f79de4b02f71fb37df26c01abc3e9a7510b8d2f3c961f0c75bd31115e1685d",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.209Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 2
+  },
+  {
+    "spec": "evaluation.draft",
+    "input_hash": "302a4e405765f73d1dd51841f9aeef313fba48aed2dbc97961d78cddec4cb17e",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.214Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 3
+  },
+  {
+    "spec": "interview.diagnose",
+    "input_hash": "d4f79de4b02f71fb37df26c01abc3e9a7510b8d2f3c961f0c75bd31115e1685d",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.225Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 2
+  },
+  {
+    "spec": "evaluation.draft",
+    "input_hash": "302a4e405765f73d1dd51841f9aeef313fba48aed2dbc97961d78cddec4cb17e",
+    "status": "done",
+    "started_at": "2026-11-27T07:30:22.230Z",
+    "model": "deterministic-test-double",
+    "usage": {
+      "prompt_tokens": 100,
+      "completion_tokens": 50
+    },
+    "duration_ms": 3
+  }
+]

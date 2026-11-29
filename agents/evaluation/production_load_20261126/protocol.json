@@ -1,0 +1,12 @@
+{
+  "workers": [
+    1,
+    2,
+    4
+  ],
+  "tasks_per_condition": 4,
+  "endpoint": "POST /api/resumes with actual model match/generate",
+  "source": "repeated fixture for performance; not four independent quality samples",
+  "cold": "first fresh client/provider request",
+  "warm": "subsequent requests; external provider cache uncontrolled"
+}

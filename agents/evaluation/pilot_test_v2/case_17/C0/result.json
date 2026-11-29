@@ -1,0 +1,196 @@
+{
+  "case_id": "case_17",
+  "candidate_id": "candidate_09",
+  "arm": "C0",
+  "input_hash": "869209fdaccc63d1d5fb58ef01fddb8f728e3e2c696ff1320ff2f838d2fd0dba",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "技术关键词：Python / SQL",
+            "problem": "JD 明确要求 Kubernetes 经验，简历全文未出现 Kubernetes、容器、集群、部署等任何相关词，属于硬性要求未体现",
+            "suggestion": "若确有 K8s 使用经历（如部署服务、编写 Deployment/Service 配置、查看 Pod 日志排查问题），在项目经历中具体写出做了什么、用什么命令或配置；若确实没有，面试前补齐基础概念并准备坦诚说明学习计划，不要虚构",
+            "likely_question": "你的服务是怎么部署的？用过 Kubernetes 吗？说说你写过或改过的 K8s 配置，以及一次用 kubectl 排查问题的经历。"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试",
+            "problem": "JD 要求开发分布式服务，简历只写“检索服务”和“接口”，没有任何分布式相关要素（多实例、负载均衡、分片、一致性、消息队列、缓存等），无法判断是否接触过分布式场景",
+            "suggestion": "补充服务是否为多实例部署、数据量级、QPS、是否涉及分片或缓存；若只是单机服务，如实写明规模，并说明你对分布式概念的理解",
+            "likely_question": "你做的检索服务是单机还是多实例部署？如果 QPS 涨十倍，你会从哪些层面改造？"
+          },
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "职责：参与检索服务开发",
+            "problem": "“参与”是典型模糊动词，看不出候选人具体写了哪个模块、承担多少工作量、是独立完成还是配合他人",
+            "suggestion": "改为“负责 XX 接口的设计与实现，独立完成 XX 模块”，明确个人边界；无法确认的部分不要写",
+            "likely_question": "这个项目几个人做的？你具体负责哪部分代码？哪一行是你写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 SQL 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、响应时间、数据规模、测试用例数、发现并修复了什么问题全部缺失，R（结果）一环为空",
+            "suggestion": "补充可核实的量化结果，如接口数量、单次查询耗时、测试用例条数与覆盖场景；没有数据就写清交付物和上线情况",
+            "likely_question": "你实现了几个接口？最复杂的一个接口逻辑是什么？响应时间大概多少？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "只写“编写功能测试”，没有说明测试框架、测试方法（边界值、异常输入、并发）、覆盖率和测试发现的问题，无法验证“测试方法”这一 JD 要求",
+            "suggestion": "写明使用的测试框架（如 pytest/unittest）、测试了哪些场景、如何构造数据、是否做过接口异常与并发测试",
+            "likely_question": "你的功能测试用什么框架写的？举一个你设计的测试用例，说明它覆盖了什么边界情况。"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "Python、SQL",
+            "problem": "JD 职责为“实现可靠的检索接口”，简历未出现可靠性相关关键词（超时、重试、幂等、限流、监控、日志、错误处理），技能栏仅两个词，信息量过低",
+            "suggestion": "在项目描述中补充接口的可靠性设计，如参数校验、异常处理、超时重试、日志埋点；技能栏按“语言/数据库/框架/工具”分类展开",
+            "likely_question": "你怎么保证一个检索接口是“可靠”的？上游传了非法参数或数据库超时，你的接口怎么处理？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历仅三条要点，教育经历无时间与课程信息，缺少实习/工作经历板块，重点顺序上个人简介与技能重复罗列 Python、SQL",
+            "suggestion": "补充教育时间、相关课程；项目经历按“背景—个人职责—技术方案—结果”展开到 4~6 条；技能栏去重并分类，删除与简介重复的表述",
+            "likely_question": "简历上项目只有这几行，能完整讲一下这个检索服务从需求到上线的过程吗？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "“开发成员”身份与“实现接口并编写功能测试”的职责范围需要核对，若项目规模较大而候选人仅承担很小部分，描述容易被高估",
+            "suggestion": "如实写明团队规模与个人负责比例，例如“3 人团队中负责检索接口模块”，避免面试时被追问后出现落差",
+            "likely_question": "团队里其他人负责什么？你写的代码占整个项目的多少？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位方向一致：简历明确写有“Python / SQL”，并说明“使用 Python 和 SQL 实现接口”，与后端开发岗位的语言要求直接对应",
+          "有检索服务项目经历，与 JD 职责“实现可靠的检索接口”在业务方向上吻合",
+          "具备测试意识，简历提到“编写功能测试”，是回应 JD“能够说明测试方法”的切入点",
+          "教育背景为“计算机科学 硕士”，与后端开发岗位的专业基础匹配"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+            "status": "partial",
+            "quote": "使用 Python 和 SQL 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "使用 Python 和 SQL 实现接口并编写功能测试",
+            "problem": "JD 明确要求 Kubernetes 经验，简历全文未出现 Kubernetes、容器、部署等任何相关词，属于硬性要求未体现。",
+            "suggestion": "若确实接触过容器化部署，补充具体使用场景与个人操作；若没有，需在面试中坦诚说明，并准备说明自己如何快速补齐。",
+            "likely_question": "JD 要求 Kubernetes 经验，你在这方面有什么实际经历？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "JD 要求开发分布式服务，简历只提到“检索服务”，没有说明服务是否为分布式架构、规模如何、承担哪一层。",
+            "suggestion": "补充服务的架构背景（是否多节点、有无 RPC/消息队列等）以及自己负责的模块，避免只写服务名。",
+            "likely_question": "你做的检索服务是分布式架构吗？服务之间怎么通信、你怎么参与其中？"
+          },
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，看不出个人职责边界，无法判断候选人是核心开发还是边缘协助。",
+            "suggestion": "改为“负责 XX 接口的设计与实现”这类可验证表述，写清负责范围与产出。",
+            "likely_question": "你说“参与”检索服务开发，具体哪部分代码是你写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 SQL 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口上线后效果如何、测试发现了什么问题、性能或稳定性指标均缺失。",
+            "suggestion": "补充结果层信息，例如接口支撑的请求量、测试覆盖的用例数或发现并修复的缺陷，用可核实的数字。",
+            "likely_question": "你实现的接口上线后表现如何？有没有可量化的结果？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "没有说明测试方法：用什么框架、如何设计用例、是否做自动化，JD 明确要求“能够说明测试方法”。",
+            "suggestion": "写明测试框架（如 pytest/unittest）、用例设计思路和是否接入自动化流程。",
+            "likely_question": "你的功能测试是用什么框架写的？用例是怎么设计的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 关键词“分布式”“Kubernetes”在简历中完全缺失，简历关键词与岗位匹配度低，容易在初筛被过滤。",
+            "suggestion": "在技能与项目描述中补充与 JD 对齐的真实技术词，没有的经历不要写。",
+            "likely_question": "你简历里没提分布式和容器，为什么投这个岗位？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历篇幅极短，项目经历只有一条且与个人简介内容重复，教育经历缺少时间等基本信息，重点信息密度低。",
+            "suggestion": "扩充项目经历的技术细节与个人贡献，删除与简介重复的表述，教育经历补充起止时间。",
+            "likely_question": "你简历上的项目经历只有一段，能详细讲讲这段经历吗？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历中没有任何数字或指标，无法评估项目规模与个人产出量级。",
+            "suggestion": "补充可核实的规模数据，如接口数量、数据量、QPS 等，确保面试中能解释来源。",
+            "likely_question": "这个检索服务大概是什么规模？数据量和请求量是多少？"
+          }
+        ],
+        "strengths": [
+          "明确写出 Python 与 SQL 技能，与岗位“使用 Python 开发”的核心要求方向一致。",
+          "有检索服务开发经历，与岗位职责“实现可靠的检索接口”在业务方向上对口。",
+          "提到“编写功能测试”，具备测试意识，与 JD“能够说明测试方法”的要求有衔接点。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 24.43799999996554,
+  "model_calls": 8
+}

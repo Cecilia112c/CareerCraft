@@ -1,0 +1,38 @@
+[
+  {
+    "input_hash": "a71dda0affd3062053e984b3b933110bc7b19c6272b004f3118b33426fafd99d",
+    "message_characters": 718,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 346,
+      "completion_tokens": 74
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 1.0658668000251055
+  },
+  {
+    "input_hash": "ec280a9965aa3d056b02556430b0a88d48d3aadbfec63db0335c2e0942393e64",
+    "message_characters": 907,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 441,
+      "completion_tokens": 50
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 0.7234036999288946
+  },
+  {
+    "input_hash": "8c6ab755dae1e9ac2d163e815ce801c3cebc087428181699b4a581ec8319b5d5",
+    "message_characters": 1300,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 590,
+      "completion_tokens": 101
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 1.1189986001700163
+  }
+]

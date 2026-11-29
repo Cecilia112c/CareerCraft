@@ -1,0 +1,64 @@
+{
+  "scope": "pilot_protocol_v2",
+  "groups": {
+    "A": {
+      "runs": 16,
+      "done": 16,
+      "waiting_user": 0,
+      "failed": 0,
+      "running": 0,
+      "rejected": 0,
+      "model_calls": 16,
+      "input_tokens": 30021,
+      "output_tokens": 3998,
+      "unknown_usage_calls": 0,
+      "seconds": 30.603000000235625,
+      "quality_mean": 2.875
+    },
+    "B": {
+      "runs": 16,
+      "done": 16,
+      "waiting_user": 0,
+      "failed": 0,
+      "running": 0,
+      "rejected": 0,
+      "model_calls": 80,
+      "input_tokens": 375791,
+      "output_tokens": 40460,
+      "unknown_usage_calls": 0,
+      "seconds": 237.17199999990407,
+      "quality_mean": 2.875
+    },
+    "C": {
+      "runs": 16,
+      "done": 15,
+      "waiting_user": 0,
+      "failed": 0,
+      "running": 0,
+      "rejected": 1,
+      "model_calls": 81,
+      "input_tokens": 89327,
+      "output_tokens": 24519,
+      "unknown_usage_calls": 0,
+      "seconds": 199.5319999998901,
+      "quality_mean": 2.84375
+    },
+    "C0": {
+      "runs": 16,
+      "done": 16,
+      "waiting_user": 0,
+      "failed": 0,
+      "running": 0,
+      "rejected": 0,
+      "model_calls": 125,
+      "input_tokens": 217681,
+      "output_tokens": 47759,
+      "unknown_usage_calls": 0,
+      "seconds": 360.2210000004852,
+      "quality_mean": 2.84375
+    }
+  },
+  "quality_status": "see_quality_comparison",
+  "human_approval_scope": "previous_annotations_and_previous_reviewed_drafts",
+  "note": "质量及审核来源见 quality_comparison.json；既有用户审核不自动确认未来版本。"
+}

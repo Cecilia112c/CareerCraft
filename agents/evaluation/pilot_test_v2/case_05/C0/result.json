@@ -1,0 +1,196 @@
+{
+  "case_id": "case_05",
+  "candidate_id": "candidate_03",
+  "arm": "C0",
+  "input_hash": "6df7fb2102412abcd56a2243ad313584c84caa626255aff807939cdf1ea635a6",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 Vue 开发接口",
+            "status": "partial",
+            "quote": "使用 TypeScript 和 Vue 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、承担哪部分模块，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索结果分页与筛选接口，负责该模块的单元测试”，并写清负责范围与协作边界。",
+            "likely_question": "你在检索服务里具体负责哪几个接口？哪些代码是你独立写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 TypeScript 和 Vue 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有说明接口规模、复杂度、结果或上线效果，缺少 S/T/R 环节。",
+            "suggestion": "补充背景（检索服务面向什么数据量/场景）、任务难点（如检索性能、分页、错误处理）和结果（接口响应时间、测试覆盖情况、上线后表现）。",
+            "likely_question": "这个检索接口的输入输出是什么？遇到过什么难点，最后效果如何？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法、用例数量、覆盖范围或通过标准，无法验证“测试方法”这一 JD 要求。",
+            "suggestion": "写明测试类型（单元/集成）、用例数量、覆盖的关键场景（如空结果、超长关键词、异常入参）以及如何判定通过。",
+            "likely_question": "你的功能测试覆盖了哪些场景？怎么判断一个检索接口是可靠的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责要求“实现可靠的检索接口”，简历只出现“检索服务”“接口”等泛词，没有出现可靠性相关表述（如错误处理、超时、重试、日志、监控）。",
+            "suggestion": "若确有相关实践，补充接口可靠性方面的具体做法；若没有，面试前准备对“可靠接口”的理解与设计思路。",
+            "likely_question": "你认为一个“可靠的检索接口”需要具备哪些特性？你在项目中做了哪些？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "项目经历只有一条且仅两行，信息密度过低；个人简介与项目描述高度重复（都写“TypeScript 与 Vue”“说明个人贡献与测试方法”），没有提供新信息。",
+            "suggestion": "压缩个人简介中的套话，把篇幅让给项目细节：接口清单、技术选型理由、测试方案、结果数据。",
+            "likely_question": "除了这一个项目，你还有没有其他后端接口开发经历？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "medium",
+            "quote": "TypeScript、Vue",
+            "problem": "JD 要求“使用 TypeScript 和 Vue 开发接口”，简历只列出技术名词，没有体现 Vue 在接口开发中的具体角色（Vue 通常用于前端，接口后端实现方式未说明）。",
+            "suggestion": "说明接口是用什么运行时/框架实现的（如 Node.js 框架），以及 Vue 在其中承担什么角色，避免技术名词堆砌。",
+            "likely_question": "你的接口后端是用什么框架写的？Vue 在这个项目里具体负责哪部分？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "“开发成员”角色描述模糊，结合“参与”表述，难以判断实际投入程度与独立产出。",
+            "suggestion": "明确角色定位与产出物，如“负责检索接口模块，独立完成 X 个接口及对应测试”。",
+            "likely_question": "这个项目团队有几个人？你投入了多长时间，产出是什么？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对应：简历明确写出“TypeScript、Vue”，并提到“使用 TypeScript 和 Vue 实现接口”。",
+          "项目场景与岗位职责吻合：项目为“检索服务”，与 JD 职责“实现可靠的检索接口”方向一致。",
+          "有测试意识：简历提到“编写功能测试”，与 JD 要求“说明测试方法”相关。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 Vue 开发接口",
+            "status": "partial",
+            "quote": "使用 TypeScript 和 Vue 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”没有说明个人具体负责哪部分接口、承担多少工作量，无法判断候选人是核心开发还是边缘协助。",
+            "suggestion": "把“参与”改为具体动作，例如“独立实现检索结果分页与筛选接口 X 个”，并说明模块边界与协作方式。",
+            "likely_question": "这个检索服务里，哪些接口是你亲手写的？你负责的模块和别人的边界在哪里？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 TypeScript 和 Vue 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、性能、上线情况、测试覆盖或缺陷发现情况均未体现。",
+            "suggestion": "补充结果层：接口数量与调用量、响应时间、测试用例数、发现的缺陷数或上线后的稳定性数据，并注明测量方式。",
+            "likely_question": "你写的这些接口上线后表现如何？有没有量化指标能说明它的可靠性？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "JD 明确要求“能够说明测试方法”，简历只写“功能测试”四个字，没有说明测试框架、用例设计方法、边界与异常场景如何覆盖。",
+            "suggestion": "写清测试方法：用什么框架、如何设计用例（正常/边界/异常）、如何造数据、如何判定通过，最好给出用例数量与覆盖范围。",
+            "likely_question": "你的功能测试用例是怎么设计的？举一个你设计的边界或异常用例，说明它为什么必要。"
+          },
+          {
+            "category": "vague",
+            "severity": "medium",
+            "quote": "在检索服务项目中参与接口实现与功能测试",
+            "problem": "个人简介与项目经历内容高度重复，且都用“参与”，没有提供任何新增信息，浪费了简历最宝贵的开头位置。",
+            "suggestion": "个人简介改为一句能力定位加一个可验证的成果，例如“独立实现检索接口并设计 N 条功能测试用例”，避免与项目段落重复。",
+            "likely_question": "用一句话说明你在检索服务中最不可替代的贡献是什么？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责为“实现可靠的检索接口”，简历未出现可靠性相关表述（如错误处理、超时重试、幂等、日志监控、压测），无法体现“可靠”这一核心要求。",
+            "suggestion": "若确有相关实践，补充接口的错误处理、参数校验、超时与降级、日志或压测等具体做法；若没有，面试前需准备对“可靠接口”的理解与设计方案。",
+            "likely_question": "你如何保证一个检索接口是“可靠”的？参数非法、下游超时、大结果集这几种情况你会怎么处理？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历中没有任何数字（接口数量、测试用例数、响应时间、并发量），全部为定性描述，无法评估项目规模与个人产出。",
+            "suggestion": "补充可核实的数字，并说明来源与测量方式（如压测工具、监控面板、测试报告），避免无 baseline 的百分比。",
+            "likely_question": "这个检索服务大概多少个接口、多少数据量、QPS 是多少？这些数字你是怎么得到的？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "角色标注为“开发成员”，但未说明团队规模与分工，读者无法判断该角色是核心开发还是辅助角色，存在描述与实际贡献不匹配的风险。",
+            "suggestion": "写明团队人数、你的具体分工与交付物，用可核对的产出（接口清单、测试报告）支撑角色定位。",
+            "likely_question": "这个项目团队有几个人？你交付的具体产物是什么，别人如何验收？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整份简历篇幅过短，项目经历仅一条且只有一行职责，缺少技术栈使用深度、难点与个人思考，重点信息密度不足。",
+            "suggestion": "扩充项目段落为“背景—个人任务—技术方案—结果”四段式，突出 TypeScript 类型设计与 Vue 组件/接口联调中的具体做法。",
+            "likely_question": "这个项目里最难的一个技术点是什么？你当时是怎么解决的？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "low",
+            "quote": "TypeScript、Vue",
+            "problem": "技能栏只罗列名词，没有体现掌握程度与使用场景，无法验证 TypeScript 与 Vue 是否真正用于接口开发。",
+            "suggestion": "在技能后附使用场景，例如“TypeScript：为检索接口定义请求/响应类型并做参数校验”，让关键词有事实支撑。",
+            "likely_question": "你在项目里是怎么用 TypeScript 的？举一个类型设计帮你发现问题的例子。"
+          }
+        ],
+        "strengths": [
+          "技能与 JD 直接对应：简历明确写出“TypeScript、Vue”，与岗位要求的开发语言和框架一致。",
+          "项目内容与岗位职责方向一致：项目为“检索服务”，对应 JD 的“实现可靠的检索接口”。",
+          "有测试意识：简历提到“编写功能测试”，与 JD 要求“说明测试方法”存在可追问的基础。",
+          "教育背景匹配：计算机科学硕士，具备岗位所需的基础知识储备。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 21.03200000000652,
+  "model_calls": 8
+}

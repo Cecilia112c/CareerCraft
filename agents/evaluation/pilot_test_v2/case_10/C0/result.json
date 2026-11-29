@@ -1,0 +1,179 @@
+{
+  "case_id": "case_10",
+  "candidate_id": "candidate_05",
+  "arm": "C0",
+  "input_hash": "fddc2bd64bce77d22a1a93235cf6927ab74af7b31ecd3d1b2ab0ea75f4d80f72",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 PyTorch 开发接口",
+            "status": "partial",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是典型的模糊动词，看不出候选人是核心开发还是边缘协助，也无法判断职责边界。",
+            "suggestion": "改为具体职责描述，写明负责的模块、技术动作和产出，例如“负责检索接口的请求解析与模型推理封装”。",
+            "likely_question": "你说“参与”检索服务开发，具体哪几块代码是你写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），缺少结果和效果：接口上线后表现如何、测试发现了什么问题、有没有质量指标，S/T/A/R 中的 Result 完全缺失。",
+            "suggestion": "补充结果，例如接口响应时间、测试覆盖率、上线后缺陷数等可量化信息；没有数据就写清楚测试覆盖的场景范围。",
+            "likely_question": "你写的功能测试最终发现了什么问题？上线后接口表现如何？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "聚焦服务测试与可观测性建设",
+            "problem": "JD 职责明确要求“建设服务测试与可观测性”，简历只在个人简介里写了目标方向，项目经历中没有任何可观测性（日志、指标、链路追踪、监控告警）的实际经历。",
+            "suggestion": "如果做过日志、指标或监控相关工作，补充具体内容；如果没有，不要只在简介里写方向，应如实说明并准备在面试中表达学习路径。",
+            "likely_question": "你做过哪些可观测性相关的工作？比如日志采集、指标监控或链路追踪？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法细节：框架、用例数量、覆盖范围、是否自动化，无法验证测试能力是否达到岗位要求。",
+            "suggestion": "写明测试框架（如 pytest/unittest）、用例数量、覆盖的接口场景，以及是否接入 CI。",
+            "likely_question": "你的功能测试是自动化的吗？用什么框架？覆盖了哪些边界场景？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责中的“可观测性”“服务测试”在项目经历里没有落地体现，仅出现在个人简介的目标描述中，属于关键词有提及但无经历支撑。",
+            "suggestion": "把关键词和具体经历绑定，例如“为检索服务接入 Prometheus 指标”或“编写接口级自动化测试”，避免只在简介里堆关键词。",
+            "likely_question": "你简历里写聚焦可观测性建设，能举一个你实际做过的例子吗？"
+          },
+          {
+            "category": "structure",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历只有一条且信息量不足，教育经历缺少时间与课程/研究方向，无法支撑岗位匹配度判断。",
+            "suggestion": "补充教育时间、相关课程或研究方向；项目经历按 STAR 展开，至少写清背景、个人职责、技术方案和结果。",
+            "likely_question": "你硕士期间主要研究方向是什么？和平台工程有什么关联？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "平台工程｜Python / PyTorch",
+            "problem": "标题把“平台工程”作为定位，但简历中没有平台工程相关的系统建设经历，定位与内容存在落差，可能让面试官认为候选人对岗位理解停留在标签层面。",
+            "suggestion": "标题改为与实际经历一致的方向，或在项目中补充平台化、服务治理相关的内容来支撑定位。",
+            "likely_question": "你理解的平台工程具体做什么？你过去的经历哪部分和平台工程最接近？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出掌握 Python 与 PyTorch，与 JD 的技术栈要求方向一致。",
+          "项目经历中提到“实现接口并编写功能测试”，同时覆盖开发与测试两个动作，与岗位“服务测试”职责有初步关联。",
+          "个人简介中主动定位“聚焦服务测试与可观测性建设”，说明候选人对岗位方向有基本认知。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 PyTorch 开发接口",
+            "status": "partial",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是典型的模糊动词，看不出候选人具体做了什么、负责哪部分、是主力还是边缘角色。",
+            "suggestion": "改为具体职责描述，如“负责检索结果接口的请求参数校验与返回结构封装”，并写明个人产出。",
+            "likely_question": "你说“参与”这个项目，具体哪部分是你独立完成的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），缺少情境、任务难度和结果，看不出接口规模、测试覆盖情况以及上线后的效果。",
+            "suggestion": "按 STAR 补全：项目背景与目标、你承担的任务、具体做法、结果（如接口数量、用例数、缺陷发现数）。",
+            "likely_question": "这个检索服务解决什么问题？你的接口上线后效果如何？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "没有说明测试的规模、覆盖范围和判定标准，无法判断测试工作的深度。",
+            "suggestion": "补充用例数量、覆盖的接口或场景数、使用的测试框架、是否发现并修复缺陷。",
+            "likely_question": "你写了多少条测试用例？覆盖了哪些场景？有没有通过测试发现实际问题？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责要求“建设服务测试与可观测性”，简历中完全没有出现可观测性相关关键词（日志、指标、监控、告警、链路追踪）。",
+            "suggestion": "若项目中有相关实践，补充日志、指标或监控相关内容；若确实没有，面试前准备说明自己对该方向的理解和学习计划。",
+            "likely_question": "你有没有做过服务监控或日志、指标方面的建设？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "技术关键词：Python / PyTorch / 接口开发 / 功能测试",
+            "problem": "技术关键词只是罗列，没有说明每项技术具体怎么用、用到什么程度。",
+            "suggestion": "把关键词嵌入具体描述，例如“用 PyTorch 加载模型并封装为推理接口”，而不是单独罗列。",
+            "likely_question": "PyTorch 在这个项目里具体承担什么角色？模型是你训练的还是只做推理？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历只有一条且信息密度低，教育经历缺少时间等基本信息，难以支撑岗位匹配判断。",
+            "suggestion": "补充项目的时间范围、团队规模、个人角色，并适当展开技术细节；教育经历补全起止时间。",
+            "likely_question": "能简单介绍一下你这个项目的整体背景和你加入的时间吗？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "“开发成员”角色定位模糊，结合“参与”表述，难以判断实际贡献占比，存在贡献被弱化或夸大的可能。",
+            "suggestion": "明确角色定位（如后端接口开发、测试），并说明团队规模与个人负责比例。",
+            "likely_question": "团队一共几个人？你负责的部分占整个项目的多少？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出掌握 Python 与 PyTorch，与 JD 的技术栈要求直接对应。",
+          "项目经历中同时涉及接口开发与功能测试，与岗位“服务测试”职责方向相关。",
+          "计算机科学硕士背景，具备岗位所需的基础技术训练。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 24.32799999997951,
+  "model_calls": 8
+}

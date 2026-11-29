@@ -1,0 +1,78 @@
+[
+  {
+    "span": 1,
+    "step_id": "step_51ffaa21fac64df8a496f148ac627f31",
+    "started": 1138642.41483,
+    "input_hash": "1cf5799bbb00c71de78e49977578ec06e44415e1a880f77abf9eb0cf32ee5cd1",
+    "message_characters": 4084,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": true,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 1830,
+      "completion_tokens": 231
+    },
+    "seconds": 1.6403181001078337
+  },
+  {
+    "span": 2,
+    "step_id": "step_51ffaa21fac64df8a496f148ac627f31",
+    "started": 1138642.4169439,
+    "input_hash": "c2f6cf1d2036464cdf5eb7810bac99de12d377a9a38ea5ccbc7646d8ac2741d7",
+    "message_characters": 3934,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": true,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 1760,
+      "completion_tokens": 106
+    },
+    "seconds": 1.0501244999468327
+  },
+  {
+    "span": 3,
+    "step_id": "step_51ffaa21fac64df8a496f148ac627f31",
+    "started": 1138642.4199787,
+    "input_hash": "cf9885f0e1c2ea16d5211e74ac02a9b2726814c4f018ed44b79ce45c3299ec1b",
+    "message_characters": 4069,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": true,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 1805,
+      "completion_tokens": 141
+    },
+    "seconds": 0.9551296997815371
+  },
+  {
+    "span": 4,
+    "step_id": "step_51ffaa21fac64df8a496f148ac627f31",
+    "started": 1138644.0608669,
+    "input_hash": "ef1724ae924eaec8791ef3416e73b76bf860d078520fb16006b5970f688753e3",
+    "message_characters": 1951,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": true,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 870,
+      "completion_tokens": 71
+    },
+    "seconds": 1.3311499999836087
+  }
+]

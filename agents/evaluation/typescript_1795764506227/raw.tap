@@ -1,0 +1,115 @@
+TAP version 13
+# Subtest: legacy route surface and authentication boundary
+ok 1 - legacy route surface and authentication boundary
+  ---
+  duration_ms: 1872.6056
+  ...
+# Subtest: profile → JD → evidence → resume → polish → CAS versions → rollback → sync
+ok 2 - profile → JD → evidence → resume → polish → CAS versions → rollback → sync
+  ---
+  duration_ms: 945.0227
+  ...
+# Subtest: knowledge claims, confirmation, requests, interview, next round and todos
+ok 3 - knowledge claims, confirmation, requests, interview, next round and todos
+  ---
+  duration_ms: 701.8741
+  ...
+# Subtest: cross-user isolation, invalid citations and account cleanup
+ok 4 - cross-user isolation, invalid citations and account cleanup
+  ---
+  duration_ms: 1815.76
+  ...
+# Subtest: public dataset input hashes and author split remain compatible
+ok 5 - public dataset input hashes and author split remain compatible
+  ---
+  duration_ms: 31.9483
+  ...
+# Subtest: review metrics preserve missing-label nulls and candidate-cluster pairing
+ok 6 - review metrics preserve missing-label nulls and candidate-cluster pairing
+  ---
+  duration_ms: 9.0561
+  ...
+# Subtest: A/B/C/C0 TypeScript evaluation adapters retain independent state and explicit review provenance
+ok 7 - A/B/C/C0 TypeScript evaluation adapters retain independent state and explicit review provenance
+  ---
+  duration_ms: 1219.5112
+  ...
+# Subtest: tool permissions, concurrent dedup, material-snapshot isolation and failed-read retry
+ok 8 - tool permissions, concurrent dedup, material-snapshot isolation and failed-read retry
+  ---
+  duration_ms: 60.5677
+  ...
+# Subtest: timed-out write cannot commit later, and uncertain writes are not blindly replayed
+ok 9 - timed-out write cannot commit later, and uncertain writes are not blindly replayed
+  ---
+  duration_ms: 86.0237
+  ...
+# Subtest: working memory has no 7–12 turn gap, compaction preserves later turns and rejects stale summaries
+ok 10 - working memory has no 7–12 turn gap, compaction preserves later turns and rejects stale summaries
+  ---
+  duration_ms: 5.1303
+  ...
+# Subtest: JD contract rejects profile leakage; interview input rejects knowledge and scores
+ok 11 - JD contract rejects profile leakage; interview input rejects knowledge and scores
+  ---
+  duration_ms: 14.1523
+  ...
+# Subtest: runtime validates model output, accounts repair tokens and rechecks context after tool results
+ok 12 - runtime validates model output, accounts repair tokens and rechecks context after tool results
+  ---
+  duration_ms: 18.2875
+  ...
+# Subtest: ZIP safety limits and secret redaction
+ok 13 - ZIP safety limits and secret redaction
+  ---
+  duration_ms: 10.0714
+  ...
+# Subtest: rule parser retains identity, education, projects and quantitative facts
+ok 14 - rule parser retains identity, education, projects and quantitative facts
+  ---
+  duration_ms: 33.4823
+  ...
+# Subtest: two processes allocate unique artifact revisions and a single active head
+ok 15 - two processes allocate unique artifact revisions and a single active head
+  ---
+  duration_ms: 2730.55
+  ...
+# Subtest: two processes using the same resume base cannot both commit
+ok 16 - two processes using the same resume base cannot both commit
+  ---
+  duration_ms: 2065.5425
+  ...
+# Subtest: artifact failure rolls back the version and current pointer together
+ok 17 - artifact failure rolls back the version and current pointer together
+  ---
+  duration_ms: 36.7555
+  ...
+# Subtest: killed task process resumes from its durable snapshot after lease expiration
+ok 18 - killed task process resumes from its durable snapshot after lease expiration
+  ---
+  duration_ms: 2783.1692
+  ...
+# Subtest: legacy business database copy preserves rows and legacy bcrypt hashes during migration
+ok 19 - legacy business database copy preserves rows and legacy bcrypt hashes during migration
+  ---
+  duration_ms: 44.018
+  ...
+# Subtest: isolated databases cannot reuse the production file directory
+ok 20 - isolated databases cannot reuse the production file directory
+  ---
+  duration_ms: 411.6825
+  ...
+# Subtest: deleting an account affects only its own app file directory
+ok 21 - deleting an account affects only its own app file directory
+  ---
+  duration_ms: 1455.9695
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10095.7822

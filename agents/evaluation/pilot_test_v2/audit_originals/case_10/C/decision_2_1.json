@@ -1,0 +1,15 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "reviewed_at": "2026-11-23",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "pilot-ai-v2",
+  "round": 2,
+  "accepted_issue_indexes": [],
+  "confirmed_facts": [],
+  "document_hash": "992f74909766b482235e8550dec58390119c7abb0a0aac65e194d41337df4ce9",
+  "final_confirmed": false,
+  "final_rejected": true,
+  "reason": "??????????????????????????????????????"
+}

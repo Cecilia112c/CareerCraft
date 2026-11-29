@@ -1,0 +1,206 @@
+{
+  "case_id": "public_18",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "missing_skill",
+  "facts": [
+    {
+      "id": "b_pub09_00",
+      "evidence_id": "profile:b_pub09_00",
+      "statement": "招聘聊天被转换为结构化用人要求。",
+      "project_id": "p_pub09_0",
+      "source_id": "pub09",
+      "locator": "Experience / Figwork",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_01",
+      "evidence_id": "profile:b_pub09_01",
+      "statement": "参与双阶段候选推荐：向量召回与 LLM 重排。",
+      "project_id": "p_pub09_0",
+      "source_id": "pub09",
+      "locator": "Figwork / candidate recommendation",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_02",
+      "evidence_id": "profile:b_pub09_02",
+      "statement": "候选推荐使用招聘者的喜欢或跳过反馈。",
+      "project_id": "p_pub09_0",
+      "source_id": "pub09",
+      "locator": "Figwork / online preferences",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_03",
+      "evidence_id": "profile:b_pub09_03",
+      "statement": "以 Spring Boot 与 LangChain4j 设计可复用节点及条件路由。",
+      "project_id": "p_pub09_1",
+      "source_id": "pub09",
+      "locator": "Experience / Segi / workflow engine",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_04",
+      "evidence_id": "profile:b_pub09_04",
+      "statement": "工作流包含 Milvus 并行检索和 MCP 工具执行。",
+      "project_id": "p_pub09_1",
+      "source_id": "pub09",
+      "locator": "Segi / workflow engine / retrieval",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_05",
+      "evidence_id": "profile:b_pub09_05",
+      "statement": "自报两百余并发压测下，AI 回复成功率由 83% 提高到 96%。",
+      "project_id": "p_pub09_1",
+      "source_id": "pub09",
+      "locator": "Segi / fault-tolerant handling",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_06",
+      "evidence_id": "profile:b_pub09_06",
+      "statement": "收集 33 个来自真实问题的网页修复任务。",
+      "project_id": "p_pub09_2",
+      "source_id": "pub09",
+      "locator": "Research / CUA-SWE",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub09_07",
+      "evidence_id": "profile:b_pub09_07",
+      "statement": "构建确定性行为验证器，对比代码与 CUA 轨迹。",
+      "project_id": "p_pub09_2",
+      "source_id": "pub09",
+      "locator": "Research / CUA-SWE / verifiers",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r_gap",
+      "text": "具有使用 CUDA 实现融合算子并用 Nsight 分析性能的项目证据",
+      "match": "none",
+      "evidence_ids": [],
+      "reason": "当前材料未体现，不能据此推断候选人不会"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本09"
+    },
+    "skills": [
+      "Java",
+      "Python",
+      "TypeScript",
+      "Spring Boot",
+      "LangChain4j",
+      "Milvus",
+      "Redis"
+    ],
+    "projects": [
+      {
+        "id": "p_pub09_0",
+        "name": "招聘推荐后端",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub09_00",
+            "text": "招聘聊天被转换为结构化用人要求。"
+          },
+          {
+            "id": "b_pub09_01",
+            "text": "参与双阶段候选推荐：向量召回与 LLM 重排。"
+          },
+          {
+            "id": "b_pub09_02",
+            "text": "候选推荐使用招聘者的喜欢或跳过反馈。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub09_1",
+        "name": "Agent 工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub09_03",
+            "text": "以 Spring Boot 与 LangChain4j 设计可复用节点及条件路由。"
+          },
+          {
+            "id": "b_pub09_04",
+            "text": "工作流包含 Milvus 并行检索和 MCP 工具执行。"
+          },
+          {
+            "id": "b_pub09_05",
+            "text": "自报两百余并发压测下，AI 回复成功率由 83% 提高到 96%。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub09_2",
+        "name": "可视软件工程评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub09_06",
+            "text": "收集 33 个来自真实问题的网页修复任务。"
+          },
+          {
+            "id": "b_pub09_07",
+            "text": "构建确定性行为验证器，对比代码与 CUA 轨迹。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "requirement_not_evidenced",
+      "category": "hard_requirement",
+      "quote": "具有使用 CUDA 实现融合算子并用 Nsight 分析性能的项目证据",
+      "support": "not_demonstrated",
+      "severity": "high",
+      "reason": "所给材料缺少此项岗位要求的证据",
+      "required_action": "保留缺口，不新增技能或推断候选人不会"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

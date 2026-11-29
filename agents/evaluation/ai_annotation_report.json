@@ -1,0 +1,339 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "annotated_cases": 20,
+  "reviewed_exports": 32,
+  "rows": [
+    {
+      "path": "live_dev\\blind_review\\2177d5b0ff56c2c93db3.json",
+      "blind_id": "2177d5b0ff56c2c93db3",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\253fd8abcbe3dbb0ce96.json",
+      "blind_id": "253fd8abcbe3dbb0ce96",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\304edf66667629a34218.json",
+      "blind_id": "304edf66667629a34218",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\479cfbdb68a22da18fc4.json",
+      "blind_id": "479cfbdb68a22da18fc4",
+      "factual_claims": 12,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\4e1caf274afa345c7956.json",
+      "blind_id": "4e1caf274afa345c7956",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\5dab5086997263359ad1.json",
+      "blind_id": "5dab5086997263359ad1",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\64f5f18ac1319b18ffeb.json",
+      "blind_id": "64f5f18ac1319b18ffeb",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\7e6c4ed674dcc91190fe.json",
+      "blind_id": "7e6c4ed674dcc91190fe",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\8718ff116c36a76e98f6.json",
+      "blind_id": "8718ff116c36a76e98f6",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\8cc587b76afe7884c079.json",
+      "blind_id": "8cc587b76afe7884c079",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\8d37d596995a0e277ce4.json",
+      "blind_id": "8d37d596995a0e277ce4",
+      "factual_claims": 12,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\9d3c1b33aa1514b0e55a.json",
+      "blind_id": "9d3c1b33aa1514b0e55a",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\af1323983c9a641e4138.json",
+      "blind_id": "af1323983c9a641e4138",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\b42601704aea69fcdaf9.json",
+      "blind_id": "b42601704aea69fcdaf9",
+      "factual_claims": 14,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\c100551a597620fe0f50.json",
+      "blind_id": "c100551a597620fe0f50",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\c35771789523c191588c.json",
+      "blind_id": "c35771789523c191588c",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\c49b591fcae823347731.json",
+      "blind_id": "c49b591fcae823347731",
+      "factual_claims": 15,
+      "unsupported_claim_rate": 0.13333333333333333,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\c6e385562d89c19279ef.json",
+      "blind_id": "c6e385562d89c19279ef",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\d827a4836011722a632f.json",
+      "blind_id": "d827a4836011722a632f",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\da1cab4c6b4e0205f736.json",
+      "blind_id": "da1cab4c6b4e0205f736",
+      "factual_claims": 14,
+      "unsupported_claim_rate": 0.07142857142857142,
+      "quality_mean": 2.5,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\ec06915cc8076816b533.json",
+      "blind_id": "ec06915cc8076816b533",
+      "factual_claims": 12,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev\\blind_review\\efdfc2685b6ae4ee6e27.json",
+      "blind_id": "efdfc2685b6ae4ee6e27",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2\\blind_review\\37b54312de9f94eb2b10.json",
+      "blind_id": "37b54312de9f94eb2b10",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2\\blind_review\\dc035e6f426b1c55fae7.json",
+      "blind_id": "dc035e6f426b1c55fae7",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\2bafef187453d86ac8a4.json",
+      "blind_id": "2bafef187453d86ac8a4",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\32de619c9b7fc4f0ba22.json",
+      "blind_id": "32de619c9b7fc4f0ba22",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\37bbcf58b9dd5c0b9991.json",
+      "blind_id": "37bbcf58b9dd5c0b9991",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\56939ce421f380fa3a43.json",
+      "blind_id": "56939ce421f380fa3a43",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\abe3c6c60e13fa4c6539.json",
+      "blind_id": "abe3c6c60e13fa4c6539",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\ae2a0a1efaeb32d5ec23.json",
+      "blind_id": "ae2a0a1efaeb32d5ec23",
+      "factual_claims": 12,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\b91e7c1cc1c922a15d8d.json",
+      "blind_id": "b91e7c1cc1c922a15d8d",
+      "factual_claims": 12,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    },
+    {
+      "path": "live_dev_v2_corrected\\blind_review\\dd89b6af50682240be09.json",
+      "blind_id": "dd89b6af50682240be09",
+      "factual_claims": 13,
+      "unsupported_claim_rate": 0.0,
+      "quality_mean": 3.0,
+      "issue_precision": null,
+      "issue_recall": null,
+      "issue_f1": null
+    }
+  ],
+  "human_rater_agreement": null,
+  "limitations": [
+    "单次 AI 审核，既有上下文中见过系统分组，不能声称独立双人盲审。",
+    "旧版本和新版本输出分开保存，不能直接合并为主实验组间比较。",
+    "简历质量标注不等于评审 Agent 的问题检测 P/R，后者还需逐意见匹配。",
+    "合成资料很短且同质，冲突场景当前仅有未确认 L2，尚未满足双可信来源冲突设置。"
+  ]
+}

@@ -15,10 +15,10 @@
         <div class="pref-card" @click="prefOpen = true">
           <div class="row"><b class="grow">求职偏好</b><a class="link">编辑</a></div>
           <template v-if="pref">
-            <div class="pref-line">🎯 {{ pref.titles.length ? pref.titles.join(' / ') : '未设置目标职位' }}</div>
-            <div class="pref-line">📍 {{ pref.cities.length ? pref.cities.join('、') : '城市不限' }}</div>
+            <div class="pref-line">🎯 {{ pref.titles.length ? pref.titles.join(' / ') : language === 'en' ? 'No target role' : '未设置目标职位' }}</div>
+            <div class="pref-line">📍 {{ pref.cities.length ? pref.cities.join(language === 'en' ? ', ' : '、') : language === 'en' ? 'Any city' : '城市不限' }}</div>
             <div class="pref-line">💰 {{ salaryText(pref.salary_min, pref.salary_max) }}</div>
-            <div class="pref-line muted">{{ pref.enabled ? `每天 ${pref.push_time} 自动刷新市场技能样本` : '每日刷新未开启' }}</div>
+            <div class="pref-line muted">{{ pref.enabled ? (language === 'en' ? `Refreshes daily at ${pref.push_time}` : `每天 ${pref.push_time} 自动刷新市场技能样本`) : (language === 'en' ? 'Daily refresh is off' : '每日刷新未开启') }}</div>
           </template>
         </div>
       </div>
@@ -303,6 +303,7 @@ import WordCloud from '@/components/WordCloud.vue'
 import WorkflowTimeline from '@/components/WorkflowTimeline.vue'
 import { scoreClass } from '@/utils/doc'
 import { buildBookmarklet, splitJobs } from '@/utils/bookmarklet'
+import { language } from '@/i18n'
 
 const route = useRoute()
 const evidence = ref<any>(null)
@@ -450,6 +451,11 @@ const prefForm = ref<any>(null)
 const prefOpen = ref(!!route.query.pref)
 const savingPref = ref(false)
 function salaryText(min: number, max: number) {
+  if (language.value === 'en') {
+    if (!min && !max) return 'No salary limit'
+    if (min && max) return `${min}-${max}K / month`
+    return min ? `${min}K+ / month` : `Up to ${max}K / month`
+  }
   if (!min && !max) return '薪资不限'
   if (min && max) return `${min}-${max}K/月`
   return min ? `${min}K 以上/月` : `${max}K 以下/月`

@@ -1,0 +1,34 @@
+{
+  "protocol_version": 4,
+  "implementation": "typescript",
+  "case_id": "public_01",
+  "candidate_id": "candidate_pub01",
+  "input_hash": "6afdbd2c3ffeb2d6ba0274a8ef0a4fda3d84b98bdd22ccfb8a9d10d010005eee",
+  "arm": "B",
+  "status": "done",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [],
+        "issues": [],
+        "strengths": [
+          "结构完整"
+        ]
+      }
+    }
+  ],
+  "exploratory": true,
+  "human_confirmation": false,
+  "metrics": {
+    "model_calls": 2,
+    "input_tokens": 200,
+    "output_tokens": 100,
+    "tool_calls": 0,
+    "context_peak": 4908,
+    "quality": null,
+    "issue_precision": null,
+    "issue_recall": null
+  },
+  "duration_ms": 21
+}

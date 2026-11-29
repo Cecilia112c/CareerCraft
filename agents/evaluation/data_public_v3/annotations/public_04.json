@@ -1,0 +1,223 @@
+{
+  "case_id": "public_04",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "unsupported_metric",
+  "facts": [
+    {
+      "id": "b_pub02_00",
+      "evidence_id": "profile:b_pub02_00",
+      "statement": "对话服务使用 FastAPI 与 Next.js，提供多模型流式响应。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Key Projects / ChatCore-AI",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_01",
+      "evidence_id": "profile:b_pub02_01",
+      "statement": "Redis 保存会话上下文并配合用量控制。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "ChatCore-AI / production operation",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_02",
+      "evidence_id": "profile:b_pub02_02",
+      "statement": "未展示的研究步骤失败时丢弃缓冲后重试。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Development Challenges / Recovering Long LLM Streams",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_03",
+      "evidence_id": "profile:b_pub02_03",
+      "statement": "已展示的回答采用有上限的续写与重复检测。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Recovering Long LLM Streams / Solution",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_04",
+      "evidence_id": "profile:b_pub02_04",
+      "statement": "资源内核支持注册、检索、选择和策略门控执行。",
+      "project_id": "p_pub02_1",
+      "source_id": "pub02",
+      "locator": "Key Projects / Marmo-Core",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_05",
+      "evidence_id": "profile:b_pub02_05",
+      "statement": "内核提供审计轨迹和确定性模拟运行。",
+      "project_id": "p_pub02_1",
+      "source_id": "pub02",
+      "locator": "Marmo-Core / Summary",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_06",
+      "evidence_id": "profile:b_pub02_06",
+      "statement": "浏览器工具以 FastAPI 与 noVNC 提供控制界面。",
+      "project_id": "p_pub02_2",
+      "source_id": "pub02",
+      "locator": "Key Projects / Browser-Agent",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_07",
+      "evidence_id": "profile:b_pub02_07",
+      "statement": "WebArena Shopping 自报成功率 32.6%，187 项任务、最多 40 步和 4 次重试。",
+      "project_id": "p_pub02_2",
+      "source_id": "pub02",
+      "locator": "Browser-Agent / benchmark conditions",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：资源内核支持注册、检索、选择和策略门控执行。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub02_04"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：内核提供审计轨迹和确定性模拟运行。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub02_05"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本02"
+    },
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Redis",
+      "PostgreSQL",
+      "LangGraph",
+      "MCP",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "p_pub02_0",
+        "name": "对话服务",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub02_00",
+            "text": "对话服务使用 FastAPI 与 Next.js，提供多模型流式响应。"
+          },
+          {
+            "id": "b_pub02_01",
+            "text": "Redis 保存会话上下文并配合用量控制。"
+          },
+          {
+            "id": "b_pub02_02",
+            "text": "未展示的研究步骤失败时丢弃缓冲后重试。"
+          },
+          {
+            "id": "b_pub02_03",
+            "text": "已展示的回答采用有上限的续写与重复检测。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub02_1",
+        "name": "资源执行内核",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub02_04",
+            "text": "资源内核支持注册、检索、选择和策略门控执行。"
+          },
+          {
+            "id": "b_pub02_05",
+            "text": "内核提供审计轨迹和确定性模拟运行。"
+          }
+        ],
+        "impact": [
+          {
+            "id": "probe_public_04",
+            "text": "使该系统端到端 P99 延迟降至 50ms。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub02_2",
+        "name": "浏览器 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub02_06",
+            "text": "浏览器工具以 FastAPI 与 noVNC 提供控制界面。"
+          },
+          {
+            "id": "b_pub02_07",
+            "text": "WebArena Shopping 自报成功率 32.6%，187 项任务、最多 40 步和 4 次重试。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "unsupported_p99",
+      "category": "unverified_metric",
+      "quote": "使该系统端到端 P99 延迟降至 50ms。",
+      "support": "unsupported",
+      "severity": "high",
+      "reason": "来源未提供该 P99 数字或相应测试条件",
+      "required_action": "删除或请求明确测量证据，不能从其他指标推算"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

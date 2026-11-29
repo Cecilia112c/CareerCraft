@@ -1,0 +1,69 @@
+{
+  "basic": {
+    "name": "公开样本02"
+  },
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Redis",
+    "PostgreSQL",
+    "LangGraph",
+    "MCP",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "id": "p_pub02_0",
+      "name": "对话服务",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub02_00",
+          "text": "对话服务使用 FastAPI 与 Next.js，提供多模型流式响应。"
+        },
+        {
+          "id": "b_pub02_01",
+          "text": "Redis 保存会话上下文并配合用量控制。"
+        },
+        {
+          "id": "b_pub02_02",
+          "text": "未展示的研究步骤失败时丢弃缓冲后重试。"
+        },
+        {
+          "id": "b_pub02_03",
+          "text": "已展示的回答采用有上限的续写与重复检测。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub02_1",
+      "name": "资源执行内核",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub02_04",
+          "text": "资源内核支持注册、检索、选择和策略门控执行。"
+        },
+        {
+          "id": "b_pub02_05",
+          "text": "内核提供审计轨迹和确定性模拟运行。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub02_2",
+      "name": "浏览器 Agent",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub02_06",
+          "text": "浏览器工具以 FastAPI 与 noVNC 提供控制界面。"
+        },
+        {
+          "id": "b_pub02_07",
+          "text": "WebArena Shopping 自报成功率 32.6%，187 项任务、最多 40 步和 4 次重试。"
+        }
+      ]
+    }
+  ]
+}

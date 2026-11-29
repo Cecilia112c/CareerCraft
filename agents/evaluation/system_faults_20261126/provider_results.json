@@ -1,0 +1,72 @@
+[
+  {
+    "name": "normal",
+    "observed_http_attempts": [
+      200
+    ],
+    "status": "ok",
+    "seconds": 0.05594870005734265,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "429_then_ok",
+    "observed_http_attempts": [
+      429,
+      200
+    ],
+    "status": "ok",
+    "seconds": 0.4632595998700708,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "500_then_ok",
+    "observed_http_attempts": [
+      500,
+      200
+    ],
+    "status": "ok",
+    "seconds": 0.3864930998533964,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "permanent_500",
+    "observed_http_attempts": [
+      500,
+      500,
+      500
+    ],
+    "status": "ProviderError",
+    "seconds": 1.3289874999318272,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "timeout_then_ok",
+    "observed_http_attempts": [
+      "timeout",
+      200
+    ],
+    "status": "ok",
+    "seconds": 0.4760862998664379,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "permanent_timeout",
+    "observed_http_attempts": [
+      "timeout",
+      "timeout",
+      "timeout"
+    ],
+    "status": "ProviderError",
+    "seconds": 1.3203439000062644,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  },
+  {
+    "name": "authentication_failure",
+    "observed_http_attempts": [
+      401
+    ],
+    "status": "ProviderError",
+    "seconds": 0.000969999935477972,
+    "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+  }
+]

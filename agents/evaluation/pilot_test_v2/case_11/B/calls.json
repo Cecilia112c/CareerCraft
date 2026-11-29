@@ -1,0 +1,52 @@
+[
+  {
+    "input_hash": "ca96bd7631aae6c37b0f43086e8eab9b07a05af9504eadc893a6510247f36531",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1860,
+      "completion_tokens": 254
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.547000000020489
+  },
+  {
+    "input_hash": "7a71a1e65a72e886496bc21558b58a1bb3769eaf81d814089830db07b66ec6a6",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1790,
+      "completion_tokens": 871
+    },
+    "model": "deepseek-chat",
+    "seconds": 5.562999999965541
+  },
+  {
+    "input_hash": "948aca87e9386cc42d4a4d706a11b15d936326269719f6002ab4161166d5ed92",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 5344,
+      "completion_tokens": 255
+    },
+    "model": "deepseek-chat",
+    "seconds": 2.0
+  },
+  {
+    "input_hash": "60db1ef0f6e7d7c79713e94a2ffb8d530f2f4694e5b40f132a9bcc22e7d3e835",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 5276,
+      "completion_tokens": 862
+    },
+    "model": "deepseek-chat",
+    "seconds": 3.437000000034459
+  },
+  {
+    "input_hash": "a609eb404dcf7fad79e911db65c90ef84c2aeae7addfa5997691346d27d213ec",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 8813,
+      "completion_tokens": 255
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.9209999999729916
+  }
+]

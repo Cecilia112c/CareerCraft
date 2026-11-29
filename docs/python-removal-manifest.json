@@ -1,0 +1,790 @@
+{
+  "created_at": "2026-11-27T07:42:59.499Z",
+  "reason": "User requested a complete TypeScript backend and removal of superseded Python code",
+  "python_files": [
+    {
+      "path": "tests\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests\\test_workflow_gate.py",
+      "sha256": "6db5671f31e25b260582ded89bf436fbcc72d27d9325605b9c3054ed4aa844f5"
+    },
+    {
+      "path": "tests\\test_system_fixes.py",
+      "sha256": "b1e57862de50b05ab8369074e78db6d96e0fd5e9285fb9a0f32158a3f0233094"
+    },
+    {
+      "path": "tests\\test_schemas.py",
+      "sha256": "20b539c0323cb77271c4fa1a84b787776ef10939d45663632ba71bca311f9a90"
+    },
+    {
+      "path": "tests\\test_preference.py",
+      "sha256": "b1bd20a5540b46f806cb844626dadd61ca8819d76cab771588da90525505b0ad"
+    },
+    {
+      "path": "tests\\test_plan_d_foundation.py",
+      "sha256": "3d0778f30fe966452022b54238e363e9f5a66a187a0d91412aeced9d8d86c941"
+    },
+    {
+      "path": "tests\\test_plan_d_async_ingest.py",
+      "sha256": "066673b124184277267403d210ddde22cc2b65404f4ec64731c41bd8df00d452"
+    },
+    {
+      "path": "tests\\test_plan_d_api.py",
+      "sha256": "7741c5fe725ea4cf799adcc8b1aad581387b6408f26e4e6125f71b39c3bd5c72"
+    },
+    {
+      "path": "tests\\test_parser_rules.py",
+      "sha256": "567033fd275e84d01a2cba22aaa5ba3ce8b7e15513bd99a55f2bb600dc097708"
+    },
+    {
+      "path": "tests\\test_parallel_workflow_context.py",
+      "sha256": "8a32ef88e531c3029852edf1264463b8648f6c2cb10870d9ced8d493fc0b95da"
+    },
+    {
+      "path": "tests\\test_isolation.py",
+      "sha256": "bfb684ce8832c97e0f59178a707d20e707a767029ffd2d40b8ab50d61d82fbc9"
+    },
+    {
+      "path": "tests\\test_interview_projection.py",
+      "sha256": "65eb4f53fe98b80be581bff1049fd6bef36db702f5769a04d38be6f6528da4a1"
+    },
+    {
+      "path": "tests\\test_insight.py",
+      "sha256": "5445198500571f141d97379d48ca5824ac10b3250ebccec2aa5adb9053b75ea0"
+    },
+    {
+      "path": "tests\\test_harness.py",
+      "sha256": "022d3ae8bc1b185ea0a5c6f03a321e1092d19a97ad1188b4da86f7a155be6a2f"
+    },
+    {
+      "path": "tests\\test_grounding_plan_d.py",
+      "sha256": "86741a535344a601320f99a10b8b99c5a41aee9eae16551f6b2cb524e97e53a6"
+    },
+    {
+      "path": "tests\\test_freshness.py",
+      "sha256": "811870efe4e27c49f16553c1923071f8c263baeebcf2274c38a416564dc898f5"
+    },
+    {
+      "path": "tests\\test_check.py",
+      "sha256": "3958c3e9981a9dcc123e3fb95d10395bdd5da56e04d7555fe7dc84903c64b25e"
+    },
+    {
+      "path": "tests\\test_bocha.py",
+      "sha256": "1307eb0f0ba9f797f71c149000e8df0e815c2c2c4d844246a122cb9ad6cf62ba"
+    },
+    {
+      "path": "tests\\test_agents_mocked.py",
+      "sha256": "ba32748fece55f157b7d84baaddf73768ee30ba36353c40e9c05ecbf250b77fb"
+    },
+    {
+      "path": "tests\\test_account_cleanup.py",
+      "sha256": "1d7a8c0942a3b1046f8b443481effa28f04f1aeffda3e0c76b8af963854dadfa"
+    },
+    {
+      "path": "tests\\conftest.py",
+      "sha256": "dd9bbf6708d95f122e7b963b046765b74e3b3dda79cd1e1e246e1053b5945a59"
+    },
+    {
+      "path": "scripts\\verify-restoration.py",
+      "sha256": "4f67a458835bd5c87715387b5bf15948e4a551a42d68ec8efaa3f9cfacab1d25"
+    },
+    {
+      "path": "scripts\\migrate_plan_d.py",
+      "sha256": "1b0015ff8b19cce4dd52f2e3ff8d5e349029298fdee0df173d9fa8b54ee69d92"
+    },
+    {
+      "path": "scripts\\evaluate_plan_d.py",
+      "sha256": "fc5ffd0f0762b6a49269a3122e2b75b2c56c6955addd8801838ccedaea1d8db3"
+    },
+    {
+      "path": "scripts\\capture-lexicon.py",
+      "sha256": "cad2d3beaca0ce907ca3a1c8787adba1daa2e0e2fa0be3adb9d9633bc31092bb"
+    },
+    {
+      "path": "agents\\__init__.py",
+      "sha256": "6724644ab2e5854566c05fd72d205eab40b16fa88ccbd170513b011826ab2099"
+    },
+    {
+      "path": "agents\\feedback\\__init__.py",
+      "sha256": "c2e1c3a1987ae38532a1af917262774b79aa06913d345b73c02c250cbc796017"
+    },
+    {
+      "path": "agents\\feedback\\extract.py",
+      "sha256": "b58024822e1da43341aa5509122f85b6bb41cd5a93c19d0858e0e648a5063892"
+    },
+    {
+      "path": "agents\\knowledge_agent\\__init__.py",
+      "sha256": "6b63cb50115fb6472f1f40857641f6fda662b8bc8a5fe2c9f5a1ae9722ff85a1"
+    },
+    {
+      "path": "agents\\knowledge_agent\\specs.py",
+      "sha256": "dc6ecce2590bb624a7352e7a5ef5056eeed1cc691565448339828c92fabd46a2"
+    },
+    {
+      "path": "agents\\interview_agent\\card.py",
+      "sha256": "7b3f8850c9b7efcfff41c7fd40cdcc07a37b811e0351aa1c4f6b77e95f9e4d78"
+    },
+    {
+      "path": "agents\\interview_agent\\agent.py",
+      "sha256": "844c8f2227a787736909d16bac3920b4c5b69bdf15a65d79f1cbc2cd3b252b30"
+    },
+    {
+      "path": "agents\\knowledge_agent\\card.py",
+      "sha256": "d18306afb06164a66775b60d9c8854992f61feb275b334b1c982f913bd625d63"
+    },
+    {
+      "path": "agents\\interview_agent\\__init__.py",
+      "sha256": "ac240fc6c8583a30a94de732deeca776373a514bd3af876a32d18ccd6aab63a0"
+    },
+    {
+      "path": "agents\\interview_agent\\specs.py",
+      "sha256": "9a49d3d3652031338e3cb0c0bef550efed879530ebe0e9b2d7efec8cce744d82"
+    },
+    {
+      "path": "backend\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "agents\\jd_agent\\__init__.py",
+      "sha256": "691d54f7512e33bf90d3c99d41ffe9ab3ea9f8397c063cc6328fdf5fca6f6af3"
+    },
+    {
+      "path": "agents\\jd_agent\\specs.py",
+      "sha256": "88b27d54795a99b6eebda39cfb4c8bbdfb2b5ef549e693d96b57c6de7961808f"
+    },
+    {
+      "path": "agents\\jd_agent\\sites.py",
+      "sha256": "0aee48de5981f50fdb8806181b55fe1eddc916877082ed4f8a6bc37c55d554ee"
+    },
+    {
+      "path": "agents\\jd_agent\\search_api.py",
+      "sha256": "33d9b1260cacf7dfee72eb58c7118248c58f3dbbb8d6aebf523776f182e029db"
+    },
+    {
+      "path": "agents\\jd_agent\\salary.py",
+      "sha256": "3d5b3b6f251a60049f05f6ca928add69bb23dde8ec72b688f0cc2c254be8537a"
+    },
+    {
+      "path": "agents\\interview_agent\\guard.py",
+      "sha256": "c1c1efb2acff9b83d570c66b0384418ec66062ee4971ed10b082d577f86d8859"
+    },
+    {
+      "path": "agents\\harness\\__init__.py",
+      "sha256": "213bcea47cc0d954b52abfabf6b0cfb80ea9e9eea3c9b8e239bb30fc518fd37a"
+    },
+    {
+      "path": "agents\\contracts\\__init__.py",
+      "sha256": "b41638d88ac1d23ef6219598ced5aea6c4046dfee7643d3d6af251d150625331"
+    },
+    {
+      "path": "agents\\contracts\\requests.py",
+      "sha256": "e2d982727861dd856a900b88408be250061721f77adcfe6c1d23b4980e6482c7"
+    },
+    {
+      "path": "agents\\contracts\\meta.py",
+      "sha256": "5f1a8e5a855ad8db7c27c9ac4577a7f70a7f4c6b71dd904c85fe8955466fb4a7"
+    },
+    {
+      "path": "agents\\contracts\\job.py",
+      "sha256": "9d1dab822897b7dc7c26b09e6d8fdbc11b82702bf2a4ecebf45b8cdcb8da64f8"
+    },
+    {
+      "path": "agents\\contracts\\interview.py",
+      "sha256": "77dbccd139ac08c44265f5663777c95d8013a4f256634789432617e66f7ed5af"
+    },
+    {
+      "path": "agents\\contracts\\evidence.py",
+      "sha256": "f3c98ac835fe970fa88d1d5b4df472bb20fc38fda7f6eaea67a7d03ed440878c"
+    },
+    {
+      "path": "agents\\contracts\\cards.py",
+      "sha256": "00bb1de052d891b1256fc183b2f1a68fb5d7b927f2a12c9101ded2d45d55676f"
+    },
+    {
+      "path": "agents\\jd_agent\\insight.py",
+      "sha256": "b4d6a56b0552c5286fe1b194afb098d2f3608574bf0d057dc591a649682f59ab"
+    },
+    {
+      "path": "agents\\jd_agent\\freshness.py",
+      "sha256": "de905bc00161a75562039f7ef187eb8469c801732dcd0357d02d13744f7a3fa3"
+    },
+    {
+      "path": "agents\\jd_agent\\card.py",
+      "sha256": "c847c0785fefaa06df4f91a8c0d231cca3e069822c9e62926f03989b1eac7b35"
+    },
+    {
+      "path": "agents\\jd_agent\\brief.py",
+      "sha256": "53d07c8c968a0e55746272f4190a60c5df83a77099511fa61a1848de3c3ac234"
+    },
+    {
+      "path": "agents\\jd_agent\\agent.py",
+      "sha256": "3160b26f73937b3949476ae2d1caaf249303804e2fd44c928970f8a8de8aa319"
+    },
+    {
+      "path": "agents\\harness\\validation\\__init__.py",
+      "sha256": "16f4c41572cd0d37512c66ad3cd6e44d916d81b00df4a103b5c2e0009838f588"
+    },
+    {
+      "path": "agents\\harness\\validation\\pipeline.py",
+      "sha256": "36653c0d3fc7abc65b1e274e5d88ca3b192b20a667bdac75d6ec7ea3bdd24eaf"
+    },
+    {
+      "path": "agents\\resume_agent\\__init__.py",
+      "sha256": "f584a5600314e6887112d5db3e701f5e3405e6aa8fd5ec0b995a8e8e6f288cd2"
+    },
+    {
+      "path": "agents\\parser_agent\\__init__.py",
+      "sha256": "c05aebf386b678e8198b006246aba6e93091fb61b634258912bda3ff78dc32b6"
+    },
+    {
+      "path": "agents\\parser_agent\\specs.py",
+      "sha256": "43ed528ef52262ff9db668fe7e328be9cdfb72bbfe09443644d60cf8fed6b1c4"
+    },
+    {
+      "path": "agents\\parser_agent\\rules.py",
+      "sha256": "b44d97505f7a4979a7825a607c46050d750e02d64f41deb6d72c35bdb7adbb6e"
+    },
+    {
+      "path": "agents\\resume_agent\\specs.py",
+      "sha256": "1758e4743740dd62178c81791608f5be814880d98821ea228cd80d9791ff2536"
+    },
+    {
+      "path": "agents\\parser_agent\\layout.py",
+      "sha256": "abb4c241c96d0fde73034bb93f9f6d8a249b423c96cebf9b1690580c4b4e2cfe"
+    },
+    {
+      "path": "agents\\resume_agent\\render.py",
+      "sha256": "28e352418d458e747acde89c82dac33de738641e312dc0206209025fa6ee1706"
+    },
+    {
+      "path": "agents\\parser_agent\\agent.py",
+      "sha256": "7cc208b610b922f62ad2548d3d700495dc6e98e344614a285347bb2f905cbf53"
+    },
+    {
+      "path": "agents\\resume_agent\\check.py",
+      "sha256": "c6d5154dccfc2d0b379f8198934a4aa6267e709775edb487838d091e6c7f27ed"
+    },
+    {
+      "path": "agents\\resume_agent\\card.py",
+      "sha256": "ed97e4755b07a0f0488297f6147d4295f3d5d9062ad7de106baaba921e3268ac"
+    },
+    {
+      "path": "agents\\resume_agent\\agent.py",
+      "sha256": "455cdfb38ab54b46554eb3d13ebf5ff29211f3ecfd011c205a697afda70ba908"
+    },
+    {
+      "path": "agents\\resume_agent\\grounding.py",
+      "sha256": "3630d7e8d23f3c21e6dbdbc5e22220f927ace63afb08e786257850a04c05fbdb"
+    },
+    {
+      "path": "agents\\resume_agent\\match.py",
+      "sha256": "8ed586e75aa0f8e8fb0d7b1c5578f3a79d46b0db82a1010d310ac656ad9217b6"
+    },
+    {
+      "path": "backend\\app\\db.py",
+      "sha256": "8fbcc3d7adeafc318934961adce73dcf282c0034d3fa6a14a6a7b550ff8d04ea"
+    },
+    {
+      "path": "backend\\app\\config.py",
+      "sha256": "ef753cf36b896d51ac90d89e6a0962e31ed29af9f0280b1dba5e4173648823b6"
+    },
+    {
+      "path": "backend\\app\\auth.py",
+      "sha256": "cfa6b05b71e89b113194028fa36adc2b3bb9d80ae236be83422abfadc08ecba9"
+    },
+    {
+      "path": "agents\\harness\\tools\\__init__.py",
+      "sha256": "be6276e36d55e202a121ad91f72943390d679d1e68c01200a0a6865219b2538d"
+    },
+    {
+      "path": "agents\\harness\\tools\\registry.py",
+      "sha256": "8290ae30a53fa8e344211ae470e642cac130285893ff30fb8b8a03972c188452"
+    },
+    {
+      "path": "agents\\harness\\tools\\policy.py",
+      "sha256": "81998c851927e1ef0323c4fdfa35b31edf363b397a446a599c040509ca7afd3c"
+    },
+    {
+      "path": "agents\\harness\\tools\\executor.py",
+      "sha256": "7ca733da014b3540fd1e4067b09306f6e2b5313808297611457067791b4ac140"
+    },
+    {
+      "path": "agents\\harness\\tools\\execution.py",
+      "sha256": "fbb3f52f7260476ba9a4090c0a760784415dfdae51678024a4601f64bcdc62cc"
+    },
+    {
+      "path": "backend\\app\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "agents\\core\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "agents\\core\\schemas.py",
+      "sha256": "f5413378de59ae950b20cac054c4a7ee9082560baa891277c8ec6293b37de00a"
+    },
+    {
+      "path": "agents\\core\\runner.py",
+      "sha256": "e614fd1f2dfb91100414feb6f4ed0485b5f71c77701c208e91ef2f929b0022a0"
+    },
+    {
+      "path": "agents\\core\\prompts.py",
+      "sha256": "2db4d14cd33a8c97dead4f1ea068dd823d192140812b7efa85d5f7752ec76170"
+    },
+    {
+      "path": "agents\\harness\\tools\\builtin\\__init__.py",
+      "sha256": "429db3631f279bece435b1dcab8048686413e09b14cac2f107e2925d2f98b311"
+    },
+    {
+      "path": "agents\\harness\\tools\\builtin\\memory.py",
+      "sha256": "fe45c2f6c1122608698ea46649db6efb77bc5e4fa3bbcfaf0f98016f734dd683"
+    },
+    {
+      "path": "agents\\harness\\tools\\builtin\\material.py",
+      "sha256": "485a77b1c985f33f5dfe9dc735ad38fdd344cc37b942dbf8c92e865a26af8488"
+    },
+    {
+      "path": "agents\\harness\\tools\\base.py",
+      "sha256": "e79985d3de4240b2bd2c91baabcb2252fd9a119d681332482dfaa2aecce9bb9b"
+    },
+    {
+      "path": "agents\\harness\\spec.py",
+      "sha256": "633e9c18dca03b07245c3376527d8cec4aeb0fef303d535193a748f8716f6fe4"
+    },
+    {
+      "path": "agents\\harness\\skills\\__init__.py",
+      "sha256": "da59053a02c659cc3eba64778a786e1675f39970c2ab4999c463b9f685329736"
+    },
+    {
+      "path": "agents\\harness\\skills\\loader.py",
+      "sha256": "37577c5e735e8b7cf39df2a9ca28514c7962d6308a1bcc6c61542aa309c54599"
+    },
+    {
+      "path": "agents\\harness\\runtime.py",
+      "sha256": "ed6feb3f3d8e794291e4730de199571057b603605fb8b2edad48281660af8bbc"
+    },
+    {
+      "path": "agents\\harness\\request.py",
+      "sha256": "d6345dc589e4e2699e6131d79aa9c13966aeb4eac6bda4a5e7c9769a3b221623"
+    },
+    {
+      "path": "agents\\harness\\llm\\__init__.py",
+      "sha256": "6e2f6b39832ee159f4a67206ec1e18b8cd64bfd46641b9889b8470ab7db47d64"
+    },
+    {
+      "path": "agents\\harness\\llm\\openai_provider.py",
+      "sha256": "968ac3384e1b12000b75ba35582952e7a90240d758b8d0302087b9848c9c2a63"
+    },
+    {
+      "path": "agents\\harness\\llm\\fake.py",
+      "sha256": "b70e8cfdf30c6b74030cdbf3641b18cbf4562b194dd0d8d870faaa9828165230"
+    },
+    {
+      "path": "agents\\harness\\llm\\base.py",
+      "sha256": "f7e0e2dd2893e14f5e0fb6b483df19208c66631398f5008a183b9c9da5407b16"
+    },
+    {
+      "path": "agents\\harness\\errors.py",
+      "sha256": "8f8e19ed0517a1cbbbeda9785ad4f73ce154a1e9f44e566319f977219b217ab1"
+    },
+    {
+      "path": "agents\\core\\llm.py",
+      "sha256": "ef0b8ecdb686434019c16e37d59cc14c4fc706581b5c43c43a50441ddeb5037d"
+    },
+    {
+      "path": "backend\\app\\models.py",
+      "sha256": "8fe313cf7dbf0f534ab45edfa0e01ab679c60c91be803399026974375f1d5e03"
+    },
+    {
+      "path": "agents\\harness\\context\\__init__.py",
+      "sha256": "99ca5dce8af3fad636dcb84aab78f27209a73415699233587bad4c2be086dac0"
+    },
+    {
+      "path": "agents\\harness\\context\\prompts.py",
+      "sha256": "de84c37e9cf0349a63efbf69c100b18c73a72d867ba167120e5abcab451279c1"
+    },
+    {
+      "path": "backend\\app\\main.py",
+      "sha256": "7298c836803e5fdb9c483c8395bfa8e87ea88cab6651d5e30cb00d575c44690c"
+    },
+    {
+      "path": "agents\\harness\\context\\builder.py",
+      "sha256": "79a30eb1c46b5bfd42e78808c8b3266136fce68a18d4404dcd23caf395d76cd7"
+    },
+    {
+      "path": "agents\\harness\\context\\budget.py",
+      "sha256": "04a5d776e71907e7f2bd4b9540d55fab572a1e067e26f3e8d641d15b6fedab6a"
+    },
+    {
+      "path": "agents\\harness\\memory\\__init__.py",
+      "sha256": "e39a26c5937b09770a6a82d54c6553631795aa87369a50b7808127a3a058835c"
+    },
+    {
+      "path": "agents\\harness\\memory\\working.py",
+      "sha256": "f3be19ad354ffc55177a767866ef0208a1ea89cb235102552e8238ba8e6c42cb"
+    },
+    {
+      "path": "agents\\harness\\memory\\store.py",
+      "sha256": "0c811060ffafc5df9470ef1ecd15cd1d7bd7c97b16d6f008aa927d2592dbbf6e"
+    },
+    {
+      "path": "agents\\harness\\memory\\models.py",
+      "sha256": "7956783be00fff63e3a43466a3acd3a2e633a3d9229cdfed759dadeced0423b3"
+    },
+    {
+      "path": "agents\\harness\\memory\\manager.py",
+      "sha256": "62594051a8d64a956ba31030c858cfc8d35b679601e34f0224772e86f8a70beb"
+    },
+    {
+      "path": "agents\\harness\\memory\\longterm.py",
+      "sha256": "dc1368c16d5772715698ff1902f7e5ab7f859d10f29ddfad307b9c17385d98eb"
+    },
+    {
+      "path": "agents\\harness\\memory\\extract.py",
+      "sha256": "3e8156a6b03cfc476f55dff71584e12ef19a09335184b2d67df0f37a3d349371"
+    },
+    {
+      "path": "backend\\app\\scheduler.py",
+      "sha256": "4ea27a16711213b2bc6de771912bc63550ae3529175af5aab2d08238fdac3acb"
+    },
+    {
+      "path": "agents\\evaluation\\__main__.py",
+      "sha256": "fb7768a6b0f8f812466e305394f75c00150808c5d4b0f1d70691cb18ee1432eb"
+    },
+    {
+      "path": "agents\\evaluation\\__init__.py",
+      "sha256": "396f4ef2b23224f1759b0d2aec947281572c93203439ab99a4a46cf17f86fb64"
+    },
+    {
+      "path": "agents\\evaluation\\write_pilot_report.py",
+      "sha256": "b4ef553b6c6dcfd10c5dc23d86008789ed7f2a1a465d22faa6a97ae18e32a8d0"
+    },
+    {
+      "path": "backend\\app\\knowledge\\__init__.py",
+      "sha256": "99c57caf29c216dd1571e89baff1b0692196ceec483b173dd949eb6789208406"
+    },
+    {
+      "path": "backend\\app\\knowledge\\safety.py",
+      "sha256": "0bc0b0d41af9ed98bbd86ccf30de8b934071df7c1628d5cebdbcbb3578cee93c"
+    },
+    {
+      "path": "backend\\app\\knowledge\\retrieval.py",
+      "sha256": "57307804edddd0db70296d0276c6cf3390fd136bca3ff5271d2dc63e5a2cc83f"
+    },
+    {
+      "path": "backend\\app\\knowledge\\repo_profile.py",
+      "sha256": "a84e565c5afb87a8cb2845db9e9bb04caed9d1e1ba2fb76cfdd02a6f11ac90ae"
+    },
+    {
+      "path": "backend\\app\\knowledge\\github.py",
+      "sha256": "7d19c82e0be5f0bfb2341c32004ce5ae48872844b7712a1f1ca21436ef0a07d7"
+    },
+    {
+      "path": "backend\\app\\workflows\\engine.py",
+      "sha256": "af227afc48d13eeb89e5fd60d7b9e2e7732f1817678ad263f76a5f278b2fd717"
+    },
+    {
+      "path": "backend\\app\\workflows\\definitions.py",
+      "sha256": "79f496b8fd95a314be9ed5636b06804c7ebdac84ceb275a8914e9892024c8176"
+    },
+    {
+      "path": "backend\\app\\workflows\\artifacts.py",
+      "sha256": "88344d4bc711bc408caa54b7b9058b6411d55625ced649d9b669bee0b31d0d3c"
+    },
+    {
+      "path": "backend\\app\\routers\\auth.py",
+      "sha256": "f0cfbd9e25fd5826a53cb34f7a84806bdec3676e2109c7dc6fceecb0c7da963c"
+    },
+    {
+      "path": "backend\\app\\routers\\clip.py",
+      "sha256": "b4f3d1f8ec11637bd67558eb06da5d802ca7a1a2ca5b273910370ba14433aa8a"
+    },
+    {
+      "path": "backend\\app\\workflows\\projections.py",
+      "sha256": "5a513460e98a1b6dc27614bb8bb6327f39391726ab8291e3d9bdb66a00196976"
+    },
+    {
+      "path": "backend\\app\\workflows\\__init__.py",
+      "sha256": "3b6f343ff39c928555c70572a8b4fec62ffb599a55f25c09648e94decdd96fae"
+    },
+    {
+      "path": "agents\\evaluation\\build_public_dataset.py",
+      "sha256": "5382499ca635bb182188510c033ec272ba6c79653cbbb0d3bbdb1b5d2a6cde5b"
+    },
+    {
+      "path": "agents\\evaluation\\apply_ai_annotations.py",
+      "sha256": "398c692188315d64e3d8067f3f57daf8b4674beec7607d28396a19902ab6e02d"
+    },
+    {
+      "path": "backend\\app\\routers\\evidence.py",
+      "sha256": "aba8e15ffeed39947e4a41aa6978632bdaa98e0ca4fcb6a009a0657ad29da6fb"
+    },
+    {
+      "path": "agents\\evaluation\\complete_system_report.py",
+      "sha256": "89b3397cec354163d419554ff55ad1b52f1f61cdae796249e76e2f01d56e34b3"
+    },
+    {
+      "path": "agents\\evaluation\\continue_pilot.py",
+      "sha256": "0f7cd97f8877d141da6111bae51c1b9445cf7271c3bdbd9ea95442426d9fa61f"
+    },
+    {
+      "path": "agents\\evaluation\\diagnose_remaining.py",
+      "sha256": "f6ecdd9ba8bde080523c67ca960f1f39f5255b3e5f2153a293b0909de0b5682f"
+    },
+    {
+      "path": "backend\\app\\routers\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend\\app\\routers\\workflows.py",
+      "sha256": "00658d0044e09d61810019d687de69e4bf1f2aef5177a93d5d8f2773f98926dc"
+    },
+    {
+      "path": "backend\\app\\routers\\today.py",
+      "sha256": "028a6bd88729375ef3a91e49c22a639472dfd95f93c1a332ae8c81a82a881a7d"
+    },
+    {
+      "path": "backend\\app\\routers\\tasks.py",
+      "sha256": "ed4e89af6a2a964e05669f326a2605f971c14b793372e9377fc81fc46c68b4b4"
+    },
+    {
+      "path": "backend\\app\\routers\\resumes.py",
+      "sha256": "41f78bf51cea46e55b073057c45c4aa144b8f7d6ca18a9185253e25675f1845c"
+    },
+    {
+      "path": "backend\\app\\routers\\profile.py",
+      "sha256": "14db49058bf2b3b06989507519f6cefb2bec8a2bb5c569ca80a86ba3edf4da71"
+    },
+    {
+      "path": "backend\\app\\routers\\memory.py",
+      "sha256": "761fb30cbebbc7173f118135c4fddff6e6e0f58f68bac877934ffedb99e9d1ef"
+    },
+    {
+      "path": "backend\\app\\routers\\material_requests.py",
+      "sha256": "87424151155172bc976550a6df680e8314d781d0726118b228d21db0e31fc55b"
+    },
+    {
+      "path": "backend\\app\\routers\\knowledge.py",
+      "sha256": "f9dae194fdf87247b35b5d95778884018d892c9d42ec0635f17840d71a8c0f7c"
+    },
+    {
+      "path": "backend\\app\\routers\\jobs.py",
+      "sha256": "fc6f2dc88e3af4e67137c0abc983b106daf2a867ed085c22d02908d268c76a98"
+    },
+    {
+      "path": "backend\\app\\routers\\interviews.py",
+      "sha256": "98e845bc9ab659eed58642006e13631187bf61c97d7fb354055dfca18af18508"
+    },
+    {
+      "path": "backend\\app\\routers\\insights.py",
+      "sha256": "0388ab0e84f4ef2415b22c178915b4a9c44d43f8209702ad9ab204f14084ef1e"
+    },
+    {
+      "path": "backend\\app\\agent_tools\\__init__.py",
+      "sha256": "ffdd364b218682e93032b35c73e2f937828c26ca03c9e362c612c53641573865"
+    },
+    {
+      "path": "agents\\harness\\observability\\__init__.py",
+      "sha256": "81f12249b23b92278c07a479882e29fda10bbddaabe87b2bb10684686b01a8f2"
+    },
+    {
+      "path": "backend\\app\\agent_tools\\knowledge_search.py",
+      "sha256": "87bff59a503da523ad4843aed92cf81915d94190f1f133a1d8922b9a5cd0f817"
+    },
+    {
+      "path": "agents\\harness\\observability\\runs.py",
+      "sha256": "490d32ef9ac27b23a86943be83d8c52d65e272bcfa48b40e3de0e12ba83290d4"
+    },
+    {
+      "path": "backend\\app\\services\\__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend\\app\\services\\version_schema.py",
+      "sha256": "3bc1bf22253b4767a9001f620871b27907a63b2a581865f9877c401f8cfdfaea"
+    },
+    {
+      "path": "backend\\app\\services\\tasks.py",
+      "sha256": "82f721d68c3d4e1f9d1e33eed093b49de6c41d5add735a479b28fe4b8677455c"
+    },
+    {
+      "path": "backend\\app\\services\\resume_ops.py",
+      "sha256": "66a8adad7570c2887d76f2c370c0f0ed8a6502f629280adc42832635b15ea8f9"
+    },
+    {
+      "path": "backend\\app\\services\\resume_handoff.py",
+      "sha256": "041895f9261ed89c205f8bb7bdc1762126ceb3df92f4b79d4c0a9b607af81caf"
+    },
+    {
+      "path": "backend\\app\\services\\pdf_worker.py",
+      "sha256": "1cd112390d2f13657420ae11a8a0580ac58f432eb72247f064291bc3a38c7fee"
+    },
+    {
+      "path": "backend\\app\\services\\jobs.py",
+      "sha256": "094f600e40a8b75d6d51778b0b417265147263cf7764015e009951672fc9495d"
+    },
+    {
+      "path": "backend\\app\\services\\interview_input.py",
+      "sha256": "ec32a216147b8406a8005b85ed5c2a39ad300f3ce70759e5614e4c269d1c04a4"
+    },
+    {
+      "path": "backend\\app\\services\\insights.py",
+      "sha256": "968cc1eb86c1ff73fd7c16cd21cfa0bdaeedf22f55075957eb62014de348b489"
+    },
+    {
+      "path": "backend\\app\\services\\export.py",
+      "sha256": "3a92939808ee68983f00cd0d92ead3b4a5d8b74f43f6b6b0f3f9f76f5a845629"
+    },
+    {
+      "path": "backend\\app\\services\\evidence.py",
+      "sha256": "250d674357615865495ad22f330b20af1643f59af884bd84cf61fb81fd1f07cd"
+    },
+    {
+      "path": "backend\\app\\services\\agent_runtime.py",
+      "sha256": "1f55a70cd063aef192a043ef022977feb226029815175200c0c8d36ae099786b"
+    },
+    {
+      "path": "agents\\evaluation\\production_recovery_live.py",
+      "sha256": "69fe07a08ecea5b895adec31933495e85617ff225f18476b44521112ff9db2a7"
+    },
+    {
+      "path": "agents\\evaluation\\pilot_review.py",
+      "sha256": "5a9462c7263fe4e0680cbde913ad9c88ad250269544c8f4ca138e3ddad741bec"
+    },
+    {
+      "path": "agents\\evaluation\\metrics.py",
+      "sha256": "0155a7ffd4ff053dae3b2bf619f3782a8189f4c37087dba1b3d653a1f0d746df"
+    },
+    {
+      "path": "agents\\evaluation\\production_load_eval.py",
+      "sha256": "cffd5fa22cc6af3c411819ed59728a76b26c8ee582fa63e1b49b41e2cf6425c2"
+    },
+    {
+      "path": "agents\\evaluation\\dataset.py",
+      "sha256": "ef1d4902bab99e33167165add6b2d9df32188ff996ff5c3b55ac4d7d1b15c863"
+    },
+    {
+      "path": "agents\\evaluation\\repair_system_reviews.py",
+      "sha256": "4d1aec1e11b9ec05c07f82c1f6819b52ad33506dda3af478e87525c3b3107223"
+    },
+    {
+      "path": "agents\\evaluation\\repair_review_notes.py",
+      "sha256": "5440c7105a8d0155ee076d6e253284211d1739bd99d9974591e567654e9329de"
+    },
+    {
+      "path": "agents\\evaluation\\system_memory_matrix_live.py",
+      "sha256": "70140a0b34dd50ab3b9b24bb9d82ea8e15fbe2ba0decaed9a56f93b79b620739"
+    },
+    {
+      "path": "agents\\evaluation\\system_benchmark.py",
+      "sha256": "0f8a5f7733d81cfde88f4f830007d0d05056518cbfb9798789b8b8582f7b4251"
+    },
+    {
+      "path": "agents\\evaluation\\summarize_system.py",
+      "sha256": "17a41fb005758803001bd19ddbb8e028f8a8927151abd39e6d8b03d059b40206"
+    },
+    {
+      "path": "agents\\evaluation\\summarize_suite.py",
+      "sha256": "33381211f621801b30fd944cc149babd09643097abfa32e99d8ff6a9cf34baa5"
+    },
+    {
+      "path": "agents\\evaluation\\system_memory_live.py",
+      "sha256": "e980a6d6e7a0f83e4544fc1b927789a8054d4c2f7c402bce30a140099333aaf2"
+    },
+    {
+      "path": "agents\\evaluation\\system_handoff_matrix.py",
+      "sha256": "34c98121bfa83fd1e56580023072c48a6dbd636c30ddc35832817a8aedf2a6dc"
+    },
+    {
+      "path": "agents\\evaluation\\system_handoff_live.py",
+      "sha256": "417bbb1e7b9b0f6d0fa54ccafaba602f84013ff07b53824586078ec328521dd0"
+    },
+    {
+      "path": "agents\\evaluation\\system_fault_matrix.py",
+      "sha256": "18b1e0900f53e1925303ce20ffea35434cf21653c955249e648d0e6f2d9fa719"
+    },
+    {
+      "path": "agents\\evaluation\\run_suite.py",
+      "sha256": "ce4cc789e12792d4f3be7f3ee67c3aa2a3863d8c67ec707b093f0919c24e2490"
+    },
+    {
+      "path": "agents\\evaluation\\runner.py",
+      "sha256": "1bf55e4df7e5ba7f36172a1eb0d9a693a648aac925331f7511def6dfc4ea69bc"
+    },
+    {
+      "path": "agents\\evaluation\\system_context_live.py",
+      "sha256": "8caa531796bd9779ff3c61f3c6360e753a1f128d31037b8660d5c1aa356d9e55"
+    },
+    {
+      "path": "agents\\evaluation\\system_blind_review.py",
+      "sha256": "8bd2d7d47fb1113a53799fa308ee61cc4b1f1c441379fa6215f91b0c4643ab32"
+    },
+    {
+      "path": "agents\\evaluation\\production_system_eval.py",
+      "sha256": "179fedaddd166e566f7f1b7b568f143bc879f36a327703385cfd52301cd33907"
+    },
+    {
+      "path": "agents\\evaluation\\system_workflow_live.py",
+      "sha256": "ca719d2f39a687a2fe97bcbd40c8a0cb70c6b11bd14bf5d736fbe7e737bbdab2"
+    },
+    {
+      "path": "agents\\evaluation\\test_pilot_review.py",
+      "sha256": "01f08eaed388468d30d43bb97699ef8f0d2e7534a228756e4fa77abef048cbf2"
+    },
+    {
+      "path": "agents\\evaluation\\test_metrics.py",
+      "sha256": "4817125e76297963f6cdc219474975f16ed30b3ce932d8b4c82a9e8ae797198d"
+    },
+    {
+      "path": "agents\\evaluation\\test_public_dataset.py",
+      "sha256": "1af68fd818a1f3fe58dc2439e139eaeacb88ed30b8b3b0be2119e0e850dfb757"
+    },
+    {
+      "path": "agents\\evaluation\\test_runner.py",
+      "sha256": "a3192e42396457d29f65aadf43e806d7b5cebb4632e3d178b9eae41621c308cd"
+    }
+  ],
+  "cache_directories": [
+    "agents\\evaluation\\__pycache__",
+    ".pytest_cache",
+    "agents\\contracts\\__pycache__",
+    "agents\\core\\__pycache__",
+    "agents\\feedback\\__pycache__",
+    "agents\\harness\\context\\__pycache__",
+    "agents\\harness\\llm\\__pycache__",
+    "agents\\harness\\memory\\__pycache__",
+    "agents\\harness\\observability\\__pycache__",
+    "agents\\harness\\skills\\__pycache__",
+    "agents\\harness\\tools\\builtin\\__pycache__",
+    "agents\\harness\\tools\\__pycache__",
+    "agents\\harness\\validation\\__pycache__",
+    "agents\\harness\\__pycache__",
+    "agents\\interview_agent\\__pycache__",
+    "agents\\jd_agent\\__pycache__",
+    "agents\\knowledge_agent\\__pycache__",
+    "agents\\parser_agent\\__pycache__",
+    "agents\\resume_agent\\__pycache__",
+    "agents\\__pycache__",
+    "backend\\app\\agent_tools\\__pycache__",
+    "backend\\app\\knowledge\\__pycache__",
+    "backend\\app\\routers\\__pycache__",
+    "backend\\app\\services\\__pycache__",
+    "backend\\app\\workflows\\__pycache__",
+    "backend\\app\\__pycache__",
+    "backend\\__pycache__",
+    "scripts\\__pycache__",
+    "tests\\__pycache__"
+  ],
+  "extra_obsolete_files": [
+    "requirements.txt",
+    "pytest.ini",
+    "backend/package-lock.json",
+    "scripts/capture-legacy.cjs",
+    "scripts/check-data-paths.cjs"
+  ],
+  "protected_historical_json_count": 10725,
+  "protected_upload_count": 9
+}

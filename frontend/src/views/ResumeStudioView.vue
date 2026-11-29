@@ -34,9 +34,15 @@
     </div>
     <div v-else-if="waitingWorkflow" class="center">
       <div class="card gen-card">
-        <h3>岗位要求有 {{ waitingWorkflow.missing_req_ids.length }} 处缺少依据</h3>
-        <p class="muted">可以先到资料库回答待补充问题，确认事实后再继续；也可以跳过缺口，先生成草稿。</p>
-        <div class="row mt16"><el-button @click="$router.push('/knowledge')">去补充资料</el-button><el-button type="primary" @click="continueGeneration">跳过并继续生成</el-button></div>
+        <h3>请补充以下岗位要求的经历依据</h3>
+        <p class="muted">请描述经历中的任务、做法和结果，也可以上传相关附件。提交后会继续生成，无需逐条确认。</p>
+        <div v-for="item in waitingWorkflow.missing_requirements || []" :key="item.req_id" class="citation-card mt16">
+          <b>{{ item.requirement }}</b>
+          <p class="muted">{{ item.reason }}</p>
+          <el-input v-model="supplementAnswers[item.req_id]" type="textarea" :rows="3" placeholder="填写你的真实经历" />
+          <input type="file" accept=".pdf,.docx,.md,.txt,.zip" @change="(event) => setSupplementFile(item.req_id, event)" />
+        </div>
+        <div class="row mt16"><el-button type="primary" :loading="submittingSupplement" @click="submitSupplements">提交并继续生成</el-button><el-button @click="continueGeneration">暂不补充，继续生成</el-button></div>
       </div>
     </div>
     <div v-else-if="failed" class="center">
@@ -277,6 +283,9 @@ const viewVersion = ref(0)
 const dirty = ref(false)
 const failed = ref('')
 const waitingWorkflow = ref<any>(null)
+const supplementAnswers = ref<Record<string, string>>({})
+const supplementFiles = ref<Record<string, File>>({})
+const submittingSupplement = ref(false)
 const html = ref('')
 const mode = ref<Mode>('target')
 const frame = ref<HTMLIFrameElement | null>(null)
@@ -302,7 +311,12 @@ async function load(preferVersion?: number) {
   loadGapRequests()
   if (!resume.value.current) {
     const taskId = route.query.task as string
-    if (!taskId) { failed.value = '这份简历还没有生成成功的版本，请删除后重新生成。'; return }
+    if (!taskId) {
+      const runs = await api.workflows(`resume_id:${id}`)
+      const waiting = runs.find((run: any) => run.kind === 'resume_generate' && run.status === 'waiting_user')
+      if (waiting) { waitingWorkflow.value = await waitingResult(waiting.id); return }
+      failed.value = '这份简历还没有生成成功的版本，请重新发起生成。'; return
+    }
     try {
       const res = await gen.waitFor(taskId)
       if (res?.waiting_user) { waitingWorkflow.value = res; return }
@@ -349,9 +363,50 @@ async function continueGeneration() {
     const response = await api.resumeWorkflow(waitingWorkflow.value.workflow_id)
     waitingWorkflow.value = null
     const result = await gen.waitFor(response.task_id)
+    if (result?.waiting_user) { waitingWorkflow.value = result; await loadGapRequests(); return }
     result?.warnings?.forEach((warning: string) => ElMessage({ message: warning, type: 'warning', duration: 6000 }))
+    failed.value = ''
     await load()
-  } catch (error: any) { failed.value = error?.message || '继续生成失败'; waitingWorkflow.value = null }
+  } catch (error: any) { showError(error) }
+}
+
+async function waitingResult(runId: string) {
+  const requests = await api.listMaterialRequests('open')
+  const items = requests.filter((r: any) => r.target?.job_id === resume.value?.job_id)
+  return { workflow_id: runId, waiting_user: true, missing_req_ids: items.map((r: any) => r.target.req_id),
+    missing_requirements: items.map((r: any) => ({ req_id: r.target.req_id, requirement: r.question, reason: '' })) }
+}
+
+function setSupplementFile(reqId: string, event: Event) {
+  const file = (event.target as HTMLInputElement).files?.[0]
+  if (file) supplementFiles.value[reqId] = file
+}
+
+async function submitSupplements() {
+  if (!waitingWorkflow.value) return
+  const items = waitingWorkflow.value.missing_requirements || []
+  if (!items.some((item: any) => supplementAnswers.value[item.req_id]?.trim() || supplementFiles.value[item.req_id])) {
+    ElMessage.warning('请先填写经历或选择附件'); return
+  }
+  submittingSupplement.value = true
+  try {
+    const requests = await api.listMaterialRequests('open')
+    for (const item of items) {
+      const request = requests.find((r: any) => r.target?.job_id === resume.value.job_id && r.target?.req_id === item.req_id)
+      if (!request) continue
+      const answer = supplementAnswers.value[item.req_id]?.trim()
+      if (answer) await api.answerMaterialRequest(request.id, answer)
+      const file = supplementFiles.value[item.req_id]
+      if (file) {
+        const uploaded = await api.uploadKnowledgeSource(file)
+        await gen.waitFor(uploaded.task_id)
+        await api.attachMaterialRequest(request.id, uploaded.source.id)
+      }
+    }
+    await loadGapRequests()
+    await continueGeneration()
+  } catch (error: any) { showError(error) }
+  finally { submittingSupplement.value = false }
 }
 
 function setDoc(data: any, version: number) {

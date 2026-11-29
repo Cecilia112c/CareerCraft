@@ -1,0 +1,186 @@
+[
+  {
+    "case": "tools_single_resume",
+    "task": "tools",
+    "condition": "single_resume",
+    "workflow_id": "wf_3b6f84ceef934100a7bc42fb3ce6408b",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "简历中未提供可用的项目经历内容，无法润色。",
+    "grade": {
+      "quality": 1.0,
+      "useful_code_details": [],
+      "explanation": "草稿仅说明简历缺少项目经历、无法润色，没有产出任何具体、可用的润色内容，也没有利用已有材料（简历中仅有一句“实现工具执行模块”）。虽然该判断可能属实，但作为润色结果缺乏价值，未提供任何改写、建议或可操作细节，因此质量很低。"
+    },
+    "seconds": 2.5385925001464784,
+    "model_attempts": 2,
+    "prompt_tokens": 829
+  },
+  {
+    "case": "tools_single_code",
+    "task": "tools",
+    "condition": "single_code",
+    "workflow_id": "wf_7c940507a6aa4d7ea71e0b1345e7b9ee",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "实现工具执行模块：负责单次模型工具调用的完整链路，依次完成参数解析、权限校验、参数校验、带超时执行与审计记录。执行失败时统一以结构化数据返回错误码（如 invalid_json、invalid_arguments、timeout、tool_error），不向运行时循环抛出异常，保证 Agent 主流程稳定可恢复。通过线程池隔离执行并设置超时，避免工具阻塞；对写操作按策略降级为只读，降低误操作风险。工具返回结果统一序列化并截断至 4000 字符，以不可信数据标签包裹，防止注入并控制上下文长度。",
+    "grade": {
+      "quality": 4.0,
+      "useful_code_details": [
+        "执行链路顺序：json.loads 解析参数 → policy.authorize 授权 → args_model.model_validate 校验 → 线程池提交 tool.run → future.result(timeout=tool.timeout_s) 超时控制 → finish 记录审计",
+        "错误码集合：invalid_json、invalid_arguments、timeout、tool_error，以及授权失败时返回 decision.code",
+        "审计字段：tool 名称、args_sha（sha256 前 12 位）、ok、error_code、ms（perf_counter 计时）",
+        "授权通过后 counts[call.name] 自增，用于调用次数统计",
+        "needs_confirmation 时通过 dataclasses.replace 将 tool_ctx.allow_writes 置为 False，实现写操作降级为只读",
+        "ValidationError 处理：取前 4 条错误，拼接 loc 路径与 msg 作为提示",
+        "超时与异常分别捕获 FutureTimeout 和通用 Exception，异常信息截断至 200 字符",
+        "observation_text 用 model_dump(exclude={'events'}) 序列化，超过 MAX_OBSERVATION_CHARS=4000 截断并追加 '…(truncated)'，外层包裹 <data:tool_result trust=\"untrusted\"> 标签",
+        "线程池 _pool 为模块级 ThreadPoolExecutor(max_workers=4, thread_name_prefix='tool')"
+      ],
+      "explanation": "润色稿准确覆盖了代码中的完整执行链路与关键设计意图：解析、授权、校验、超时执行、审计的顺序与实现一致；错误码列举与代码吻合；写操作降级、线程池隔离、4000 字符截断与不可信标签包裹均有代码依据，措辞强化合理且未引入代码中不存在的细节。可补充审计字段构成、counts 计数、错误截断长度等更具体的实现细节，但整体具体、有价值，给 4 分。"
+    },
+    "seconds": 5.214546000119299,
+    "model_attempts": 2,
+    "prompt_tokens": 2664
+  },
+  {
+    "case": "tools_multi_resume",
+    "task": "tools",
+    "condition": "multi_resume",
+    "workflow_id": "wf_0111b6dfedbe43c2ab71cc192a500f2d",
+    "handoff_id": "art_afc54b28a60c4c69bc81e5da43202e6c",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "负责工具执行模块的实现。材料未提供该模块的技术栈、规模、性能指标或具体成果，因此无法进一步展开。建议补充该模块的具体职责、所用技术、解决的问题及可量化结果后再写入简历。",
+    "grade": {
+      "quality": 1.0,
+      "useful_code_details": [],
+      "explanation": "润色结果仅复述了材料中唯一可识别的事实（负责工具执行模块的实现），随后说明材料不足并给出补充建议，未提供任何具体技术栈、职责细节、规模或成果，因此具体性和价值都很低。不过它没有编造经历、公司、技术或数字，也未引入无关个人信息，忠实于原始材料，故给1分而非0分。"
+    },
+    "seconds": 2.9989567999728024,
+    "model_attempts": 3,
+    "prompt_tokens": 1377
+  },
+  {
+    "case": "tools_multi_code",
+    "task": "tools",
+    "condition": "multi_code",
+    "workflow_id": "wf_b5e561b4bd8245009ab5f2ce7d10e578",
+    "handoff_id": "art_6f479e291be0466888ae819f313006b6",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "工具执行模块：设计并实现模型工具调用的统一执行链路，按“参数解析 → 策略授权 → 参数校验 → 带超时执行 → 审计”分层处理，职责边界清晰。将 JSON 解析失败、参数校验失败、执行超时与工具内部异常统一映射为结构化错误码返回给模型，避免异常抛入运行时主循环，保障主流程稳定；基于线程池按工具超时限制执行，防止单个工具阻塞整体流程。通过策略层做授权决策，需确认时以降级只读方式执行，落实最小权限。记录工具名、参数哈希、耗时与错误码，支撑追踪复盘；工具结果序列化后截断并以不可信数据标签包裹，兼顾上下文长度与提示注入防护。",
+    "grade": {
+      "quality": 4.0,
+      "useful_code_details": [
+        "执行链路分层：JSON 解析 → ToolPolicy.authorize → Pydantic model_validate → 线程池带超时执行 → 审计记录",
+        "错误统一映射为结构化 error_code：invalid_json、invalid_arguments、timeout、tool_error，均通过 finish() 返回而不抛入运行时循环",
+        "使用 ThreadPoolExecutor(max_workers=4) 提交 tool.run，并以 future.result(timeout=tool.timeout_s) 限时",
+        "授权决策 needs_confirmation 时通过 dataclasses.replace(tool_ctx, allow_writes=False) 降级为只读执行",
+        "审计字段：tool 名、args_sha（sha256 前 12 位）、ok、error_code、耗时 ms",
+        "observation_text 将 ToolResult 序列化为 JSON，超过 MAX_OBSERVATION_CHARS=4000 截断，并用 <data:tool_result trust=\"untrusted\"> 包裹",
+        "参数校验失败时聚合前 4 条 ValidationError 的 loc 与 msg 作为提示"
+      ],
+      "explanation": "润色稿准确覆盖了代码中的核心工程点：分层执行链路、结构化错误码与不抛异常、线程池超时、策略授权与只读降级、审计字段、观测截断与不可信标签包裹，措辞有合理强化但未编造数字或技术。可进一步补充的细节包括：参数哈希用 sha256 截断 12 位、截断阈值 4000 字符、线程池 4 个 worker、校验错误聚合前 4 条，这些能让描述更具体，但当前版本已具体且有价值，故评 4 分。"
+    },
+    "seconds": 8.56470560003072,
+    "model_attempts": 3,
+    "prompt_tokens": 4638
+  },
+  {
+    "case": "context_single_resume",
+    "task": "context",
+    "condition": "single_resume",
+    "workflow_id": "wf_06947736d87747ccb78e0535a1ed538c",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "上下文管理模块：负责该模块的设计与实现，围绕上下文组织、状态维护与生命周期管理构建核心能力，提升系统在复杂场景下的稳定性与可维护性。通过模块化设计降低耦合，为上层功能提供可复用的上下文支撑，并为后续扩展预留接口。",
+    "grade": {
+      "quality": 1.0,
+      "useful_code_details": [],
+      "explanation": "润色结果基本是空泛的套话，没有利用简历中“实现上下文管理模块”这一唯一事实之外的信息，也没有补充任何具体内容。原文只有一句话，润色后扩写成“设计、组织、状态维护、生命周期管理、模块化、降低耦合、预留接口”等泛化表述，这些均非原文所有，属于无依据的填充，无法体现候选人的实际工作。简历中未提供代码，因此不存在可列出的代码细节。整体价值低，仅保留了“上下文管理模块”这一主题。"
+    },
+    "seconds": 2.8249725999776274,
+    "model_attempts": 2,
+    "prompt_tokens": 874
+  },
+  {
+    "case": "context_single_code",
+    "task": "context",
+    "condition": "single_code",
+    "workflow_id": "wf_34317cb59cd443e99069110a8e97eb3e",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "实现上下文管理模块：设计并落地 ContextBuilder，将有序上下文槽位编译为聊天消息与上下文清单（manifest）。模块保持纯编译职责，不直接读取数据库、记忆或工具，由运行时先行解析后传入纯文本槽位；固定 system 与 user 的拼装顺序，确保当前指令始终位于末尾且不被截断。内置 token 预算估算与按优先级裁剪机制：预算不足时从低优先级槽位开始截断或丢弃，必需槽位不受影响；若必需内容单独超出预算，则抛出 ContextBudgetExceeded，避免无效模型调用。同时输出包含各槽位 token 数、哈希、截断与丢弃状态的清单及整体 context_hash，提升上下文构建的可观测性与可复现性。",
+    "grade": {
+      "quality": 3.0,
+      "useful_code_details": [
+        "ContextBuilder 是纯编译器：不读取数据库、记忆或工具，由运行时先解析后传入纯文本槽位",
+        "固定顺序：system 为 kernel → agent prompt → skills → tool protocol → output schema → long-term preferences → working memory；user 为 materials → current instruction（始终最后、不截断）",
+        "Slot 字段：name、content、role、trust、priority（默认 50，预算不足时从低到高裁剪）、required、max_tokens",
+        "空内容槽位被跳过；非必需槽位超过 max_tokens 时用 truncate_to_tokens 截断并标记 truncated",
+        "必需槽位 token 总和超过预算时抛出 ContextBudgetExceeded，不调用模型",
+        "裁剪逻辑：按 priority 升序处理非必需槽位，剩余空间小于 40 tokens 则丢弃，否则截断",
+        "输出两条消息：system 与 user 用双换行拼接；user 为空时回退为“请按要求只输出 JSON。”",
+        "ContextManifest 记录每个槽位的 name、trust、tokens、sha（sha256 前 16 位）、truncated、dropped，以及 total_tokens、budget、context_hash",
+        "context_hash 由 system 与 user 内容以 \\x00 拼接后取 sha256 前 16 位"
+      ],
+      "explanation": "润色稿准确覆盖了代码的核心职责与机制：纯编译定位、固定拼装顺序、当前指令置尾不截断、按优先级裁剪、必需槽位保护与 ContextBudgetExceeded、manifest 可观测性，措辞也做了合理强化。但部分具体细节被弱化或遗漏：Slot 的字段与默认值（priority=50、trust 枚举）、40 tokens 的丢弃阈值、空槽位跳过、user 为空时的回退文案、sha 取前 16 位、context_hash 的 \\x00 拼接方式等均未体现，因此具体性略逊于代码本身。整体有价值且忠实，给 3 分。"
+    },
+    "seconds": 5.335407699923962,
+    "model_attempts": 2,
+    "prompt_tokens": 3076
+  },
+  {
+    "case": "context_multi_resume",
+    "task": "context",
+    "condition": "multi_resume",
+    "workflow_id": "wf_0b1bb1e098b6430cba88ad0d6744ada0",
+    "handoff_id": "art_069b635ae1634f41b90377bde1acfa00",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "负责上下文管理模块的实现，围绕对话上下文的组织与维护搭建核心能力，支撑上层功能稳定运行。该模块是系统处理多轮交互的关键环节，其实现为后续功能扩展提供了基础支撑。",
+    "grade": {
+      "quality": 1.0,
+      "useful_code_details": [],
+      "explanation": "润色结果基本没有利用已有材料：原文只有“实现上下文管理模块”这一条信息，草稿却加入了“围绕对话上下文的组织与维护”“支撑上层功能稳定运行”“多轮交互的关键环节”“为后续功能扩展提供基础支撑”等原文没有的推断和套话，属于无依据的扩写，且没有补充任何具体技术、方案或成果。唯一可保留的是“负责上下文管理模块的实现”，但整体信息量与原文相比没有实质提升，反而引入了不可核实的内容，因此质量偏低。"
+    },
+    "seconds": 3.9595765001140535,
+    "model_attempts": 3,
+    "prompt_tokens": 1411
+  },
+  {
+    "case": "context_multi_code",
+    "task": "context",
+    "condition": "multi_code",
+    "workflow_id": "wf_3a5b689d15244885971cbd180c6a4541",
+    "handoff_id": "art_49fcaae5d31846c8b8562006616071d6",
+    "rollback_equal": true,
+    "current_version": 3,
+    "status": "done",
+    "draft": "实现上下文管理模块：将有序槽位（system/user）编译为 chat messages 并生成 manifest，模块不读取数据库、记忆或工具，由运行时先解析并传入纯文本槽位，职责边界清晰、便于测试。按 token 预算对低优先级槽位从低到高截断或丢弃，支持单槽 max_tokens 上限；必需槽位超预算时抛出 ContextBudgetExceeded，避免无效模型调用。manifest 记录各槽位 name、trust、tokens、sha、truncated、dropped 并生成 context_hash，提升可观测性与可追溯性；以 Trust 类型区分信任等级，使用 dataclass 与类型注解保持工程规范。",
+    "grade": {
+      "quality": 3.0,
+      "useful_code_details": [
+        "ContextBuilder 将有序槽位编译为 chat messages 并生成 manifest，不读取数据库、记忆或工具",
+        "按 priority 从低到高对非必需槽位截断或丢弃，保留阈值 <40 tokens 时直接丢弃",
+        "支持单槽 max_tokens 上限，仅对非必需槽位生效",
+        "必需槽位超预算时抛出 ContextBudgetExceeded，不调用模型",
+        "manifest 记录每个槽位的 name、trust、tokens、sha、truncated、dropped，并生成 context_hash",
+        "Trust 字面量区分 authoritative/developer/user_confirmed/user_asserted/derived/external_untrusted",
+        "使用 dataclass、类型注解与 from __future__ import annotations"
+      ],
+      "explanation": "润色结果准确覆盖了代码中的核心能力：纯编译式上下文构建、预算裁剪策略、必需槽位超预算的失败路径、manifest 可观测字段与信任分级，措辞具体且未编造材料外内容。扣分点在于部分细节被压缩：未提及 system/user 角色拼接与空 user 时的兜底文案、context_hash 由两段消息拼接计算、以及裁剪时按剩余预算计算保留量的实现方式；这些属于代码中可提取的有价值细节，补充后会更具体。"
+    },
+    "seconds": 6.711543299956247,
+    "model_attempts": 3,
+    "prompt_tokens": 4973
+  }
+]

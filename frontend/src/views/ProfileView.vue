@@ -199,7 +199,7 @@ async function save() {
 const importOpen = ref(false)
 const uploading = ref(false)
 const doc = ref<any>(null)
-const mode = ref<'rule' | 'llm'>('rule')
+const mode = ref<'rule' | 'llm'>('llm')
 const result = ref<any>(null)
 const overwrite = ref(false)
 const task = useTask()

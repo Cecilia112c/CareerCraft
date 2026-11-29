@@ -1,0 +1,26 @@
+[
+  {
+    "input_hash": "918249a010f74558ec036b21743645b141876d39aa37734d19e99f714faa00fa",
+    "message_characters": 736,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 356,
+      "completion_tokens": 63
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 1.47032369999215
+  },
+  {
+    "input_hash": "4407fdb35909e0fc52d9d64640602dca9f9af655de1a0120ed2646f0c330911e",
+    "message_characters": 1151,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 518,
+      "completion_tokens": 126
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 1.2941724001429975
+  }
+]

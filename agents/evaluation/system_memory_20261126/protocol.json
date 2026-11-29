@@ -1,0 +1,21 @@
+{
+  "experiment": "E2 live controlled memory ablation",
+  "model": "deepseek-chat",
+  "conditions": [
+    "none",
+    "working",
+    "long",
+    "both"
+  ],
+  "turns": 5,
+  "expected": [
+    "ALPHA_17",
+    "ALPHA_17",
+    "ALPHA_17",
+    "BETA_29",
+    "BETA_29"
+  ],
+  "scope": "single versioned fixture, not public resume cohort or general efficiency proof",
+  "summary_cost_included": true,
+  "temperature": 0
+}

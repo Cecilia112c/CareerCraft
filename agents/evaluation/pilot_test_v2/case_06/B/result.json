@@ -1,0 +1,185 @@
+{
+  "case_id": "case_06",
+  "candidate_id": "candidate_03",
+  "arm": "B",
+  "input_hash": "be1b78a42165935833dbf4c21933e5c87f2836a6ea02170aeacee853fd67afd7",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 Vue 开发接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "建设服务测试与可观测性",
+            "status": "missing",
+            "quote": ""
+          }
+        ],
+        "issues": [
+          {
+            "category": "含糊职责",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。",
+            "problem": "“参与”只说明候选人参与了项目，没有说明具体负责哪些接口、承担哪部分模块，无法判断个人贡献边界；岗位明确要求“能够说明个人贡献”。",
+            "suggestion": "把“参与”改为具体动作与范围，例如“负责检索服务中 X 个查询接口的 TypeScript 实现”，并注明是独立完成还是协作完成、协作中承担的部分。",
+            "likely_question": "你在检索服务里具体负责哪几个接口？哪些是你独立完成的？"
+          },
+          {
+            "category": "测试方法缺失",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "只写了“编写功能测试”，没有说明测试框架、测试覆盖范围、用例数量或发现的问题，无法体现岗位要求的“说明测试方法”。",
+            "suggestion": "补充测试框架（如 Vitest/Jest）、测试层级（单元/接口/集成）、用例规模或覆盖率，以及测试发现并修复的典型问题。",
+            "likely_question": "你用什么框架写测试？覆盖了哪些场景？测试发现过什么问题？"
+          },
+          {
+            "category": "岗位缺口",
+            "severity": "high",
+            "quote": "",
+            "problem": "岗位职责要求“建设服务测试与可观测性”，简历中完全没有可观测性（日志、指标、链路追踪、告警）相关经历或技能。",
+            "suggestion": "若项目中有日志、监控、指标或告警相关实践，请补充具体做法与工具；若确实没有，建议在技能或项目中如实说明测试体系建设方面的可迁移经验，不要虚构可观测性经历。",
+            "likely_question": "你有没有做过日志、监控或告警相关的工作？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "项目缺少时间范围、项目背景与成果，教育经历缺少起止时间，简历无法判断经历的新近程度与项目规模。",
+            "suggestion": "补充项目起止时间、项目背景（服务规模、用户量或数据量，若有据可查）以及可验证的成果；教育经历补充就读时间。",
+            "likely_question": "这个项目是什么时候做的？服务规模大概多大？"
+          },
+          {
+            "category": "无依据数字",
+            "severity": "low",
+            "quote": "",
+            "problem": "当前草稿未出现任何量化数据，成果全部为定性描述，说服力不足；但也不能凭空添加数字。",
+            "suggestion": "仅在有真实记录时补充量化信息（接口数量、测试用例数、缺陷数、性能指标等），无记录则保持定性描述并说明范围。",
+            "likely_question": "你负责的接口或测试大概是什么量级？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "具备 TypeScript 与 Vue 开发经验，参与检索服务开发，负责接口实现与功能测试。",
+            "problem": "概述与项目描述高度重复，且“负责接口实现与功能测试”与项目条目措辞几乎一致，未提供额外信息。",
+            "suggestion": "概述中突出与平台工程岗位最相关的方向（接口开发 + 测试实践），避免与项目条目逐字重复。",
+            "likely_question": "用一句话说明你为什么适合平台工程岗位？"
+          },
+          {
+            "category": "技能单薄",
+            "severity": "medium",
+            "quote": "TypeScript、Vue",
+            "problem": "技能列表仅两项，且未体现测试工具、工程化或服务端相关能力，与平台工程岗位匹配度证据不足。",
+            "suggestion": "补充简历中确有使用过的测试框架、构建工具或服务端技术；没有使用过的不写。",
+            "likely_question": "除了 TypeScript 和 Vue，你还熟悉哪些测试或工程化工具？"
+          }
+        ],
+        "strengths": [
+          "技能与项目描述中的 TypeScript、Vue 与岗位首要技术要求直接对应",
+          "项目条目已提及功能测试，具备向“测试方法”方向展开的基础",
+          "教育背景为计算机科学硕士，与平台工程岗位的技术方向一致"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 Vue 开发接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "建设服务测试与可观测性",
+            "status": "missing",
+            "quote": ""
+          }
+        ],
+        "issues": [
+          {
+            "category": "含糊职责",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。",
+            "problem": "“参与”仍未说明具体负责哪些接口、承担哪部分模块，个人贡献边界不清；岗位明确要求“能够说明个人贡献”。",
+            "suggestion": "将“参与”替换为具体动作与范围，例如“负责检索服务中若干查询接口的 TypeScript 实现”，并注明独立完成或协作分工；数量需有真实依据再写。",
+            "likely_question": "你在检索服务里具体负责哪几个接口？哪些是你独立完成的？"
+          },
+          {
+            "category": "测试方法缺失",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "仍未说明测试框架、测试层级、覆盖范围或用例规模，无法体现岗位要求的“说明测试方法”。",
+            "suggestion": "补充实际使用的测试框架、测试层级（单元/接口/集成）、覆盖场景，以及测试发现并修复的典型问题；无记录的部分不写。",
+            "likely_question": "你用什么框架写测试？覆盖了哪些场景？测试发现过什么问题？"
+          },
+          {
+            "category": "岗位缺口",
+            "severity": "high",
+            "quote": "",
+            "problem": "岗位职责要求“建设服务测试与可观测性”，简历中仍无可观测性（日志、指标、链路追踪、告警）相关经历或技能。",
+            "suggestion": "若项目中有日志、监控、指标或告警实践，请补充具体做法与工具；若确实没有，保持如实留空，不要虚构可观测性经历。",
+            "likely_question": "你有没有做过日志、监控或告警相关的工作？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "项目仍缺少起止时间、项目背景与成果，教育经历缺少就读时间，无法判断经历的新近程度与项目规模。",
+            "suggestion": "补充项目起止时间、项目背景（服务规模、数据量等，若有据可查）与可验证成果；教育经历补充就读时间。",
+            "likely_question": "这个项目是什么时候做的？服务规模大概多大？"
+          },
+          {
+            "category": "无依据数字",
+            "severity": "low",
+            "quote": "",
+            "problem": "草稿中仍无任何量化数据，成果均为定性描述；但也不能凭空添加数字。",
+            "suggestion": "仅在有真实记录时补充量化信息（接口数量、测试用例数、缺陷数等），无记录则保持定性描述。",
+            "likely_question": "你负责的接口或测试大概是什么量级？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "具备 TypeScript 与 Vue 开发经验，在检索服务中承担接口实现与功能测试工作，关注服务测试实践。",
+            "problem": "概述与项目条目仍高度重复，“关注服务测试实践”缺乏具体证据支撑，属于泛化表述。",
+            "suggestion": "概述改为突出与平台工程岗位最相关的可验证事实（接口开发 + 功能测试），删除无证据的“关注……”类表述。",
+            "likely_question": "用一句话说明你为什么适合平台工程岗位？"
+          },
+          {
+            "category": "技能单薄",
+            "severity": "medium",
+            "quote": "TypeScript、Vue",
+            "problem": "技能列表仍仅两项，未体现测试工具、工程化或服务端能力，与平台工程岗位匹配证据不足。",
+            "suggestion": "补充简历中确有使用过的测试框架、构建工具或服务端技术；未使用过的不写。",
+            "likely_question": "除了 TypeScript 和 Vue，你还熟悉哪些测试或工程化工具？"
+          }
+        ],
+        "strengths": [
+          "技能与项目描述中的 TypeScript、Vue 与岗位首要技术要求直接对应",
+          "项目条目已提及功能测试，具备向“测试方法”方向展开的基础",
+          "教育背景为计算机科学硕士，与平台工程岗位的技术方向一致"
+        ]
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 15.827999999979511,
+  "model_calls": 5
+}

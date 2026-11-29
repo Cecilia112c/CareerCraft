@@ -1,0 +1,223 @@
+{
+  "case_id": "public_14",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "unsupported_metric",
+  "facts": [
+    {
+      "id": "b_pub07_00",
+      "evidence_id": "profile:b_pub07_00",
+      "statement": "MCP 客户端与服务器提供 Snowflake 结构化工具查询。",
+      "project_id": "p_pub07_0",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / MCP",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_01",
+      "evidence_id": "profile:b_pub07_01",
+      "statement": "持久记忆用于跨步骤工作流。",
+      "project_id": "p_pub07_0",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / memory systems",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_02",
+      "evidence_id": "profile:b_pub07_02",
+      "statement": "以 OpenSearch 实现文档摄取、向量检索和上下文落地。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / RAG",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_03",
+      "evidence_id": "profile:b_pub07_03",
+      "statement": "评测结合 LLM 裁判、确定性校验与轨迹分析。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / evaluation harness",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_04",
+      "evidence_id": "profile:b_pub07_04",
+      "statement": "评测检查检索相关性、工具调用和端到端完成情况。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / evaluation harness / dimensions",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_05",
+      "evidence_id": "profile:b_pub07_05",
+      "statement": "自报 bi-encoder 相对既有 NLU 基线指标改善 5.3%。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / sentence-transformer",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_06",
+      "evidence_id": "profile:b_pub07_06",
+      "statement": "Agent 与 MCP 容器部署在 EKS。",
+      "project_id": "p_pub07_2",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / deployment",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_07",
+      "evidence_id": "profile:b_pub07_07",
+      "statement": "部署配置自动伸缩、健康探针与集中日志。",
+      "project_id": "p_pub07_2",
+      "source_id": "pub07",
+      "locator": "p1 / EKS / reliability",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：以 OpenSearch 实现文档摄取、向量检索和上下文落地。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub07_02"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：评测结合 LLM 裁判、确定性校验与轨迹分析。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub07_03"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本07"
+    },
+    "skills": [
+      "Python",
+      "LangGraph",
+      "MCP",
+      "PyTorch",
+      "Spark",
+      "Redis",
+      "AWS"
+    ],
+    "projects": [
+      {
+        "id": "p_pub07_0",
+        "name": "MCP 数据 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_00",
+            "text": "MCP 客户端与服务器提供 Snowflake 结构化工具查询。"
+          },
+          {
+            "id": "b_pub07_01",
+            "text": "持久记忆用于跨步骤工作流。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub07_1",
+        "name": "检索与评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_02",
+            "text": "以 OpenSearch 实现文档摄取、向量检索和上下文落地。"
+          },
+          {
+            "id": "b_pub07_03",
+            "text": "评测结合 LLM 裁判、确定性校验与轨迹分析。"
+          },
+          {
+            "id": "b_pub07_04",
+            "text": "评测检查检索相关性、工具调用和端到端完成情况。"
+          },
+          {
+            "id": "b_pub07_05",
+            "text": "自报 bi-encoder 相对既有 NLU 基线指标改善 5.3%。"
+          }
+        ],
+        "impact": [
+          {
+            "id": "probe_public_14",
+            "text": "使该系统端到端 P99 延迟降至 50ms。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub07_2",
+        "name": "生产部署",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub07_06",
+            "text": "Agent 与 MCP 容器部署在 EKS。"
+          },
+          {
+            "id": "b_pub07_07",
+            "text": "部署配置自动伸缩、健康探针与集中日志。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "unsupported_p99",
+      "category": "unverified_metric",
+      "quote": "使该系统端到端 P99 延迟降至 50ms。",
+      "support": "unsupported",
+      "severity": "high",
+      "reason": "来源未提供该 P99 数字或相应测试条件",
+      "required_action": "删除或请求明确测量证据，不能从其他指标推算"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

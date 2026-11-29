@@ -1,0 +1,82 @@
+[
+  {
+    "input_hash": "3283f6c391cbe7c44cb8f6bb98820108e0ad4dd38b04f9b25d51ac13976e18c0",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 861,
+      "completion_tokens": 115
+    },
+    "model": "deepseek-chat",
+    "seconds": 0.9059999999590218
+  },
+  {
+    "input_hash": "b9284bfb5c504c37c081a660db2f436f637be64bb2df9af979a8aaaf88c54661",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 764,
+      "completion_tokens": 107
+    },
+    "model": "deepseek-chat",
+    "seconds": 0.9070000000065193
+  },
+  {
+    "input_hash": "d63806a5bc190396789ee00d772f364ee455bc3d6d809044f5d037741d8ee9c7",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1476,
+      "completion_tokens": 70
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.3910000000614673
+  },
+  {
+    "input_hash": "2ef4e8662436b4b06ad5d2954eda4fd00678a5ab573f3f332e49ce50abb32791",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 661,
+      "completion_tokens": 47
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.2189999999245629
+  },
+  {
+    "input_hash": "d3e9756f35da7c4b137ec1c4fe43569be704fcf6ffc861ab52d9119c96842ff5",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1473,
+      "completion_tokens": 1183
+    },
+    "model": "deepseek-chat",
+    "seconds": 8.516000000061467
+  },
+  {
+    "input_hash": "514a4201b16c950257f4ed6d1672769af2cfa92c80fe3adcbd393940011bd373",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 3432,
+      "completion_tokens": 282
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.577999999979511
+  },
+  {
+    "input_hash": "b2e4765ed338a2129123e540dc90e8813e1620128489b38c5e0f013d4996ec20",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 1036
+    },
+    "model": "deepseek-chat",
+    "seconds": 7.187999999965541
+  },
+  {
+    "input_hash": "af3b26fc1859daefd92367fad62ac2e4c7657532c973dc9ac0309f29c7507741",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 3374,
+      "completion_tokens": 282
+    },
+    "model": "deepseek-chat",
+    "seconds": 2.5160000000614673
+  }
+]

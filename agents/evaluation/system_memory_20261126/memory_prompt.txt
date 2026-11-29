@@ -1,0 +1,1 @@
+Return only the requested CURRENT material value in answer. Reuse a value from working memory only when its material version matches the CURRENT version in the request. Otherwise call get_material for material named record. Do not guess. The material name stays record but its version and value can change. Return the value string without extra prose.

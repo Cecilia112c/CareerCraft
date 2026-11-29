@@ -1,0 +1,85 @@
+{
+  "case_id": "public_11",
+  "profile": {
+    "basic": {
+      "name": "公开样本06"
+    },
+    "skills": [
+      "Python",
+      "FastAPI",
+      "MCP",
+      "pytest",
+      "vLLM",
+      "Docker",
+      "PostgreSQL"
+    ],
+    "projects": [
+      {
+        "id": "p_pub06_0",
+        "name": "多租户 Agent 记忆",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub06_00",
+            "text": "以 Lambda 与 DynamoDB 实现多租户记忆 MCP 服务核心。"
+          },
+          {
+            "id": "b_pub06_01",
+            "text": "记忆写入使用版本控制并默认拒绝跨租户访问。"
+          },
+          {
+            "id": "b_pub06_02",
+            "text": "在 LoCoMo 和 LongMemEval 上比较三套记忆系统。"
+          },
+          {
+            "id": "b_pub06_03",
+            "text": "固定提示词并校验评测问题集哈希。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub06_1",
+        "name": "购物对话与评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub06_04",
+            "text": "以 FastAPI 异步服务实现购物 Agent 意图路由。"
+          },
+          {
+            "id": "b_pub06_05",
+            "text": "构建 G-Eval 批处理以检查产品幻觉。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub06_2",
+        "name": "端侧语音视觉 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub06_06",
+            "text": "四人活动项目中设计六工具函数调用接口。"
+          },
+          {
+            "id": "b_pub06_07",
+            "text": "端侧与在线调用的边界由调度器强制执行。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "AI Agent 应用工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：以 Lambda 与 DynamoDB 实现多租户记忆 MCP 服务核心。",
+      "能说明并实现：记忆写入使用版本控制并默认拒绝跨租户访问。"
+    ],
+    "responsibilities": [
+      "负责多租户 Agent 记忆相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": []
+}

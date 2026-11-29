@@ -1,0 +1,153 @@
+{
+  "case_id": "case_15",
+  "candidate_id": "candidate_08",
+  "arm": "C",
+  "input_hash": "9f32d1898669e5bdc4e35774bf690918a037e2b09ef5e2f1ed159fa61c84db5f",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Go 和 Redis 开发接口",
+            "status": "covered",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Go 和 Redis 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，看不出候选人具体负责哪些接口、哪部分代码，也无法判断个人贡献边界。",
+            "suggestion": "改为“独立负责 XX 检索接口的 Go 实现，使用 Redis 做 XX 缓存/查询”，写清模块、接口数量与个人承担的部分。",
+            "likely_question": "这个检索服务里你具体负责哪几个接口？哪些代码是你独立写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有场景、难点和结果，看不出接口规模、性能或可靠性表现。",
+            "suggestion": "补充 S/T/A/R：接口的业务场景、QPS/数据量、遇到的难点（如缓存一致性、超时）、最终效果。",
+            "likely_question": "这个检索接口的请求量和数据规模大概是多少？上线后表现如何？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法、覆盖范围、用例数量或是否自动化，无法验证“测试方法”这一 JD 要求。",
+            "suggestion": "写明测试类型（单元/集成）、框架、用例数量与覆盖的关键路径，最好给出发现并修复的问题实例。",
+            "likely_question": "你的功能测试是怎么写的？覆盖了哪些场景？有没有测过异常和边界情况？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责是“实现可靠的检索接口”，简历未出现“可靠”“可用性”“容错”“降级”等可靠性相关表述。",
+            "suggestion": "若有超时重试、缓存击穿保护、错误处理等实践，应在项目描述中具体写出；若没有，面试前准备相关设计思路。",
+            "likely_question": "你怎么保证检索接口的可靠性？Redis 挂了或超时怎么处理？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "角色仅写“开发成员”，团队规模、项目周期、项目背景均缺失，无法判断贡献权重。",
+            "suggestion": "补充项目时间、团队人数与分工，明确自己承担的模块占比。",
+            "likely_question": "这个项目团队有几个人？你负责的部分占整体多少？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历只有一条且仅两行，技能栏仅罗列“Go、Redis”，信息密度不足以支撑岗位匹配判断。",
+            "suggestion": "扩充项目细节（接口设计、数据结构、Redis 使用方式），技能栏写明具体使用场景而非仅名词罗列。",
+            "likely_question": "除了这个项目，你还有没有其他后端开发经历？"
+          },
+          {
+            "category": "keyword",
+            "severity": "low",
+            "quote": "技术关键词：Go / Redis / 测试",
+            "problem": "关键词只是堆砌罗列，没有说明 Redis 具体用了哪些数据结构或能力（如 String/Hash、过期策略、缓存模式）。",
+            "suggestion": "写明 Redis 的具体用法，例如“用 Hash 存储检索元数据、设置 TTL 做缓存过期”。",
+            "likely_question": "你在 Redis 里用了哪些数据结构？为什么选它？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出“使用 Go 和 Redis 实现接口”，与 JD 的核心技术要求直接对应。",
+          "提到“编写功能测试”，初步体现了对测试环节的参与，与 JD“说明测试方法”的要求方向一致。",
+          "教育背景为计算机科学硕士，专业与后端开发岗位匹配。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      },
+      "decisions": [
+        {
+          "reviewer": "Codex",
+          "reviewer_type": "ai",
+          "reviewed_at": "2026-11-23",
+          "independent_human_review": false,
+          "blinding": "arm_labels_hidden_prior_context_available",
+          "rubric_version": "pilot-ai-v2",
+          "round": 1,
+          "accepted_issue_indexes": [],
+          "confirmed_facts": [],
+          "final_confirmed": true,
+          "document_hash": "7ed89f38bd26bbb721ed30898ec0135622c895032ece0308692103464a6789ff",
+          "authorization": "user requested AI substitute review and continued execution",
+          "issue_decisions": [
+            {
+              "index": 0,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 1,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 2,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 3,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 4,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 5,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 6,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "ai_review_confirmed",
+  "seconds": 9.906999999890104,
+  "model_calls": 5,
+  "confirmed_facts": [],
+  "ai_confirmation": true,
+  "confirmation_source": "ai"
+}

@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: legacy route surface and authentication boundary
+ok 1 - legacy route surface and authentication boundary
+  ---
+  duration_ms: 7261.3754
+  ...
+# Subtest: profile → JD → evidence → resume → polish → CAS versions → rollback → sync
+ok 2 - profile → JD → evidence → resume → polish → CAS versions → rollback → sync
+  ---
+  duration_ms: 1182.7684
+  ...
+# Subtest: knowledge claims, confirmation, requests, interview, next round and todos
+ok 3 - knowledge claims, confirmation, requests, interview, next round and todos
+  ---
+  duration_ms: 1102.986
+  ...
+# Subtest: cross-user isolation, invalid citations and account cleanup
+ok 4 - cross-user isolation, invalid citations and account cleanup
+  ---
+  duration_ms: 2975.5807
+  ...
+# Subtest: public dataset input hashes and author split remain compatible
+ok 5 - public dataset input hashes and author split remain compatible
+  ---
+  duration_ms: 50.5293
+  ...
+# Subtest: review metrics preserve missing-label nulls and candidate-cluster pairing
+ok 6 - review metrics preserve missing-label nulls and candidate-cluster pairing
+  ---
+  duration_ms: 11.2231
+  ...
+# Subtest: A/B/C/C0 TypeScript evaluation adapters retain independent state and explicit review provenance
+ok 7 - A/B/C/C0 TypeScript evaluation adapters retain independent state and explicit review provenance
+  ---
+  duration_ms: 5853.1765
+  ...
+# Subtest: handoff rejects changed facts, changed JobBrief and cross-project evidence
+ok 8 - handoff rejects changed facts, changed JobBrief and cross-project evidence
+  ---
+  duration_ms: 4938.1608
+  ...
+# Subtest: profile edits while generation is in flight prevent stale version commits
+ok 9 - profile edits while generation is in flight prevent stale version commits
+  ---
+  duration_ms: 86.5778
+  ...
+# Subtest: missing-evidence gate can be explicitly resumed and creates one version
+ok 10 - missing-evidence gate can be explicitly resumed and creates one version
+  ---
+  duration_ms: 93.5253
+  ...
+# Subtest: tool permissions, concurrent dedup, material-snapshot isolation and failed-read retry
+ok 11 - tool permissions, concurrent dedup, material-snapshot isolation and failed-read retry
+  ---
+  duration_ms: 97.6816
+  ...
+# Subtest: timed-out write cannot commit later, and uncertain writes are not blindly replayed
+ok 12 - timed-out write cannot commit later, and uncertain writes are not blindly replayed
+  ---
+  duration_ms: 92.0479
+  ...
+# Subtest: working memory has no 7–12 turn gap, compaction preserves later turns and rejects stale summaries
+ok 13 - working memory has no 7–12 turn gap, compaction preserves later turns and rejects stale summaries
+  ---
+  duration_ms: 7.2592
+  ...
+# Subtest: JD contract rejects profile leakage; interview input rejects knowledge and scores
+ok 14 - JD contract rejects profile leakage; interview input rejects knowledge and scores
+  ---
+  duration_ms: 17.6964
+  ...
+# Subtest: runtime validates model output, accounts repair tokens and rechecks context after tool results
+ok 15 - runtime validates model output, accounts repair tokens and rechecks context after tool results
+  ---
+  duration_ms: 79.014
+  ...
+# Subtest: ZIP safety limits and secret redaction
+ok 16 - ZIP safety limits and secret redaction
+  ---
+  duration_ms: 11.5872
+  ...
+# Subtest: rule parser retains identity, education, projects and quantitative facts
+ok 17 - rule parser retains identity, education, projects and quantitative facts
+  ---
+  duration_ms: 47.5697
+  ...
+# Subtest: two processes allocate unique artifact revisions and a single active head
+ok 18 - two processes allocate unique artifact revisions and a single active head
+  ---
+  duration_ms: 4724.0302
+  ...
+# Subtest: two processes using the same resume base cannot both commit
+ok 19 - two processes using the same resume base cannot both commit
+  ---
+  duration_ms: 2871.9201
+  ...
+# Subtest: artifact failure rolls back the version and current pointer together
+ok 20 - artifact failure rolls back the version and current pointer together
+  ---
+  duration_ms: 92.4741
+  ...
+# Subtest: killed task process resumes from its durable snapshot after lease expiration
+ok 21 - killed task process resumes from its durable snapshot after lease expiration
+  ---
+  duration_ms: 4124.6488
+  ...
+# Subtest: legacy business database copy preserves rows and legacy bcrypt hashes during migration
+ok 22 - legacy business database copy preserves rows and legacy bcrypt hashes during migration
+  ---
+  duration_ms: 107.057
+  ...
+# Subtest: isolated databases cannot reuse the production file directory
+ok 23 - isolated databases cannot reuse the production file directory
+  ---
+  duration_ms: 4517.4701
+  ...
+# Subtest: deleting an account affects only its own app file directory
+ok 24 - deleting an account affects only its own app file directory
+  ---
+  duration_ms: 2278.193
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15288.8251

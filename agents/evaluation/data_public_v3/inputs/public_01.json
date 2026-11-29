@@ -1,0 +1,84 @@
+{
+  "case_id": "public_01",
+  "profile": {
+    "basic": {
+      "name": "公开样本01"
+    },
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLite",
+      "BM25",
+      "RRF"
+    ],
+    "projects": [
+      {
+        "id": "p_pub01_0",
+        "name": "商品检索 RAG",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_00",
+            "text": "以 BM25、向量召回和 RRF 组合商品检索。"
+          },
+          {
+            "id": "b_pub01_01",
+            "text": "商品检索使用 WANDS 的 42,994 件商品与 480 条查询。"
+          },
+          {
+            "id": "b_pub01_02",
+            "text": "固定 Top-10 评测中 nDCG@10 由 0.6667 变为 0.7476。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub01_1",
+        "name": "运维诊断 Runtime",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_03",
+            "text": "将单 Agent 调查与确定性 Runtime 分离。"
+          },
+          {
+            "id": "b_pub01_04",
+            "text": "写动作经过人工审批，并在执行后验证。"
+          },
+          {
+            "id": "b_pub01_05",
+            "text": "Runtime 评测覆盖 10 个场景，设置独立复核与来源检查。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub01_2",
+        "name": "公文抽取工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_06",
+            "text": "组合规则、置信度判断和 LLM 复核完成标题姓名抽取。"
+          },
+          {
+            "id": "b_pub01_07",
+            "text": "标题抽取在冻结测试集上自报准确率 99.8%。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "AI Agent 应用工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：以 BM25、向量召回和 RRF 组合商品检索。",
+      "能说明并实现：商品检索使用 WANDS 的 42,994 件商品与 480 条查询。"
+    ],
+    "responsibilities": [
+      "负责商品检索 RAG相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": []
+}

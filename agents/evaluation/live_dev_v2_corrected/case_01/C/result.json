@@ -1,0 +1,109 @@
+{
+  "case_id": "case_01",
+  "candidate_id": "candidate_01",
+  "arm": "C",
+  "input_hash": "ced2b42f60c1ac71c740469a67ebf66906577074b88dab0b176164caa2a8e917",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 FastAPI 开发接口",
+            "status": "covered",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "职责：参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试",
+            "problem": "用“参与”描述职责，没有说明本人具体负责哪些接口、承担哪部分工作，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改为具体动作，例如“独立实现检索接口 X 个，负责参数校验与分页逻辑”，并写清与团队其他成员的分工。",
+            "likely_question": "这个检索服务团队有几个人？你具体负责哪几个接口，哪些代码是你写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、性能、上线情况、测试覆盖或发现的问题都没有体现，缺少 R（结果）。",
+            "suggestion": "补充可核实的产出，如接口数量、QPS/延迟、测试用例数、覆盖的核心场景，或上线后服务的调用情况。",
+            "likely_question": "你实现的接口上线后表现如何？有没有量化的指标或测试结果？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法、框架、用例规模和验证标准，“编写功能测试”无法证明测试能力。",
+            "suggestion": "写明测试框架（如 pytest）、用例数量、覆盖的接口与边界场景，以及如何判定通过。",
+            "likely_question": "你的功能测试用什么框架写的？覆盖了哪些场景，怎么判断测试是充分的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述缺少背景与目标（S/T）：检索的是什么数据、服务规模、为什么需要这个服务，读者无法判断项目难度。",
+            "suggestion": "补一两句项目背景：数据规模、检索场景、服务面向谁，再写个人动作与结果。",
+            "likely_question": "这个检索服务检索的是什么数据、大概多大规模？为什么要做它？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责为“实现可靠的检索接口”，简历未出现可靠性相关表述（如错误处理、超时重试、监控、日志、异常兜底）。",
+            "suggestion": "若有相关实践，补充接口的错误处理、超时/重试、日志与监控等可靠性设计；若没有，面试前准备说明你会如何保证接口可靠性。",
+            "likely_question": "你怎么保证一个检索接口是“可靠”的？异常和超时怎么处理？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历仅一条且只有一行职责，教育经历无时间与课程信息，信息密度不足以支撑岗位匹配判断。",
+            "suggestion": "扩充项目经历到 3~5 条要点，按“背景—个人动作—结果”组织；教育经历补充起止时间。",
+            "likely_question": "除了这个项目，你还有没有其他后端相关的实践或课程项目？"
+          },
+          {
+            "category": "vague",
+            "severity": "low",
+            "quote": "技术关键词：Python / FastAPI / 测试",
+            "problem": "技能以关键词罗列，没有说明掌握程度或使用场景，无法区分“会用”和“熟悉”。",
+            "suggestion": "把技能与项目挂钩，例如“FastAPI：在检索服务中实现接口与依赖注入”，避免纯关键词堆砌。",
+            "likely_question": "你对 FastAPI 的掌握到什么程度？用过依赖注入、中间件或异步接口吗？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出“使用 Python 和 FastAPI 实现接口”，与 JD 的 Python/FastAPI 开发接口要求直接对应。",
+          "项目为“检索服务”，与 JD 职责“实现可靠的检索接口”方向一致。",
+          "提到“编写功能测试”，体现出对测试环节的参与意识，可作为说明测试方法的追问起点。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      },
+      "decisions": [
+        {
+          "round": 1,
+          "reviewer": "user",
+          "final_confirmed": true,
+          "document_hash": "4a5c8e952e7a3bba95c6cceb7100c23c7246f00055a45055956b7c05982e3fad",
+          "approval_reference": "review_approval.json",
+          "accepted_issue_indexes": [],
+          "confirmed_facts": []
+        }
+      ]
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": true,
+  "protocol_version": 2,
+  "stop_reason": "user_confirmed",
+  "seconds": 12.376000000047497,
+  "model_calls": 5,
+  "confirmed_facts": []
+}

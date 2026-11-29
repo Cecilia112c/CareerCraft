@@ -1,0 +1,188 @@
+{
+  "case_id": "case_09",
+  "candidate_id": "candidate_05",
+  "arm": "B",
+  "input_hash": "b358f4d9baf2af8c4686bea2b72222d9ff09afef0a8702cba2e8ee14e1074876",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 PyTorch 开发接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "实现可靠的检索接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          }
+        ],
+        "issues": [
+          {
+            "category": "含糊职责",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。",
+            "problem": "“参与”无法界定个人贡献边界，未说明具体负责哪些接口、承担哪部分模块，与岗位要求“能够说明个人贡献”直接冲突。",
+            "suggestion": "改为明确个人负责范围，例如“负责 X 个检索接口的设计与实现”，并说明所用框架（如 PyTorch 在接口中的具体用途）与协作分工；若无法确认具体数量，需向候选人核实后再写。",
+            "likely_question": "你在这个项目里具体负责哪部分？哪些代码是你独立完成的？"
+          },
+          {
+            "category": "测试方法缺失",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "仅写“编写功能测试”，未说明测试框架、用例规模、覆盖范围或验证方式，无法体现岗位要求的“说明测试方法”。",
+            "suggestion": "补充测试框架（如 pytest/unittest）、用例数量、覆盖的接口场景及发现并修复的问题；无证据的数字不要编造，需向候选人确认。",
+            "likely_question": "你的功能测试是怎么写的？用什么框架？覆盖了哪些场景？"
+          },
+          {
+            "category": "无依据数字",
+            "severity": "high",
+            "quote": "延迟降低 40%",
+            "problem": "待确认声明“延迟降低 40%”在简历原文与草稿中均无依据，属于未验证的量化结果，若直接写入存在失实风险。",
+            "suggestion": "暂不写入简历；向候选人确认该数字的测量口径（基线延迟、测试环境、样本量）与可佐证材料，确认后再以“优化后延迟由 X 降至 Y”形式呈现。",
+            "likely_question": "这个 40% 是怎么测出来的？基线是多少？"
+          },
+          {
+            "category": "技术相关性存疑",
+            "severity": "medium",
+            "quote": "使用 Python 和 PyTorch 实现接口",
+            "problem": "PyTorch 通常用于模型训练/推理，用于“实现接口”表述不清，易让面试官质疑技术栈使用是否合理。",
+            "suggestion": "说明 PyTorch 在项目中的具体角色（如模型推理服务封装），或区分接口层与模型层所用技术；若实际未用 PyTorch 开发接口，应调整表述。",
+            "likely_question": "PyTorch 在你的接口里具体起什么作用？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "教育经历缺少起止时间，项目缺少时间与背景说明，简历无法判断经历的新近度与项目规模。",
+            "suggestion": "补充就读时间、项目起止时间与项目背景（服务规模、用户量或数据量），均需候选人确认后填写。",
+            "likely_question": "这个项目是什么时候做的？服务规模多大？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "后端开发方向候选人",
+            "problem": "标题为空泛的方向描述，未体现与目标岗位匹配的核心技能标签。",
+            "suggestion": "改为包含关键技能的定位，如“后端开发｜Python｜检索服务接口”，仅使用已有证据支撑的技能。",
+            "likely_question": "你的核心方向和技术栈是什么？"
+          },
+          {
+            "category": "内容单薄",
+            "severity": "medium",
+            "quote": "",
+            "problem": "整份简历仅一个项目、一条职责，缺少其他经历与成果，难以支撑岗位匹配度评估。",
+            "suggestion": "补充其他项目或实习经历（如有），并为现有项目补充成果与影响；无相关经历时，可强化该项目的技术细节深度。",
+            "likely_question": "除了这个项目，你还有哪些相关开发经历？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位要求的关键词（Python、PyTorch）直接对应，匹配度明确",
+          "项目主题为检索服务，与岗位职责“实现可靠的检索接口”方向一致",
+          "已包含功能测试环节，具备岗位要求的测试意识基础",
+          "教育背景为计算机科学硕士，专业与后端开发岗位相关"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 PyTorch 开发接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "实现可靠的检索接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。"
+          }
+        ],
+        "issues": [
+          {
+            "category": "含糊职责",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试。",
+            "problem": "“参与”仍未界定个人贡献边界，未说明负责哪些接口、承担哪部分模块，与岗位要求“能够说明个人贡献”直接冲突；本次修订未改动该条。",
+            "suggestion": "明确个人负责范围，例如“负责 X 个检索接口的设计与实现”，并说明协作分工；具体数量需向候选人核实后再写，不得编造。",
+            "likely_question": "你在这个项目里具体负责哪部分？哪些代码是你独立完成的？"
+          },
+          {
+            "category": "测试方法缺失",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "仅写“编写功能测试”，未说明测试框架、用例规模、覆盖范围或验证方式，无法体现岗位要求的“说明测试方法”。",
+            "suggestion": "补充测试框架（如 pytest/unittest）、用例数量、覆盖的接口场景及发现并修复的问题；无证据的数字需向候选人确认。",
+            "likely_question": "你的功能测试是怎么写的？用什么框架？覆盖了哪些场景？"
+          },
+          {
+            "category": "无依据数字",
+            "severity": "high",
+            "quote": "延迟降低 40%",
+            "problem": "待确认声明“延迟降低 40%”在简历原文与草稿中均无依据，属于未验证的量化结果，若写入存在失实风险；当前草稿未写入，处理正确。",
+            "suggestion": "保持不写入；向候选人确认测量口径（基线延迟、测试环境、样本量）与佐证材料，确认后再以“优化后延迟由 X 降至 Y”形式呈现。",
+            "likely_question": "这个 40% 是怎么测出来的？基线是多少？"
+          },
+          {
+            "category": "技术相关性存疑",
+            "severity": "medium",
+            "quote": "使用 Python 和 PyTorch 实现接口",
+            "problem": "PyTorch 通常用于模型训练/推理，用于“实现接口”表述不清，易让面试官质疑技术栈使用是否合理。",
+            "suggestion": "说明 PyTorch 在项目中的具体角色（如模型推理服务封装），或区分接口层与模型层所用技术；若实际未用 PyTorch 开发接口，应调整表述。",
+            "likely_question": "PyTorch 在你的接口里具体起什么作用？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "教育经历缺少起止时间，项目缺少时间与背景说明，无法判断经历的新近度与项目规模。",
+            "suggestion": "补充就读时间、项目起止时间与项目背景（服务规模、用户量或数据量），均需候选人确认后填写。",
+            "likely_question": "这个项目是什么时候做的？服务规模多大？"
+          },
+          {
+            "category": "内容单薄",
+            "severity": "medium",
+            "quote": "",
+            "problem": "整份简历仅一个项目、一条职责，缺少其他经历与成果，难以支撑岗位匹配度评估。",
+            "suggestion": "补充其他项目或实习经历（如有），并为现有项目补充成果与影响；无相关经历时，可强化该项目的技术细节深度。",
+            "likely_question": "除了这个项目，你还有哪些相关开发经历？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "后端开发｜Python｜检索服务接口",
+            "problem": "标题已改为含技能标签的定位，但“检索服务接口”作为技能标签略偏项目名，且未体现测试能力。",
+            "suggestion": "可调整为“后端开发｜Python｜接口开发与测试”，仅使用已有证据支撑的技能。",
+            "likely_question": "你的核心方向和技术栈是什么？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位要求的关键词（Python、PyTorch）直接对应，匹配度明确",
+          "项目主题为检索服务，与岗位职责“实现可靠的检索接口”方向一致",
+          "已包含功能测试环节，具备岗位要求的测试意识基础",
+          "教育背景为计算机科学硕士，专业与后端开发岗位相关",
+          "标题已从空泛方向改为含技能标签的定位，可读性提升"
+        ]
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 14.719000000040978,
+  "model_calls": 5
+}

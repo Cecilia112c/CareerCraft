@@ -1,0 +1,137 @@
+{
+  "id": "pub02",
+  "url": "https://github.com/kota-kawa/resume",
+  "kind": "author_github_resume",
+  "skills": [
+    "Python",
+    "FastAPI",
+    "Redis",
+    "PostgreSQL",
+    "LangGraph",
+    "MCP",
+    "Docker"
+  ],
+  "projects": [
+    "对话服务",
+    "资源执行内核",
+    "浏览器 Agent"
+  ],
+  "facts": [
+    {
+      "id": "b_pub02_00",
+      "evidence_id": "profile:b_pub02_00",
+      "statement": "对话服务使用 FastAPI 与 Next.js，提供多模型流式响应。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Key Projects / ChatCore-AI",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_01",
+      "evidence_id": "profile:b_pub02_01",
+      "statement": "Redis 保存会话上下文并配合用量控制。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "ChatCore-AI / production operation",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_02",
+      "evidence_id": "profile:b_pub02_02",
+      "statement": "未展示的研究步骤失败时丢弃缓冲后重试。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Development Challenges / Recovering Long LLM Streams",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_03",
+      "evidence_id": "profile:b_pub02_03",
+      "statement": "已展示的回答采用有上限的续写与重复检测。",
+      "project_id": "p_pub02_0",
+      "source_id": "pub02",
+      "locator": "Recovering Long LLM Streams / Solution",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_04",
+      "evidence_id": "profile:b_pub02_04",
+      "statement": "资源内核支持注册、检索、选择和策略门控执行。",
+      "project_id": "p_pub02_1",
+      "source_id": "pub02",
+      "locator": "Key Projects / Marmo-Core",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_05",
+      "evidence_id": "profile:b_pub02_05",
+      "statement": "内核提供审计轨迹和确定性模拟运行。",
+      "project_id": "p_pub02_1",
+      "source_id": "pub02",
+      "locator": "Marmo-Core / Summary",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_06",
+      "evidence_id": "profile:b_pub02_06",
+      "statement": "浏览器工具以 FastAPI 与 noVNC 提供控制界面。",
+      "project_id": "p_pub02_2",
+      "source_id": "pub02",
+      "locator": "Key Projects / Browser-Agent",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub02_07",
+      "evidence_id": "profile:b_pub02_07",
+      "statement": "WebArena Shopping 自报成功率 32.6%，187 项任务、最多 40 步和 4 次重试。",
+      "project_id": "p_pub02_2",
+      "source_id": "pub02",
+      "locator": "Browser-Agent / benchmark conditions",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "0eaf6b11387ff80af1dadd18604f83ea1ca50959bbb317bb72dc4e5c3f69a20c"
+}

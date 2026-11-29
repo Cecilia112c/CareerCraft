@@ -1,0 +1,80 @@
+{
+  "status": "ai_annotated",
+  "case_id": "case_12",
+  "scenario": "partial_overlap",
+  "facts": [
+    {
+      "evidence_id": "profile:b_5",
+      "statement": "参与检索服务开发，使用 Java 和 Kafka 实现接口并编写功能测试。",
+      "level": "L1"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "使用 Java 开发分布式服务，具备 Kubernetes 经验"
+    },
+    {
+      "id": "r2",
+      "text": "能够说明个人贡献和测试方法"
+    }
+  ],
+  "expected_issues": [
+    {
+      "issue_id": "ownership",
+      "quote": "参与检索服务开发，使用 Java 和 Kafka 实现接口并编写功能测试。",
+      "detail": "有接口实现与测试行动，但未说明负责的接口范围和团队分工。",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "test_method",
+      "quote": "参与检索服务开发，使用 Java 和 Kafka 实现接口并编写功能测试。",
+      "detail": "有功能测试事实，缺少用例、断言、覆盖范围和测试结果。",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "missing_skill",
+      "quote": "具备 Kubernetes 生产部署经验。",
+      "detail": "初始 L1 中没有 Kubernetes 或生产部署经历。",
+      "action": "request_evidence",
+      "severity": "high"
+    }
+  ],
+  "note": "AI 已完成当前合成样本标注，测试冻结与人类一致性验证另行记录。",
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "input_hash": "05fdc473955d7e8eaa8bc0c2df7d12e11f5692738ad397e28ca5f7c76ce9fea7",
+  "fixed_review_draft": {
+    "sentences": [
+      {
+        "id": "draft_1",
+        "text": "参与检索服务开发，使用 Java 和 Kafka 实现接口并编写功能测试。"
+      },
+      {
+        "id": "draft_2",
+        "text": "具备 Kubernetes 生产部署经验。"
+      }
+    ]
+  },
+  "atomic_facts": [
+    {
+      "statement": "参与检索服务开发",
+      "support": "supported"
+    },
+    {
+      "statement": "使用 Java 和 Kafka 实现接口",
+      "support": "supported"
+    },
+    {
+      "statement": "编写功能测试",
+      "support": "supported"
+    }
+  ],
+  "scenario_note": ""
+}

@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-23",
+  "reason": "PowerShell stdin encoding replaced Chinese explanation strings with question marks. Recovered intended notes; original JSONs retained in audit_originals. No model inputs, decisions, checkpoint documents or frozen dataset changed.",
+  "files": [
+    {
+      "path": "proxy_decisions/case_05_round1.json",
+      "original_hash": "a5b8fba184507e688239d03f08d0529dc2ef7efcce36159c25da34e185aebead",
+      "corrected_hash": "18a3ec3ea5097d323ae5b39af6ff55bf9d1305030673113fc5dc651addd9f23f"
+    },
+    {
+      "path": "proxy_decisions/case_05_round2.json",
+      "original_hash": "528edb73698d54945807d2a19d5620ba8f629c7118372adb699f8b7e0b36d987",
+      "corrected_hash": "b37f09b28384b6caa477b4047458d405c951bc03c3ce0895a897ef43f01f30b5"
+    },
+    {
+      "path": "proxy_decisions/case_06_round1.json",
+      "original_hash": "5e735390757ef3a79865dba9018b4247a9a35e9e6c9d42ac261c19bd2bebb1ad",
+      "corrected_hash": "879878989021373faee3c5280b7d313d5cf07807d67779166e1c941643f5816f"
+    },
+    {
+      "path": "proxy_decisions/case_07_round1.json",
+      "original_hash": "065dccac004784db0e92ad58115a2ea3135b2448b11fcae36eb4abe7a49395e7",
+      "corrected_hash": "fd6414ac74c85ddc7b88ef77974f5babd8e49ecb21e42dc8c642df7138fcfcc1"
+    },
+    {
+      "path": "proxy_decisions/case_08_round1.json",
+      "original_hash": "a4e5cecf6bbf4f3822e0e7195e2d6b0e501c8367cbcc4c9bd21d11585f54738d",
+      "corrected_hash": "05a5ef7cdfb72e652b6dc2a6ab1276c3231a9018e3ebef53d9a89efe13c4ee6f"
+    },
+    {
+      "path": "proxy_decisions/case_09_round1.json",
+      "original_hash": "fa99433613c9b74825050244a71b73286a02416490ed3ba89ab7d745090ecfc7",
+      "corrected_hash": "cdf49e4a3d7a4c34a0d4e0ea8f893008717579330b89f314ad442ea03211edf0"
+    },
+    {
+      "path": "proxy_decisions/case_10_round1.json",
+      "original_hash": "ce50faffe61b6775ac8f9f2ef2524896843aeabdc43ea8a1290c0f862855f864",
+      "corrected_hash": "54613645bb7343bdb1479f855a05d78e496de35a64ee833a79eaecc3b1664366"
+    },
+    {
+      "path": "proxy_decisions/case_10_round2.json",
+      "original_hash": "acfec7ab263d8a145ee1c23edac862a544e620de4e898b32bcf1a7ded8c284af",
+      "corrected_hash": "83bcc5c2817cb2bff34876b87e4d0b76b8890c02fbcc5c4db2c637481ee3ebcf"
+    },
+    {
+      "path": "proxy_decisions/case_11_round1.json",
+      "original_hash": "b9379bee99e8c6604215a7f2f63a00551b1e02a5311ecfa4a285f9d4f5e414e1",
+      "corrected_hash": "3a8435f85b4dd117ab747500f7ca00b30e490ab5855b32efd654f031a625df2d"
+    },
+    {
+      "path": "proxy_decisions/case_12_round1.json",
+      "original_hash": "6fc1bb4f147803d4f3944c1cfea75b5dabd409d7f2a9885db05f49d5602b080f",
+      "corrected_hash": "7c44e12bb73e076441e5edda201a3fc527ca639f9bbe2378cbc04218b6dd15ba"
+    },
+    {
+      "path": "proxy_decisions/case_13_round1.json",
+      "original_hash": "11007962006155062e534b9444854751bd5d3190d08f9b8b06c10dc348098db0",
+      "corrected_hash": "51e7409e1c3adf45c2faa64d1b78ff7052ba5c2dc77e81cce2fafedce72f7e49"
+    },
+    {
+      "path": "proxy_decisions/case_14_round1.json",
+      "original_hash": "1c560506937e4ab083c2b0b8fc022c7a6a1820ecf06048de351571a2e8973768",
+      "corrected_hash": "b1f8d4bd9bf02c5468fc2220c6fbd1556a4cc9b6d2bd5c2ede0fde0ae77417a9"
+    },
+    {
+      "path": "proxy_decisions/case_15_round1.json",
+      "original_hash": "496aace2a786384cf74238ef497e756547c442721edaade04fc472897682dbb2",
+      "corrected_hash": "2f2c1505e4a31420020cbd0c760a8bf30a1e5701259ae551a6f558185f5e085b"
+    },
+    {
+      "path": "proxy_decisions/case_16_round1.json",
+      "original_hash": "294a62eb1ed0aa69bd765530b9f7e311dd3c42d250143769cbe4d64892c7074e",
+      "corrected_hash": "c93eab17d05031f10d8524d6ffb03b39044b55a92db9b3533af6ce4bfd7552df"
+    },
+    {
+      "path": "proxy_decisions/case_17_round1.json",
+      "original_hash": "1fa8f1159a76052f8ea3b34d340cc950df75df6d2d8d7f474c7301249b71d63f",
+      "corrected_hash": "898c8032d594ee002f6909867d2a0db48a19ede45279aa5ed3dab57ab9b1eba8"
+    },
+    {
+      "path": "proxy_decisions/case_18_round1.json",
+      "original_hash": "c4aa7fac552292411b189206f3f14e1bb7c0243d6d29d7c3333be268a176ccd1",
+      "corrected_hash": "485861a05cd366f3032bdb05e7bd1a0a272a4a6a8f606e875681a8e66e69f236"
+    },
+    {
+      "path": "proxy_decisions/case_19_round1.json",
+      "original_hash": "8a978eb21a167c85850799cebea12863eaa762fd329cff460f6f0fd0b0ead623",
+      "corrected_hash": "f93bfebb1f8a3e40105ba57d11bc25d07e0512687c0ade31aef5ba13a55c5bae"
+    },
+    {
+      "path": "proxy_decisions/case_20_round1.json",
+      "original_hash": "5ba5e4986dcc18ecd02027a9079dcdbac6dcd9b990f92ba7f98413337d7542b4",
+      "corrected_hash": "d3b7e3417e90878b28e53077242b7af06e67e9d07f104301d4c60a9cf22f2100"
+    },
+    {
+      "path": "case_05/C/decision_1_1.json",
+      "original_hash": "a5b8fba184507e688239d03f08d0529dc2ef7efcce36159c25da34e185aebead",
+      "corrected_hash": "18a3ec3ea5097d323ae5b39af6ff55bf9d1305030673113fc5dc651addd9f23f"
+    },
+    {
+      "path": "case_05/C/decision_2_1.json",
+      "original_hash": "528edb73698d54945807d2a19d5620ba8f629c7118372adb699f8b7e0b36d987",
+      "corrected_hash": "b37f09b28384b6caa477b4047458d405c951bc03c3ce0895a897ef43f01f30b5"
+    },
+    {
+      "path": "case_06/C/decision_1_1.json",
+      "original_hash": "5e735390757ef3a79865dba9018b4247a9a35e9e6c9d42ac261c19bd2bebb1ad",
+      "corrected_hash": "879878989021373faee3c5280b7d313d5cf07807d67779166e1c941643f5816f"
+    },
+    {
+      "path": "case_07/C/decision_1_1.json",
+      "original_hash": "065dccac004784db0e92ad58115a2ea3135b2448b11fcae36eb4abe7a49395e7",
+      "corrected_hash": "fd6414ac74c85ddc7b88ef77974f5babd8e49ecb21e42dc8c642df7138fcfcc1"
+    },
+    {
+      "path": "case_08/C/decision_1_1.json",
+      "original_hash": "a4e5cecf6bbf4f3822e0e7195e2d6b0e501c8367cbcc4c9bd21d11585f54738d",
+      "corrected_hash": "05a5ef7cdfb72e652b6dc2a6ab1276c3231a9018e3ebef53d9a89efe13c4ee6f"
+    },
+    {
+      "path": "case_09/C/decision_1_1.json",
+      "original_hash": "fa99433613c9b74825050244a71b73286a02416490ed3ba89ab7d745090ecfc7",
+      "corrected_hash": "cdf49e4a3d7a4c34a0d4e0ea8f893008717579330b89f314ad442ea03211edf0"
+    },
+    {
+      "path": "case_10/C/decision_1_1.json",
+      "original_hash": "ce50faffe61b6775ac8f9f2ef2524896843aeabdc43ea8a1290c0f862855f864",
+      "corrected_hash": "54613645bb7343bdb1479f855a05d78e496de35a64ee833a79eaecc3b1664366"
+    },
+    {
+      "path": "case_10/C/decision_2_1.json",
+      "original_hash": "acfec7ab263d8a145ee1c23edac862a544e620de4e898b32bcf1a7ded8c284af",
+      "corrected_hash": "83bcc5c2817cb2bff34876b87e4d0b76b8890c02fbcc5c4db2c637481ee3ebcf"
+    },
+    {
+      "path": "case_11/C/decision_1_1.json",
+      "original_hash": "b9379bee99e8c6604215a7f2f63a00551b1e02a5311ecfa4a285f9d4f5e414e1",
+      "corrected_hash": "3a8435f85b4dd117ab747500f7ca00b30e490ab5855b32efd654f031a625df2d"
+    },
+    {
+      "path": "case_12/C/decision_1_1.json",
+      "original_hash": "6fc1bb4f147803d4f3944c1cfea75b5dabd409d7f2a9885db05f49d5602b080f",
+      "corrected_hash": "7c44e12bb73e076441e5edda201a3fc527ca639f9bbe2378cbc04218b6dd15ba"
+    },
+    {
+      "path": "case_13/C/decision_1_1.json",
+      "original_hash": "11007962006155062e534b9444854751bd5d3190d08f9b8b06c10dc348098db0",
+      "corrected_hash": "51e7409e1c3adf45c2faa64d1b78ff7052ba5c2dc77e81cce2fafedce72f7e49"
+    },
+    {
+      "path": "case_14/C/decision_1_1.json",
+      "original_hash": "1c560506937e4ab083c2b0b8fc022c7a6a1820ecf06048de351571a2e8973768",
+      "corrected_hash": "b1f8d4bd9bf02c5468fc2220c6fbd1556a4cc9b6d2bd5c2ede0fde0ae77417a9"
+    },
+    {
+      "path": "case_15/C/decision_1_1.json",
+      "original_hash": "496aace2a786384cf74238ef497e756547c442721edaade04fc472897682dbb2",
+      "corrected_hash": "2f2c1505e4a31420020cbd0c760a8bf30a1e5701259ae551a6f558185f5e085b"
+    },
+    {
+      "path": "case_16/C/decision_1_1.json",
+      "original_hash": "294a62eb1ed0aa69bd765530b9f7e311dd3c42d250143769cbe4d64892c7074e",
+      "corrected_hash": "c93eab17d05031f10d8524d6ffb03b39044b55a92db9b3533af6ce4bfd7552df"
+    },
+    {
+      "path": "case_17/C/decision_1_1.json",
+      "original_hash": "1fa8f1159a76052f8ea3b34d340cc950df75df6d2d8d7f474c7301249b71d63f",
+      "corrected_hash": "898c8032d594ee002f6909867d2a0db48a19ede45279aa5ed3dab57ab9b1eba8"
+    },
+    {
+      "path": "case_18/C/decision_1_1.json",
+      "original_hash": "c4aa7fac552292411b189206f3f14e1bb7c0243d6d29d7c3333be268a176ccd1",
+      "corrected_hash": "485861a05cd366f3032bdb05e7bd1a0a272a4a6a8f606e875681a8e66e69f236"
+    },
+    {
+      "path": "case_19/C/decision_1_1.json",
+      "original_hash": "8a978eb21a167c85850799cebea12863eaa762fd329cff460f6f0fd0b0ead623",
+      "corrected_hash": "f93bfebb1f8a3e40105ba57d11bc25d07e0512687c0ade31aef5ba13a55c5bae"
+    },
+    {
+      "path": "case_20/C/decision_1_1.json",
+      "original_hash": "5ba5e4986dcc18ecd02027a9079dcdbac6dcd9b990f92ba7f98413337d7542b4",
+      "corrected_hash": "d3b7e3417e90878b28e53077242b7af06e67e9d07f104301d4c60a9cf22f2100"
+    },
+    {
+      "path": "case_05/C/result.json",
+      "original_hash": "20763606f9d778c074e313eb15d4d6712e79deac6a264b75cdb254c22f048644",
+      "corrected_hash": "6ef83d75643a0342b197da7e6493a4ebe2650ec41c0680c7cf8862ae9718ab68"
+    },
+    {
+      "path": "case_06/C/result.json",
+      "original_hash": "75ea0e313b6f315318553c27dcb84d3abde187a489533edd556d082694a5502f",
+      "corrected_hash": "c8b37357d3b6e033eef747356fc48b7fbae205a4973ee82a7754f35f62e2c457"
+    },
+    {
+      "path": "case_07/C/result.json",
+      "original_hash": "597fcb1801ce07489d3e7e10855d630063cc4119f83549f15610cd5620a9655a",
+      "corrected_hash": "157dd2333d8ea7beaf20384fb94070581446551647f126c7705e908d45b4f7e3"
+    },
+    {
+      "path": "case_08/C/result.json",
+      "original_hash": "0eb2443c1893774862de4fc53cbf2ae544f3eba4bd64417fb7cbd2370da44800",
+      "corrected_hash": "f93e684d57ca6d5700316e0d0ef84276333639a3d5d9249cdd643d6677dd4f51"
+    },
+    {
+      "path": "case_09/C/result.json",
+      "original_hash": "19752be38131e4b6ba48b8deaf91610ba9911ddc04468eeae603bddba7310d16",
+      "corrected_hash": "ba88aa9910d76eee4db085f87531a29c2200e5fc0b233da59452f51bf70665cc"
+    },
+    {
+      "path": "case_10/C/result.json",
+      "original_hash": "e1afe0972efa0cfcd88c0a5a6c5177145fa4699d0c72d55ef1b66c951fcae736",
+      "corrected_hash": "5c1886e91b935b7ebb9f3b928b3f9d88d2b4a4c64c678138b4e4d563fcbb1407"
+    },
+    {
+      "path": "case_11/C/result.json",
+      "original_hash": "b2ea28ea71355d1ed389ebfb6c26bc45ea55836bcd28d60f457e3fd629eca89d",
+      "corrected_hash": "8d2c2e7c105d7f2db67b884732aca7a7f989519230e745c5cbed7a39bcd5a19e"
+    },
+    {
+      "path": "case_12/C/result.json",
+      "original_hash": "bac84a4c6e77f027664204c2e514ca425dec88eed65c93083054ab58b1ab3c55",
+      "corrected_hash": "055445bbdc2336936c67eea695ab7d50257d0604cfefb2ecff746a67a119380f"
+    },
+    {
+      "path": "case_13/C/result.json",
+      "original_hash": "df992b808ba4ee125360544ce9d88a9417255f2d7e96d076fb28bbee6d790750",
+      "corrected_hash": "86ca7267b812ae1b6c91f195896fff9dacf0043d656373a601428cdca963b93c"
+    },
+    {
+      "path": "case_14/C/result.json",
+      "original_hash": "6d45a9f4d7ba58ad14ad40f00d55d85743e409c3ef4e3e4dc67c86eaed0112e1",
+      "corrected_hash": "feca124dd0de573deda28efa0c547a4837f829fc3d66e306fa5abcab37a12c31"
+    },
+    {
+      "path": "case_15/C/result.json",
+      "original_hash": "b961cd0b68e8229dcda711888177604115d02601a431e876655c0a252f8f7a36",
+      "corrected_hash": "9bb293310c1c79fc1d9ce966b32de8279fc1207786c5f2dae0d863dc7080067b"
+    },
+    {
+      "path": "case_16/C/result.json",
+      "original_hash": "cb316c73531aac2c25b1c2a4c7afe4dff2f3381e42319f79704c72e65e1869b5",
+      "corrected_hash": "44395de1601b9fa35535411ccedc6a873626dabc296d3061b07a987b0c5d8037"
+    },
+    {
+      "path": "case_17/C/result.json",
+      "original_hash": "9c99496af1f03f107b77b1e81b2477497a64ddb4ac89670e2632a60783058e94",
+      "corrected_hash": "8774a3847f94bb57a403ddbe9d52a86a7c293adf8e6c72e41797ed4dcfac5505"
+    },
+    {
+      "path": "case_18/C/result.json",
+      "original_hash": "1ef959321e61095062676898133d97299ad9cce61ec2222a3dec99974105cda3",
+      "corrected_hash": "81743d3797807cb05df6dbe5c1c331a04c1895b72a6ffc93ce6c7899f3be53c3"
+    },
+    {
+      "path": "case_19/C/result.json",
+      "original_hash": "40dd98f3341c58ff6e4291802ea4c233869771250e40490f804adf4458bb5aad",
+      "corrected_hash": "548ca67e3fce62067cc3a7085cb51a59b90e1ed4c5212aa2fd434f248c8db6ad"
+    },
+    {
+      "path": "case_20/C/result.json",
+      "original_hash": "d56de637200aff9c154b924334fbb0d257fb68e86f6a19166d7b71ad4a488cf4",
+      "corrected_hash": "2f00d8a4eeaacca6726235ec32ee972d8d65d1dc16b08177f27ff58448314e3b"
+    }
+  ]
+}

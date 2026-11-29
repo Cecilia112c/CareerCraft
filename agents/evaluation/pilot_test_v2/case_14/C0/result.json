@@ -1,0 +1,195 @@
+{
+  "case_id": "case_14",
+  "candidate_id": "candidate_07",
+  "arm": "C0",
+  "input_hash": "109bc9d35e092d47b1f16867a02272ace49223676ecaca2ed2ebe9d7604004f3",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 React 开发接口",
+            "status": "covered",
+            "quote": "使用 TypeScript 和 React 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、承担多少开发量，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现 X 个接口，负责 Y 模块”，并说明团队规模与分工。",
+            "likely_question": "这个检索服务团队有几个人？你具体负责哪几个接口，从设计到上线你做了哪些决策？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 TypeScript 和 React 实现接口并编写功能测试",
+            "problem": "只有动作没有结果，缺少 S/T/A/R 中的 Result：接口上线后效果、测试覆盖情况、发现并修复了什么问题均未体现。",
+            "suggestion": "补充结果层信息，如接口数量、测试用例数、覆盖率、上线后缺陷率变化，用可核实的数字描述。",
+            "likely_question": "你写的功能测试覆盖了哪些场景？上线后这些测试帮你发现过什么问题？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法、框架、用例规模和判定标准，无法验证测试能力是否达到岗位要求的“说明测试方法”。",
+            "suggestion": "写明使用的测试框架（如 Jest/Vitest）、测试类型（单元/集成）、用例数量与覆盖范围，以及如何构造测试数据。",
+            "likely_question": "你用什么框架写测试？单元测试和集成测试分别覆盖哪些部分，覆盖率大概多少？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责要求“建设服务测试与可观测性”，简历中完全没有出现可观测性相关内容（日志、指标、链路追踪、告警等），属于未体现。",
+            "suggestion": "若项目中有日志埋点、监控指标或告警配置经历，应补充到项目描述中；若确实没有，面试前需准备对可观测性基本概念的理解。",
+            "likely_question": "你有没有给服务加过日志、指标或链路追踪？如果让你为一个检索服务设计可观测性方案，你会怎么做？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 关键词“可观测性”“服务测试”在简历中仅以“功能测试”弱对应出现，可观测性一词完全缺失，简历筛选阶段容易被判为不匹配。",
+            "suggestion": "在个人简介和项目描述中显式使用 JD 术语，并给出对应事实支撑，避免只堆关键词而无内容。",
+            "likely_question": "你理解的服务测试和可观测性分别包含哪些内容？你实际做过哪一部分？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述缺少背景与规模：检索服务面向什么场景、数据量多大、团队角色如何，读者无法判断项目复杂度与候选人贡献权重。",
+            "suggestion": "用一两句话补充项目背景（业务场景、用户量或数据规模）和自己在团队中的角色定位。",
+            "likely_question": "这个检索服务是课程项目还是实习项目？服务规模多大，有多少人在用？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整体篇幅过短，项目经历仅一条且只有一行职责，技能栏仅罗列两个名词，信息密度不足以支撑岗位匹配判断。",
+            "suggestion": "扩充项目细节到 3~5 条 bullet，按“背景—个人动作—结果”组织；技能栏补充测试与可观测性相关工具。",
+            "likely_question": "除了这一个项目，你还有没有其他能体现工程能力的经历？"
+          },
+          {
+            "category": "vague",
+            "severity": "low",
+            "quote": "技术关键词：TypeScript / React / 功能测试",
+            "problem": "技能以关键词罗列形式出现，没有说明掌握程度和实际使用场景，属于名词堆砌。",
+            "suggestion": "将技能与项目事实绑定，例如“使用 TypeScript 开发 React 组件与接口层，并用 X 框架编写测试”。",
+            "likely_question": "你在项目里用 TypeScript 的哪些特性？React 部分你主要负责组件还是状态管理？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对应：简历明确写出“使用 TypeScript 和 React 实现接口”，覆盖岗位核心技术要求。",
+          "有测试相关实践：“编写功能测试”与岗位“服务测试”职责方向一致，具备可延展的基础。",
+          "求职目标清晰：个人简介写明“希望将技术栈用于服务测试与可观测性建设”，与岗位职责方向吻合。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 TypeScript 和 React 开发接口",
+            "status": "covered",
+            "quote": "使用 TypeScript 和 React 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，看不出候选人具体负责哪些接口、承担多少模块，个人贡献边界不清。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索结果列表与筛选接口 X 个，负责前端调用与错误处理”，并说明团队规模与自己的分工。",
+            "likely_question": "这个检索服务里你具体负责哪几个接口？哪些代码是你独立写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 TypeScript 和 React 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口数量、覆盖场景、上线效果、发现的问题都缺失，S/T/A/R 中的 Result 完全空白。",
+            "suggestion": "补充项目背景（服务规模、用户量或调用量）、你实现的接口数量与复杂度、测试覆盖了哪些场景、上线后有无缺陷率或稳定性变化。",
+            "likely_question": "你写的功能测试覆盖了哪些场景？上线后这些测试帮你发现过什么问题？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法、框架、用例数量与覆盖范围，无法判断测试能力深度。",
+            "suggestion": "写明测试框架（如 Jest/Vitest）、用例数量、覆盖的核心路径与边界条件，以及是否接入 CI。",
+            "likely_question": "你用什么测试框架？测试用例大概多少个？覆盖了哪些边界情况？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责要求“建设服务测试与可观测性”，简历完全没有出现可观测性相关内容（日志、指标、链路追踪、告警等）。",
+            "suggestion": "若项目中有日志埋点、监控指标或告警配置经历，请具体写出；若确实没有，面试前补齐可观测性基础知识并准备说明自己的学习路径。",
+            "likely_question": "你有没有做过日志、指标或链路追踪？如果让你给这个检索服务加监控，你会先看哪些指标？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 关键词“平台工程”在简历中只出现在标题和个人简介的目标陈述里，项目经历中没有体现平台化、工具链、开发者体验等相关工作。",
+            "suggestion": "补充与平台工程相关的具体工作，例如搭建公共组件、构建流程、CI/CD 或内部工具；没有则不要硬写，改为在面试中说明迁移意愿与已有基础。",
+            "likely_question": "你为什么想做平台工程？你理解的平台工程和业务前端开发有什么区别？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述只有一条职责，缺少背景（为什么做、服务规模）和结果，整段信息量过低，无法支撑能力判断。",
+            "suggestion": "按 STAR 展开：项目背景与目标、你的具体任务、采取的技术方案、可量化的结果，至少 3~4 条 bullet。",
+            "likely_question": "这个检索服务是给谁用的？大概什么规模？你在其中解决了什么最难的问题？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历仅一条，专业技能只列了两个技术名词，重点与深度都不足。",
+            "suggestion": "补充其他项目或课程实践，技能栏按“熟练/了解”分级并附使用场景，删除与岗位无关的冗余表述。",
+            "likely_question": "除了这个检索服务，你还有没有其他项目可以介绍一下？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "计算机科学硕士，掌握 TypeScript 与 React",
+            "problem": "“掌握”缺少使用时长与项目规模佐证，仅凭一个“参与”的项目难以支撑该自我评价。",
+            "suggestion": "用具体使用场景和时长替代“掌握”，例如“在 X 项目中用 TypeScript 开发接口约 N 个月”。",
+            "likely_question": "你用 TypeScript 多久了？能说说你实际用到过哪些类型特性吗？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对口：简历明确写出“使用 TypeScript 和 React 实现接口”，与岗位第一条要求一致。",
+          "有测试意识：项目中提到“编写功能测试”，与岗位“建设服务测试”职责方向相关。",
+          "教育背景为计算机科学硕士，具备岗位所需的基础知识储备。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 22.719000000040978,
+  "model_calls": 8
+}

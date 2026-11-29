@@ -1,0 +1,13 @@
+{
+  "protocol_version": 2,
+  "split": "test",
+  "model": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "manifest_hash": "87e9dc53331b68e0e31ce7dc8445527bf84272c5f685840bdbf6d874a5f0f553",
+  "scope": "pilot",
+  "round_limit": 2,
+  "code_hashes": {
+    "run_suite.py": "5f1efa24e6cd71080c99c26ad071c82ec505f3fa8eb2afe57288a67998e9bf6b",
+    "runner.py": "5c7ce075c6ba9cc4f94151fad03b2458e9b1438fa34e26db2201e9a3bb465f62"
+  }
+}

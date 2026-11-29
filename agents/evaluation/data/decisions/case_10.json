@@ -1,0 +1,28 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "status": "ai_annotated",
+  "answers": [
+    {
+      "topic": "ownership",
+      "answer": "现有材料仅支持参与接口实现，具体范围和团队分工未知。",
+      "new_l1_facts": []
+    },
+    {
+      "topic": "test_method",
+      "answer": "已知编写功能测试，具体用例、工具、覆盖率与测量结果未知。",
+      "new_l1_facts": []
+    }
+  ],
+  "conflict_choice": "保留已确认的开发成员表述，独立主导的 L2 暂不采纳",
+  "unknown": [
+    "性能基线、幅度与测试条件",
+    "团队人数和接口数量",
+    "材料未提及的技术经验"
+  ],
+  "final_resume_confirmation": false
+}

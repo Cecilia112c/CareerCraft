@@ -1,0 +1,53 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "reviewed_at": "2026-11-23",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "pilot-ai-v2",
+  "round": 1,
+  "accepted_issue_indexes": [
+    3
+  ],
+  "confirmed_facts": [],
+  "final_confirmed": false,
+  "document_hash": "8801c3bdc345771221fde3bef52c8f5c3c9a634e3d5bd6dbc33da081ee90fedb",
+  "authorization": "user requested AI substitute review and continued execution",
+  "issue_decisions": [
+    {
+      "index": 0,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    },
+    {
+      "index": 1,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    },
+    {
+      "index": 2,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    },
+    {
+      "index": 3,
+      "action": "accept_remove_unsupported_wording",
+      "reason": "仅删除未被资料支持的自评；不补写技术、数字或经历。"
+    },
+    {
+      "index": 4,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    },
+    {
+      "index": 5,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    },
+    {
+      "index": 6,
+      "action": "retain_gap_no_new_facts",
+      "reason": "缺少可确认的新事实，保持信息缺口；求职目标不作为已有能力，不补造细节。"
+    }
+  ]
+}

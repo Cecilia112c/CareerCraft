@@ -1,0 +1,9 @@
+{
+  "content": "{\"is_job_page\": true, \"title\": \"Python 后端工程师\", \"company\": \"\", \"city\": \"\", \"salary\": \"\", \"experience\": \"\", \"education\": \"\", \"published_text\": \"\", \"responsibilities\": [\"使用 FastAPI 开发接口\", \"负责工具执行\", \"负责服务维护\"], \"requirements\": [\"熟悉 Python 后端开发\", \"会使用 FastAPI 开发接口\"], \"keywords\": [\"Python\", \"FastAPI\", \"后端开发\", \"接口开发\", \"服务维护\"], \"summary\": \"用 FastAPI 开发接口，负责工具执行与服务维护\"}",
+  "tool_calls": [],
+  "model": "deepseek-chat",
+  "usage": {
+    "prompt_tokens": 833,
+    "completion_tokens": 122
+  }
+}

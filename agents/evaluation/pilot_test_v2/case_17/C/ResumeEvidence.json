@@ -1,0 +1,28 @@
+{
+  "job_id": null,
+  "matches": [
+    {
+      "req_id": "req_1_513d09ef52",
+      "requirement": "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+      "coverage": "partial",
+      "evidence": [
+        {
+          "evidence_id": "profile:b_8",
+          "statement": "参与检索服务开发，使用 Python 和 SQL 实现接口并编写功能测试。",
+          "shared_terms": 2
+        }
+      ],
+      "reason": "证据显示使用 Python 参与检索服务开发并实现接口，但未提及分布式服务架构或 Kubernetes 经验。"
+    },
+    {
+      "req_id": "req_2_2223575e15",
+      "requirement": "能够说明个人贡献和测试方法",
+      "coverage": "none",
+      "evidence": [],
+      "reason": "没有找到相关的已确认事实"
+    }
+  ],
+  "missing_req_ids": [
+    "req_2_2223575e15"
+  ]
+}

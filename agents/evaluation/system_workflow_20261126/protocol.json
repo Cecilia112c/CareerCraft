@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    "single_resume",
+    "single_code",
+    "multi_resume",
+    "multi_code"
+  ],
+  "tasks": [
+    [
+      "tools",
+      "agents/harness/tools/executor.py",
+      "实现工具执行模块"
+    ],
+    [
+      "context",
+      "agents/harness/context/builder.py",
+      "实现上下文管理模块"
+    ]
+  ],
+  "candidate": "synthetic developer fixture, no real person attribution",
+  "model": "deepseek-chat",
+  "temperature": 0,
+  "rubric": "0 unusable, 1 vague, 2 useful basic, 3 specific convincing, 4 excellent; allow reasonable synthesis; judge against supplied material",
+  "scope": "experimental production-harness chain, not the production JD/Resume/Interview agent chain"
+}

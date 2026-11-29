@@ -1,0 +1,61 @@
+[
+  {
+    "point": "before",
+    "workflow_id": "wf_bb4fef7a0aee493aa4526e903fc1b05d",
+    "recovered": 1,
+    "artifacts_before": 0,
+    "status_after_reset": "failed",
+    "gate_preserved": null,
+    "retry_http": 200,
+    "final_status": "done",
+    "artifacts_after": 1,
+    "jobs_after": 1,
+    "workflow_identity_preserved": true,
+    "model_attempts": 2,
+    "resume_seconds": 2.5102927999105304
+  },
+  {
+    "point": "after_response",
+    "workflow_id": "wf_1be780c33a7242fb85f64098470e2044",
+    "recovered": 1,
+    "artifacts_before": 0,
+    "status_after_reset": "failed",
+    "gate_preserved": null,
+    "retry_http": 200,
+    "final_status": "done",
+    "artifacts_after": 1,
+    "jobs_after": 1,
+    "workflow_identity_preserved": true,
+    "model_attempts": 2,
+    "resume_seconds": 1.3168080998584628
+  },
+  {
+    "point": "after_commit",
+    "workflow_id": "wf_1f90aa46aa444d9ead49fd42063ee310",
+    "recovered": 1,
+    "artifacts_before": 1,
+    "status_after_reset": "failed",
+    "gate_preserved": null,
+    "retry_http": 200,
+    "final_status": "done",
+    "artifacts_after": 2,
+    "jobs_after": 1,
+    "workflow_identity_preserved": true,
+    "model_attempts": 1,
+    "resume_seconds": 0.14918279997073114
+  },
+  {
+    "point": "gate",
+    "workflow_id": "wf_de55fe4cc0654aab87bf6f3ae8a61250",
+    "recovered": 0,
+    "artifacts_before": 0,
+    "status_after_reset": "waiting_user",
+    "gate_preserved": true,
+    "final_status": "waiting_user",
+    "artifacts_after": 0,
+    "jobs_after": 0,
+    "workflow_identity_preserved": true,
+    "model_attempts": 0,
+    "resume_seconds": 0.027652799850329757
+  }
+]

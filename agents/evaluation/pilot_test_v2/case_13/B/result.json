@@ -1,0 +1,169 @@
+{
+  "case_id": "case_13",
+  "candidate_id": "candidate_07",
+  "arm": "B",
+  "input_hash": "a01558ece1fe7eea4ba3ed8e83990acf784fde26af28eb4ee1f61e384ab8592c",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "具备 CUDA 内核优化经验",
+            "status": "missing",
+            "quote": ""
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "实现可靠的检索接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。"
+          }
+        ],
+        "issues": [
+          {
+            "category": "岗位匹配缺口",
+            "severity": "high",
+            "quote": "",
+            "problem": "目标岗位要求具备 CUDA 内核优化经验，但简历中没有任何 CUDA、GPU 或内核优化相关的经历、技能或项目证据。",
+            "suggestion": "如果确实有 CUDA 或 GPU 编程经历，请补充具体项目、优化对象和性能数据；如果没有，建议确认该岗位是否必须满足此要求，或考虑调整目标岗位，不要编造相关经历。",
+            "likely_question": "你有 CUDA 内核优化的实际经验吗？能具体说明优化了哪个内核、取得了什么效果吗？"
+          },
+          {
+            "category": "职责含糊",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。",
+            "problem": "“参与”没有说明个人具体负责的模块和边界，无法判断候选人的实际贡献；同时，目标岗位是后端开发，而描述中突出的是 React 前端技术，与岗位方向存在偏差。",
+            "suggestion": "明确写出个人负责的接口或模块、技术栈（如后端语言、框架、数据库）、承担的角色边界，并说明接口的可靠性设计（如错误处理、超时、重试、监控）。",
+            "likely_question": "在这个检索服务中，你具体负责哪部分？是前端还是后端？接口的可靠性是如何保证的？"
+          },
+          {
+            "category": "测试方法无细节",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "只提到“编写功能测试”，没有说明测试框架、覆盖范围、用例数量或发现并修复的问题，无法体现测试能力。",
+            "suggestion": "补充测试框架（如 Jest、Pytest）、测试类型（单元、集成、端到端）、覆盖的关键场景，以及测试带来的具体效果（如缺陷率下降、覆盖率达到多少）。",
+            "likely_question": "你用什么框架写测试？覆盖了哪些场景？测试有没有发现过重要问题？"
+          },
+          {
+            "category": "无依据数字/成果缺失",
+            "severity": "medium",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。",
+            "problem": "整段描述没有任何可量化的成果（如接口响应时间、QPS、测试覆盖率、服务规模），难以评估贡献大小。",
+            "suggestion": "补充可核实的量化指标，如接口数量、响应时间、并发量、测试覆盖率等；若没有数据，可描述可验证的具体产出（如实现了哪几个接口、支持了哪些查询能力）。",
+            "likely_question": "这个检索服务的规模有多大？你的接口性能如何？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "教育经历缺少起止时间，项目缺少时间范围，基本信息缺少联系方式，简历完整性不足。",
+            "suggestion": "补充教育起止时间、项目时间范围以及可用的联系方式（邮箱/电话），确保时间线清晰可核验。",
+            "likely_question": "你是什么时候毕业的？这个项目是什么时间段做的？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "后端开发方向候选人",
+            "problem": "标题只是方向声明，没有体现与目标岗位匹配的核心能力或经验亮点。",
+            "suggestion": "将标题改为能体现岗位匹配度的表述，例如结合具体技术栈与项目经验（需有证据支撑），避免空泛的方向声明。",
+            "likely_question": "你为什么认为自己适合后端开发岗位？"
+          }
+        ],
+        "strengths": [
+          "具备 TypeScript 开发经验，与检索接口实现有一定相关性",
+          "有编写功能测试的意识，体现基本的质量保障习惯",
+          "计算机科学硕士背景，具备一定的理论基础"
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "具备 CUDA 内核优化经验",
+            "status": "missing",
+            "quote": ""
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。"
+          },
+          {
+            "requirement": "实现可靠的检索接口",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。"
+          }
+        ],
+        "issues": [
+          {
+            "category": "岗位匹配缺口",
+            "severity": "high",
+            "quote": "",
+            "problem": "目标岗位要求具备 CUDA 内核优化经验，但简历中没有任何 CUDA、GPU 或内核优化相关的经历、技能或项目证据。",
+            "suggestion": "如果确实有 CUDA 或 GPU 编程经历，请补充具体项目、优化对象和性能数据；如果没有，建议确认该岗位是否必须满足此要求，或考虑调整目标岗位，不要编造相关经历。",
+            "likely_question": "你有 CUDA 内核优化的实际经验吗？能具体说明优化了哪个内核、取得了什么效果吗？"
+          },
+          {
+            "category": "职责含糊",
+            "severity": "high",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。",
+            "problem": "“参与”没有说明个人具体负责的模块和边界，无法判断候选人的实际贡献；同时，目标岗位是后端开发，而描述中突出的是 React 前端技术，与岗位方向存在偏差。",
+            "suggestion": "明确写出个人负责的接口或模块、技术栈（如后端语言、框架、数据库）、承担的角色边界，并说明接口的可靠性设计（如错误处理、超时、重试、监控）。",
+            "likely_question": "在这个检索服务中，你具体负责哪部分？是前端还是后端？接口的可靠性是如何保证的？"
+          },
+          {
+            "category": "测试方法无细节",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "只提到“编写功能测试”，没有说明测试框架、覆盖范围、用例数量或发现并修复的问题，无法体现测试能力。",
+            "suggestion": "补充测试框架（如 Jest、Pytest）、测试类型（单元、集成、端到端）、覆盖的关键场景，以及测试带来的具体效果（如缺陷率下降、覆盖率达到多少）。",
+            "likely_question": "你用什么框架写测试？覆盖了哪些场景？测试有没有发现过重要问题？"
+          },
+          {
+            "category": "无依据数字/成果缺失",
+            "severity": "medium",
+            "quote": "参与检索服务开发，使用 TypeScript 和 React 实现接口并编写功能测试。",
+            "problem": "整段描述没有任何可量化的成果（如接口响应时间、QPS、测试覆盖率、服务规模），难以评估贡献大小。",
+            "suggestion": "补充可核实的量化指标，如接口数量、响应时间、并发量、测试覆盖率等；若没有数据，可描述可验证的具体产出（如实现了哪几个接口、支持了哪些查询能力）。",
+            "likely_question": "这个检索服务的规模有多大？你的接口性能如何？"
+          },
+          {
+            "category": "信息缺失",
+            "severity": "medium",
+            "quote": "",
+            "problem": "教育经历缺少起止时间，项目缺少时间范围，基本信息缺少联系方式，简历完整性不足。",
+            "suggestion": "补充教育起止时间、项目时间范围以及可用的联系方式（邮箱/电话），确保时间线清晰可核验。",
+            "likely_question": "你是什么时候毕业的？这个项目是什么时间段做的？"
+          },
+          {
+            "category": "表达问题",
+            "severity": "low",
+            "quote": "具备 TypeScript 开发与检索接口实现经验的候选人",
+            "problem": "标题虽已改为能力表述，但“检索接口实现经验”与正文“参与……实现接口”的模糊程度一致，仍缺少可验证的具体信息，且未体现后端方向。",
+            "suggestion": "在补充个人具体职责与技术栈后，再据此调整标题；在证据不足前，避免使用“经验”这类需要具体支撑的表述。",
+            "likely_question": "你实现的检索接口具体是什么？用了什么后端技术？"
+          }
+        ],
+        "strengths": [
+          "具备 TypeScript 开发经验，与检索接口实现有一定相关性",
+          "有编写功能测试的意识，体现基本的质量保障习惯",
+          "计算机科学硕士背景，具备一定的理论基础"
+        ]
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 14.172000000020489,
+  "model_calls": 5
+}

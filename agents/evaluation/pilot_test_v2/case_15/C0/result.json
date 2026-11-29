@@ -1,0 +1,179 @@
+{
+  "case_id": "case_15",
+  "candidate_id": "candidate_08",
+  "arm": "C0",
+  "input_hash": "9f32d1898669e5bdc4e35774bf690918a037e2b09ef5e2f1ed159fa61c84db5f",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Go 和 Redis 开发接口",
+            "status": "partial",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Go 和 Redis 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪些接口、哪些模块，以及个人贡献边界在哪里，无法判断其真实参与深度。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索接口的 X 部分，负责 Redis 缓存读写与失效逻辑”，并写清自己负责的接口数量或模块范围。",
+            "likely_question": "你在检索服务里具体负责哪几个接口？哪些代码是你独立写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口的 QPS、延迟、缓存命中率、测试覆盖了哪些场景、发现了什么问题，全部缺失。",
+            "suggestion": "补充结果层：接口的响应时间或吞吐量、Redis 缓存带来的效果、测试用例覆盖的正常/异常场景数量，以及上线后的表现。",
+            "likely_question": "你实现的检索接口性能如何？有没有测过延迟或 QPS？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "“功能测试”没有说明测试方法：用什么框架、怎么构造数据、是否覆盖边界和异常、是否有断言与回归，无法验证测试能力。",
+            "suggestion": "写明测试框架（如 Go testing）、用例设计思路、覆盖的场景类型和数量，以及如何验证 Redis 相关逻辑（如缓存未命中、过期）。",
+            "likely_question": "你的功能测试是怎么写的？用了什么框架？覆盖了哪些异常场景？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Go / Redis / 测试",
+            "problem": "JD 要求“可靠的检索接口”，简历只堆了技术名词，没有出现可靠性相关表述（如错误处理、超时、重试、并发安全、缓存一致性）。",
+            "suggestion": "围绕“可靠”补充具体做法：接口的错误码设计、超时与重试、Redis 缓存与数据一致性处理、并发下的正确性验证。",
+            "likely_question": "你怎么保证这个检索接口是“可靠”的？缓存和数据库不一致时怎么处理？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目缺少背景与规模：检索的数据量、用户量、团队人数、项目周期都没有，面试官无法判断项目复杂度与候选人角色是否匹配。",
+            "suggestion": "补充项目背景（数据规模、团队规模、周期）和候选人在团队中的位置，说明“开发成员”具体承担多少工作量。",
+            "likely_question": "这个检索服务的数据量多大？团队几个人？你在这个团队里是什么角色？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历整体篇幅过短，项目经历只有一条且仅一行，个人简介与项目描述高度重复（都只提 Go/Redis/测试），信息密度低。",
+            "suggestion": "扩充项目经历的细节（背景、个人职责、技术方案、测试方法、结果），删去与项目重复的简介套话，把重点放在项目上。",
+            "likely_question": "除了这个检索服务项目，你还有没有其他后端开发经历？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "low",
+            "quote": "Go、Redis",
+            "problem": "技能栏只列了名词，没有体现掌握程度和使用场景，无法判断是课程了解还是实际项目使用。",
+            "suggestion": "在技能后标注使用场景，例如“Go：用于实现检索接口与并发处理；Redis：用于缓存与数据读写”，与项目描述互相印证。",
+            "likely_question": "你的 Redis 主要用在什么数据结构上？为什么选 Redis 而不是其他方案？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出“使用 Go 和 Redis 实现接口并编写功能测试”，与 JD 的 Go/Redis 接口开发要求方向一致。",
+          "项目为“检索服务”，与 JD 职责“实现可靠的检索接口”在业务场景上直接对应。",
+          "简历提到“编写功能测试”，体现了对测试环节的参与，与 JD“能够说明测试方法”有初步对应。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    },
+    {
+      "round": 2,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Go 和 Redis 开发接口",
+            "status": "covered",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Go 和 Redis 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，看不出候选人具体负责哪些接口、哪部分代码，个人贡献边界不清，无法判断是核心开发还是边缘协助。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索结果分页与缓存读写接口 X 个”“负责 Redis 键设计与过期策略”，并说明自己在团队中的分工范围。",
+            "likely_question": "这个检索服务里你具体写了哪些接口？哪部分代码是你独立完成的，哪部分是别人写的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Go 和 Redis 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口的 QPS、延迟、缓存命中率、测试覆盖了哪些场景、发现并修复了什么问题，全部缺失。",
+            "suggestion": "补充结果层：接口的响应时间或吞吐数据、Redis 缓存带来的效果、功能测试覆盖的用例数与发现的缺陷数；没有量化数据就写清楚测试覆盖的关键场景。",
+            "likely_question": "你实现的检索接口上线后表现如何？有没有测过响应时间或缓存命中率？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "“编写功能测试”没有说明测试方法：是单元测试、接口测试还是手工测试，用什么框架，覆盖率和断言怎么设计，无法验证测试能力是否真实。",
+            "suggestion": "写明测试方式，例如“用 Go testing 编写表驱动单元测试覆盖 X 个用例”“用 Postman/httptest 做接口级测试，覆盖正常、空结果、Redis 超时三类场景”。",
+            "likely_question": "你的功能测试是怎么写的？用了什么框架？Redis 不可用这种异常场景你测了吗？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述缺少背景与规模：检索的数据量、团队人数、项目周期、服务面向谁，都没有交代，面试官无法判断项目复杂度与候选人的实际权重。",
+            "suggestion": "补一句项目背景：数据规模（如多少万条文档）、团队规模、开发周期，以及检索服务的调用方，让规模与角色匹配。",
+            "likely_question": "这个检索服务的数据量大概多少？团队几个人？你做了多长时间？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Go / Redis / 功能测试",
+            "problem": "JD 职责是“实现可靠的检索接口”，简历没有出现“可靠性”相关表述（如并发、超时、降级、错误处理、幂等），关键词覆盖不足。",
+            "suggestion": "若项目中确实涉及，补充可靠性相关做法，如 Redis 连接超时处理、缓存穿透防护、接口错误码设计；若未涉及，面试前准备说明自己了解的可靠性手段。",
+            "likely_question": "“可靠的检索接口”你怎么理解？你的接口在 Redis 挂掉或超时的时候会怎样？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整体篇幅过短，项目经历只有一条要点，专业技能仅罗列“Go、Redis”两个词，没有体现掌握程度和使用场景，信息密度不足以支撑筛选。",
+            "suggestion": "专业技能补充使用深度（如 Go 并发编程、Redis 常用数据结构与缓存策略），项目经历拆成 3~4 条要点，按“做了什么—怎么做的—结果如何”组织。",
+            "likely_question": "你 Redis 用到什么程度？用过哪些数据结构，分别解决什么问题？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "计算机科学硕士在读",
+            "problem": "候选人是在读硕士，项目角色写“开发成员”，需确认该项目是课程项目、实验室项目还是实习项目，避免把课程作业包装成生产系统。",
+            "suggestion": "明确项目性质（课程/实验室/实习）与是否真实上线、有无真实用户，如实标注，避免面试时被追问穿帮。",
+            "likely_question": "这个检索服务是课程项目还是实际线上系统？有真实用户在用吗？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 直接对口：简历明确写有“Go、Redis”，并在项目中“使用 Go 和 Redis 实现接口”，与岗位“使用 Go 和 Redis 开发接口”一致。",
+          "有测试意识：项目中写明“编写功能测试”，对应 JD 对“测试方法”的要求，具备可追问的基础。",
+          "项目方向匹配岗位职责：所做“检索服务”与 JD 中“实现可靠的检索接口”属于同一类业务场景。"
+        ],
+        "coverage_rate": 0.75,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "round_limit",
+  "seconds": 22.48499999998603,
+  "model_calls": 8
+}

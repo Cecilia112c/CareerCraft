@@ -1,0 +1,417 @@
+{
+  "context": [
+    {
+      "rounds": 5,
+      "budget": 100000,
+      "input_token_estimates": [
+        608,
+        1210,
+        1812,
+        2414,
+        3016
+      ],
+      "peak": 3016,
+      "cumulative": 9060,
+      "instruction_retention": 1.0,
+      "seconds": 0.000552099896594882,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 5,
+      "budget": 1200,
+      "input_token_estimates": [
+        608,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "peak": 1200,
+      "cumulative": 5408,
+      "instruction_retention": 1.0,
+      "seconds": 0.0009099000599235296,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 10,
+      "budget": 100000,
+      "input_token_estimates": [
+        608,
+        1210,
+        1812,
+        2414,
+        3016,
+        3618,
+        4220,
+        4822,
+        5424,
+        6026
+      ],
+      "peak": 6026,
+      "cumulative": 33170,
+      "instruction_retention": 1.0,
+      "seconds": 0.001090299803763628,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 10,
+      "budget": 1200,
+      "input_token_estimates": [
+        608,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "peak": 1200,
+      "cumulative": 11408,
+      "instruction_retention": 1.0,
+      "seconds": 0.002266200026497245,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 20,
+      "budget": 100000,
+      "input_token_estimates": [
+        608,
+        1210,
+        1812,
+        2414,
+        3016,
+        3618,
+        4220,
+        4822,
+        5424,
+        6026,
+        6629,
+        7231,
+        7833,
+        8435,
+        9038,
+        9640,
+        10242,
+        10844,
+        11447,
+        12049
+      ],
+      "peak": 12049,
+      "cumulative": 126558,
+      "instruction_retention": 1.0,
+      "seconds": 0.005039899842813611,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 20,
+      "budget": 1200,
+      "input_token_estimates": [
+        608,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "peak": 1200,
+      "cumulative": 23408,
+      "instruction_retention": 1.0,
+      "seconds": 0.006951400078833103,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 40,
+      "budget": 100000,
+      "input_token_estimates": [
+        608,
+        1210,
+        1812,
+        2414,
+        3016,
+        3618,
+        4220,
+        4822,
+        5424,
+        6026,
+        6629,
+        7231,
+        7833,
+        8435,
+        9038,
+        9640,
+        10242,
+        10844,
+        11447,
+        12049,
+        12651,
+        13253,
+        13856,
+        14458,
+        15060,
+        15662,
+        16265,
+        16867,
+        17469,
+        18071,
+        18674,
+        19276,
+        19878,
+        20480,
+        21083,
+        21685,
+        22287,
+        22889,
+        23492,
+        24094
+      ],
+      "peak": 24094,
+      "cumulative": 494008,
+      "instruction_retention": 1.0,
+      "seconds": 0.016486800042912364,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    },
+    {
+      "rounds": 40,
+      "budget": 1200,
+      "input_token_estimates": [
+        608,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200,
+        1200
+      ],
+      "peak": 1200,
+      "cumulative": 47408,
+      "instruction_retention": 1.0,
+      "seconds": 0.02008899999782443,
+      "scope": "production ContextBuilder; local estimate, no model quality measurement"
+    }
+  ],
+  "tools": [
+    {
+      "mode": "normal",
+      "attempts": 1,
+      "executions": 1,
+      "late_commits": 0,
+      "audits": [
+        {
+          "tool": "probe",
+          "args_sha": "51cf5cd5964b",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ]
+    },
+    {
+      "mode": "duplicate",
+      "attempts": 2,
+      "executions": 2,
+      "late_commits": 0,
+      "audits": [
+        {
+          "tool": "probe",
+          "args_sha": "51cf5cd5964b",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        },
+        {
+          "tool": "probe",
+          "args_sha": "51cf5cd5964b",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "attempts": 1,
+      "executions": 1,
+      "late_commits": 0,
+      "audits": [
+        {
+          "tool": "probe",
+          "args_sha": "51cf5cd5964b",
+          "ok": false,
+          "error_code": "tool_error",
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "mode": "denied",
+      "attempts": 1,
+      "executions": 0,
+      "late_commits": 0,
+      "audits": [
+        {
+          "tool": "unknown",
+          "args_sha": "51cf5cd5964b",
+          "ok": false,
+          "error_code": "tool_not_allowed",
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "mode": "invalid",
+      "attempts": 1,
+      "executions": 0,
+      "late_commits": 0,
+      "audits": [
+        {
+          "tool": "probe",
+          "args_sha": "0c21a879c732",
+          "ok": false,
+          "error_code": "invalid_json",
+          "ms": 0
+        }
+      ]
+    },
+    {
+      "mode": "late",
+      "attempts": 1,
+      "executions": 1,
+      "late_commits": 1,
+      "audits": [
+        {
+          "tool": "probe",
+          "args_sha": "51cf5cd5964b",
+          "ok": false,
+          "error_code": "timeout",
+          "ms": 16
+        }
+      ]
+    }
+  ],
+  "versions": {
+    "restored_equal": true,
+    "stale_edit_rejected": true,
+    "versions": 4,
+    "scope": "production version service; not HTTP route/lineage integration"
+  },
+  "memory": {
+    "active": [
+      "concise"
+    ],
+    "old_status": "superseded",
+    "cross_user_items": 0,
+    "material_read_reduction": null,
+    "reason": "Preference state measured. No claim of read-call savings without a model-driven paired task."
+  },
+  "crash": [
+    {
+      "point": "before",
+      "process_killed": true,
+      "recovered_runs": 1,
+      "workflow_status": "failed",
+      "steps": [
+        "pending"
+      ],
+      "gate_preserved": null,
+      "side_effect_already_committed": false,
+      "recovery_seconds": 0.019283800153061748,
+      "automatic_resume_executed": false,
+      "scope": "real process termination and production recovery classification; not full resume/replay"
+    },
+    {
+      "point": "after_response",
+      "process_killed": true,
+      "recovered_runs": 1,
+      "workflow_status": "failed",
+      "steps": [
+        "pending",
+        "pending"
+      ],
+      "gate_preserved": null,
+      "side_effect_already_committed": false,
+      "recovery_seconds": 0.01752450014464557,
+      "automatic_resume_executed": false,
+      "scope": "real process termination and production recovery classification; not full resume/replay"
+    },
+    {
+      "point": "after_commit",
+      "process_killed": true,
+      "recovered_runs": 1,
+      "workflow_status": "failed",
+      "steps": [
+        "pending",
+        "pending"
+      ],
+      "gate_preserved": null,
+      "side_effect_already_committed": true,
+      "recovery_seconds": 0.028931499924510717,
+      "automatic_resume_executed": false,
+      "scope": "real process termination and production recovery classification; not full resume/replay"
+    },
+    {
+      "point": "gate",
+      "process_killed": true,
+      "recovered_runs": 0,
+      "workflow_status": "waiting_user",
+      "steps": [
+        "pending",
+        "waiting_user"
+      ],
+      "gate_preserved": true,
+      "side_effect_already_committed": false,
+      "recovery_seconds": 0.016394400037825108,
+      "automatic_resume_executed": false,
+      "scope": "real process termination and production recovery classification; not full resume/replay"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "job_id": null,
+  "matches": [
+    {
+      "req_id": "req_1_3f98e97df7",
+      "requirement": "具备 CUDA 内核优化经验",
+      "coverage": "none",
+      "evidence": [],
+      "reason": "没有找到相关的已确认事实"
+    },
+    {
+      "req_id": "req_2_2223575e15",
+      "requirement": "能够说明个人贡献和测试方法",
+      "coverage": "none",
+      "evidence": [],
+      "reason": "没有找到相关的已确认事实"
+    }
+  ],
+  "missing_req_ids": [
+    "req_1_3f98e97df7",
+    "req_2_2223575e15"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "pub07",
+  "url": "https://wiwang.github.io/resume/zhiyong-wang-resume.pdf",
+  "kind": "author_resume_pdf",
+  "skills": [
+    "Python",
+    "LangGraph",
+    "MCP",
+    "PyTorch",
+    "Spark",
+    "Redis",
+    "AWS"
+  ],
+  "projects": [
+    "MCP 数据 Agent",
+    "检索与评测",
+    "生产部署"
+  ],
+  "facts": [
+    {
+      "id": "b_pub07_00",
+      "evidence_id": "profile:b_pub07_00",
+      "statement": "MCP 客户端与服务器提供 Snowflake 结构化工具查询。",
+      "project_id": "p_pub07_0",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / MCP",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_01",
+      "evidence_id": "profile:b_pub07_01",
+      "statement": "持久记忆用于跨步骤工作流。",
+      "project_id": "p_pub07_0",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / memory systems",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_02",
+      "evidence_id": "profile:b_pub07_02",
+      "statement": "以 OpenSearch 实现文档摄取、向量检索和上下文落地。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / RAG",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_03",
+      "evidence_id": "profile:b_pub07_03",
+      "statement": "评测结合 LLM 裁判、确定性校验与轨迹分析。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / evaluation harness",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_04",
+      "evidence_id": "profile:b_pub07_04",
+      "statement": "评测检查检索相关性、工具调用和端到端完成情况。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / evaluation harness / dimensions",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_05",
+      "evidence_id": "profile:b_pub07_05",
+      "statement": "自报 bi-encoder 相对既有 NLU 基线指标改善 5.3%。",
+      "project_id": "p_pub07_1",
+      "source_id": "pub07",
+      "locator": "p1 / sentence-transformer",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_06",
+      "evidence_id": "profile:b_pub07_06",
+      "statement": "Agent 与 MCP 容器部署在 EKS。",
+      "project_id": "p_pub07_2",
+      "source_id": "pub07",
+      "locator": "p1 / Tempo / deployment",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub07_07",
+      "evidence_id": "profile:b_pub07_07",
+      "statement": "部署配置自动伸缩、健康探针与集中日志。",
+      "project_id": "p_pub07_2",
+      "source_id": "pub07",
+      "locator": "p1 / EKS / reliability",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "retrieved_at": "2026-11-23",
+  "access": "public_author_published",
+  "reuse_license": "not_established_no_redistribution_permission_inferred",
+  "verification": "author_publication_observed_not_employment_verified",
+  "snapshot_type": "curated_paraphrases_not_full_page_archive",
+  "identity_handling": "source URLs retained only in audit metadata",
+  "curator": {
+    "type": "ai",
+    "name": "Codex",
+    "date": "2026-11-23"
+  },
+  "curated_record_sha256": "f31202c4e9840879aad06cb7e5fe878bfe452cc272e4bedb8dca1434d9aa81fa"
+}

@@ -1,0 +1,204 @@
+{
+  "case_id": "public_16",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "strong_fit",
+  "facts": [
+    {
+      "id": "b_pub08_00",
+      "evidence_id": "profile:b_pub08_00",
+      "statement": "用工具依赖树程序化生成长程任务评测。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_01",
+      "evidence_id": "profile:b_pub08_01",
+      "statement": "任务包含文档检索、图像推理与代码分析。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark / tasks",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_02",
+      "evidence_id": "profile:b_pub08_02",
+      "statement": "研究交互次数和每步难度对 Agent 性能的影响。",
+      "project_id": "p_pub08_0",
+      "source_id": "pub08",
+      "locator": "p2 / Infinite Agentic Benchmark / scaling",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_03",
+      "evidence_id": "profile:b_pub08_03",
+      "statement": "以 CUSUM 触发器决定部署模型是否更新。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_04",
+      "evidence_id": "profile:b_pub08_04",
+      "statement": "复用监控轨迹选择批次在线学习数据。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin / rollouts",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_05",
+      "evidence_id": "profile:b_pub08_05",
+      "statement": "简历自报相对总是更新策略，更新任务减少 93%。",
+      "project_id": "p_pub08_1",
+      "source_id": "pub08",
+      "locator": "p2 / Darwin / update jobs",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_06",
+      "evidence_id": "profile:b_pub08_06",
+      "statement": "用 Megatron-LM 与 TxT360 进行 1B 模型预训练。",
+      "project_id": "p_pub08_2",
+      "source_id": "pub08",
+      "locator": "p2 / 1B Model Pretraining",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub08_07",
+      "evidence_id": "profile:b_pub08_07",
+      "statement": "以小模型过滤语料并探索训练配置。",
+      "project_id": "p_pub08_2",
+      "source_id": "pub08",
+      "locator": "p2 / 1B Model Pretraining / data",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：以 CUSUM 触发器决定部署模型是否更新。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub08_03"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：复用监控轨迹选择批次在线学习数据。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub08_04"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本08"
+    },
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "p_pub08_0",
+        "name": "长程 Agent 评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_00",
+            "text": "用工具依赖树程序化生成长程任务评测。"
+          },
+          {
+            "id": "b_pub08_01",
+            "text": "任务包含文档检索、图像推理与代码分析。"
+          },
+          {
+            "id": "b_pub08_02",
+            "text": "研究交互次数和每步难度对 Agent 性能的影响。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub08_1",
+        "name": "自适应更新系统",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_03",
+            "text": "以 CUSUM 触发器决定部署模型是否更新。"
+          },
+          {
+            "id": "b_pub08_04",
+            "text": "复用监控轨迹选择批次在线学习数据。"
+          },
+          {
+            "id": "b_pub08_05",
+            "text": "简历自报相对总是更新策略，更新任务减少 93%。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub08_2",
+        "name": "模型预训练",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_06",
+            "text": "用 Megatron-LM 与 TxT360 进行 1B 模型预训练。"
+          },
+          {
+            "id": "b_pub08_07",
+            "text": "以小模型过滤语料并探索训练配置。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

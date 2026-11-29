@@ -1,0 +1,166 @@
+{
+  "case_id": "case_09",
+  "candidate_id": "candidate_05",
+  "arm": "C",
+  "input_hash": "b358f4d9baf2af8c4686bea2b72222d9ff09afef0a8702cba2e8ee14e1074876",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "能够使用 Python 和 PyTorch 开发接口",
+            "status": "partial",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Python 和 PyTorch 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是模糊动词，没有说明候选人具体负责哪一部分接口、是独立开发还是配合他人，无法判断个人贡献边界。",
+            "suggestion": "把“参与”改成具体动作，例如“独立实现检索接口的 X 部分，负责参数校验与返回结构定义”，并写明团队规模与自己的分工。",
+            "likely_question": "这个检索服务团队有几个人？你具体写了哪几个接口，从需求到上线你独立完成了哪些部分？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 PyTorch 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口的调用量、响应时间、测试覆盖情况、是否上线都没有写，缺少 R（结果）环节。",
+            "suggestion": "补充接口上线后的效果数据，例如 QPS、P95 延迟、测试用例数量与通过率；没有量化数据就写清楚交付物和验收方式。",
+            "likely_question": "你实现的接口上线后表现如何？有没有延迟或吞吐方面的数据？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到了测试但没有说明测试方法：是单元测试还是集成测试、用什么框架、覆盖了哪些场景、如何判定通过，无法验证“测试方法”这条 JD 要求。",
+            "suggestion": "写明测试框架（如 pytest/unittest）、测试类型、用例数量与覆盖的关键场景（如异常输入、空结果、超时）。",
+            "likely_question": "你的功能测试是怎么写的？用了什么框架，覆盖了哪些边界场景，怎么判断接口返回是正确的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 职责是“实现可靠的检索接口”，简历中完全没有出现“可靠性”相关表述（错误处理、重试、超时、监控、日志、降级等）。",
+            "suggestion": "如果做过，补充接口的异常处理、超时与重试、日志监控等可靠性设计；如果没做过，面试前准备对“可靠接口”的理解与常见做法。",
+            "likely_question": "你怎么定义“可靠的检索接口”？如果下游检索服务超时，你的接口会怎么处理？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述只有一行职责，没有背景（S）和目标（T）：检索的是什么数据、服务给谁用、要解决什么问题都不清楚。",
+            "suggestion": "补一两句项目背景：数据规模、使用方、要达成的目标，再写个人动作与结果。",
+            "likely_question": "这个检索服务是给谁用的？检索的数据量大概什么规模？项目要解决的核心问题是什么？"
+          },
+          {
+            "category": "vague",
+            "severity": "medium",
+            "quote": "技术关键词：Python / PyTorch / 测试",
+            "problem": "技术关键词只是罗列名词，没有说明 PyTorch 在检索接口中具体承担什么角色（是模型推理、向量化还是其他），属于名词堆砌。",
+            "suggestion": "说明 PyTorch 在项目中的具体用途，例如“用 PyTorch 加载模型做 query 向量化，封装为接口内的推理步骤”。",
+            "likely_question": "PyTorch 在你的检索接口里具体做什么？模型是怎么加载和调用的，推理耗时大概多少？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整体篇幅过短，项目经历只有一条且信息密度低，教育经历缺少时间与相关课程，无法支撑岗位匹配度判断。",
+            "suggestion": "补充教育时间、相关课程或项目数量；把项目经历按“背景—个人职责—技术方案—结果”展开，突出与后端接口开发最相关的内容。",
+            "likely_question": "除了这个检索服务项目，你还有没有其他后端开发经历？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历未体现任何后端通用能力（如 Web 框架、数据库、API 设计规范），JD 虽未明写，但“后端开发”岗位通常需要，属于未体现而非不会。",
+            "suggestion": "如有相关经历（如使用 Flask/FastAPI、数据库读写），补充到项目或技能中；如无，面试前准备接口设计的基础知识。",
+            "likely_question": "你用什么框架写接口？接口的请求参数校验和返回结构是怎么设计的？"
+          }
+        ],
+        "strengths": [
+          "简历明确写出“掌握 Python 与 PyTorch”，与 JD 要求的技术栈直接对应。",
+          "项目经历中出现“实现接口并编写功能测试”，同时覆盖了 JD 的接口开发与测试方法两条要求的方向。",
+          "求职目标“后端检索接口开发岗位”与 JD 职责“实现可靠的检索接口”方向一致，定位清晰。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      },
+      "decisions": [
+        {
+          "reviewer": "Codex",
+          "reviewer_type": "ai",
+          "reviewed_at": "2026-11-23",
+          "independent_human_review": false,
+          "blinding": "arm_labels_hidden_prior_context_available",
+          "rubric_version": "pilot-ai-v2",
+          "round": 1,
+          "accepted_issue_indexes": [],
+          "confirmed_facts": [],
+          "final_confirmed": true,
+          "document_hash": "559c681a092f7affc742312d0d38ad76766b86c3f9cc808580b0d96b0fc21bed",
+          "authorization": "user requested AI substitute review and continued execution",
+          "issue_decisions": [
+            {
+              "index": 0,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 1,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 2,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 3,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 4,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 5,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 6,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 7,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "ai_review_confirmed",
+  "seconds": 11.672000000136904,
+  "model_calls": 5,
+  "confirmed_facts": [],
+  "ai_confirmation": true,
+  "confirmation_source": "ai"
+}

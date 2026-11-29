@@ -1,0 +1,113 @@
+{
+  "case_id": "case_02",
+  "candidate_id": "candidate_01",
+  "arm": "C",
+  "input_hash": "62b456f4328fcfcb80122a5fe407f9a62e3e7cdd35542d8c55d03eb924c0544e",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+            "status": "partial",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试"
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "职责：参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "",
+            "problem": "JD 明确要求 Kubernetes 经验，简历全文未出现 Kubernetes、容器、集群、部署等任何相关内容，属于硬性要求缺失。",
+            "suggestion": "如实际接触过容器化部署或 K8s，补充具体使用场景（如编写 Deployment、排查 Pod 异常）；如没有，准备说明对容器与编排的基本理解，并诚实说明经验边界。",
+            "likely_question": "你有没有把服务部署到 Kubernetes 上？如果让你把一个 FastAPI 服务上线到集群，你会怎么做？"
+          },
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "职责：参与检索服务开发",
+            "problem": "“参与”是模糊动词，看不出候选人具体负责哪个模块、承担多少工作量、是独立完成还是配合他人。",
+            "suggestion": "改为“负责 XX 接口的设计与实现”“独立完成 XX 模块”等，写清负责范围、接口数量、上下游依赖。",
+            "likely_question": "这个检索服务里哪部分是你独立写的？你负责的接口大概有几个，和谁对接？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Python 和 FastAPI 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有背景、难点和结果：不知道服务规模、检索场景、性能或质量上的产出。",
+            "suggestion": "按 STAR 补全：项目背景与目标、你解决的具体技术难点、最终结果（如接口响应时间、测试覆盖的异常场景数、上线后故障情况）。",
+            "likely_question": "这个检索服务解决什么问题？你做的接口在性能和稳定性上有什么可量化的结果？"
+          },
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "",
+            "problem": "JD 职责是“建设服务测试与可观测性”，简历只提到“编写功能测试”，完全没有可观测性相关内容（日志、指标、链路追踪、告警）。",
+            "suggestion": "若项目中有日志埋点、监控指标或告警配置，补充具体做法与工具；若没有，准备说明对可观测性三大支柱的理解和会如何落地。",
+            "likely_question": "如果让你为这个检索服务加监控，你会采集哪些指标、怎么定位一次慢请求？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "测试方法完全没有展开：没有测试框架、用例设计思路、断言方式、是否自动化与持续集成，无法判断测试能力深度。",
+            "suggestion": "补充测试框架（如 pytest）、用例设计（正常/边界/异常）、是否接入 CI、测试发现过哪些真实缺陷。",
+            "likely_question": "你的功能测试是手写脚本还是用 pytest？举一个你设计的边界用例，它当时发现了什么问题？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "“开发成员”身份模糊，配合“参与”一词，存在把团队成果整体归为个人贡献的风险，面试官会重点核实贡献边界。",
+            "suggestion": "明确团队规模、你负责的模块与产出占比，用“我负责/我实现”替代笼统的成员身份描述。",
+            "likely_question": "这个项目一共几个人？你写的代码占整个服务的多少？哪部分不是你做的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "",
+            "problem": "JD 关键词“分布式服务”在简历中未出现，简历也未体现任何分布式场景下的技术点（并发、服务间调用、容错）。",
+            "suggestion": "若服务是多实例部署或涉及服务间调用，补充这部分架构描述；否则在面试中准备说明对分布式基础问题（超时、重试、幂等）的理解。",
+            "likely_question": "你的服务是单机还是多实例？多实例下如何处理请求分发和数据一致性？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "简历篇幅过短，项目经历仅两条要点，专业技能只列了两个名词，重点信息密度不足，无法支撑平台工程岗位的判断。",
+            "suggestion": "扩充项目经历到 3~5 条要点，按“背景—个人职责—技术方案—结果”组织；技能栏按语言、框架、测试、部署分类列出并标注熟练度依据。",
+            "likely_question": "除了这个检索服务，你还有没有其他能体现平台或基础设施能力的项目？"
+          },
+          {
+            "category": "vague",
+            "severity": "low",
+            "quote": "聚焦服务测试与可观测性建设",
+            "problem": "个人简介中的这句目标表述与项目经历不匹配，简历里没有任何可观测性建设经历支撑这句话。",
+            "suggestion": "要么补充可观测性相关经历来支撑，要么改为与现有经历一致的表述，避免自我定位与证据脱节。",
+            "likely_question": "你简介里写聚焦可观测性建设，具体做过哪些监控或日志方面的工作？"
+          }
+        ],
+        "strengths": [
+          "技术栈与 JD 的 Python 要求直接对应，简历明确写出“掌握 Python 与 FastAPI”。",
+          "有检索服务的实际开发经历，涉及接口实现，属于服务端开发的真实动手经验。",
+          "简历中已出现“编写功能测试”，与 JD 职责“建设服务测试”方向一致，具备可延展的基础。",
+          "自我定位明确指向平台工程与服务测试、可观测性方向，求职动机与岗位一致。"
+        ],
+        "coverage_rate": 0.5,
+        "fit": "moderate"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "waiting_user",
+  "human_confirmation": false,
+  "stop_reason": "需要人工确认反馈与补充事实",
+  "seconds": 12.422000000020489,
+  "model_calls": 3
+}

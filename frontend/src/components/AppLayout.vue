@@ -5,17 +5,21 @@
         <router-link to="/" class="logo">
           <span class="logo-mark">C</span>
           <span class="logo-text">CareerCraft</span>
-          <span class="logo-sub">AI 求职助手</span>
+          <span class="logo-sub">{{ ui.subtitle }}</span>
         </router-link>
         <nav class="nav">
           <router-link v-for="n in nav" :key="n.to" :to="n.to" class="nav-item"
-                       :class="{ active: isActive(n.to) }">{{ n.label }}</router-link>
+                       :class="{ active: isActive(n.to) }">{{ ui[n.key] }}</router-link>
         </nav>
         <div class="right">
           <button class="today" @click="$router.push({ path: '/jobs', query: { tab: 'today' } })">
-            今日推荐
+            {{ ui.today }}
             <span v-if="todayCount" class="badge">{{ todayCount > 99 ? '99+' : todayCount }}</span>
           </button>
+          <div class="language-switch" role="group" aria-label="Language / 语言">
+            <button type="button" :class="{ selected: language === 'zh' }" :aria-pressed="language === 'zh'" @click="language = 'zh'">中文</button>
+            <button type="button" :class="{ selected: language === 'en' }" :aria-pressed="language === 'en'" @click="language = 'en'">EN</button>
+          </div>
           <el-dropdown trigger="click" @command="onCommand">
             <span class="user">
               <span class="avatar">{{ initial }}</span>
@@ -23,10 +27,10 @@
             </span>
             <template #dropdown>
               <el-dropdown-menu>
-                <el-dropdown-item command="pref">求职偏好</el-dropdown-item>
-                <el-dropdown-item command="profile">我的资料</el-dropdown-item>
-                <el-dropdown-item command="memory">AI 记忆</el-dropdown-item>
-                <el-dropdown-item command="logout" divided>退出登录</el-dropdown-item>
+                <el-dropdown-item command="pref">{{ ui.preference }}</el-dropdown-item>
+                <el-dropdown-item command="profile">{{ ui.profile }}</el-dropdown-item>
+                <el-dropdown-item command="memory">{{ ui.memory }}</el-dropdown-item>
+                <el-dropdown-item command="logout" divided>{{ ui.logout }}</el-dropdown-item>
               </el-dropdown-menu>
             </template>
           </el-dropdown>
@@ -34,7 +38,7 @@
       </div>
     </header>
     <main class="main"><router-view :key="$route.path" /></main>
-    <footer v-if="!fullscreen" class="footer">CareerCraft · 研究生课程项目 · 岗位信息来自公开搜索结果与用户主动收藏</footer>
+    <footer v-if="!fullscreen" class="footer">{{ ui.footer }}</footer>
   </div>
 </template>
 
@@ -43,18 +47,19 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useAuth } from '@/stores/auth'
 import { api } from '@/api'
+import { language, ui } from '@/i18n'
 
 const auth = useAuth()
 const route = useRoute()
 const router = useRouter()
 const todayCount = ref(0)
 const nav = [
-  { to: '/', label: '首页' },
-  { to: '/jobs', label: '职位' },
-  { to: '/knowledge', label: '我的资料库' },
-  { to: '/resumes', label: '简历工坊' },
-  { to: '/interviews', label: '模拟面试' },
-]
+  { to: '/', key: 'home' },
+  { to: '/jobs', key: 'jobs' },
+  { to: '/knowledge', key: 'knowledge' },
+  { to: '/resumes', key: 'resumes' },
+  { to: '/interviews', key: 'interviews' },
+] as const
 const initial = computed(() => (auth.user?.username || '?').slice(0, 1).toUpperCase())
 const fullscreen = computed(() => /^\/resumes\/\d+/.test(route.path))   // 简历工坊占满一屏，不显示页脚
 const isActive = (to: string) => (to === '/' ? route.path === '/' : route.path.startsWith(to))
@@ -96,10 +101,10 @@ watch(() => route.fullPath, refreshToday)
 .logo-text { font-size: var(--fs-xl); font-weight: 700; letter-spacing: .3px; }
 .logo-sub { padding-left: 10px; border-left: 1px solid var(--cc-border); color: var(--cc-text-3); font-size: var(--fs-sm); }
 
-.nav { display: flex; height: 100%; gap: 6px; flex: 1; align-items: center; }
+.nav { display: flex; height: 100%; gap: 6px; flex: 1; min-width: 0; align-items: center; overflow-x: auto; }
 .nav-item {
   position: relative; display: flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 12px;
-  color: var(--cc-text-2); font-size: var(--fs-base); transition: color .2s, background .2s;
+  color: var(--cc-text-2); font-size: var(--fs-base); white-space: nowrap; transition: color .2s, background .2s;
 }
 .nav-item:hover { color: var(--cc-primary); }
 .nav-item.active { color: var(--cc-primary); font-weight: 600; background: rgba(218,235,255,.82); }
@@ -107,7 +112,11 @@ watch(() => route.fullPath, refreshToday)
   content: none;
 }
 
-.right { display: flex; align-items: center; gap: var(--sp-5); }
+.right { display: flex; flex: none; align-items: center; gap: var(--sp-5); }
+.language-switch { display: inline-flex; padding: 3px; border: 1px solid var(--cc-border); border-radius: 10px; background: rgba(255,255,255,.65); white-space: nowrap; }
+.language-switch button { border: 0; border-radius: 7px; padding: 5px 8px; background: transparent; color: var(--cc-text-2); font: inherit; font-size: 12px; cursor: pointer; }
+.language-switch button.selected { background: var(--cc-primary); color: white; }
+.language-switch button:focus-visible { outline: 2px solid var(--cc-primary); outline-offset: 2px; }
 .today {
   position: relative; border: 0; background: none; cursor: pointer; padding: 6px 4px;
   color: var(--cc-text-2); font-size: var(--fs-base); font-family: inherit;
@@ -135,5 +144,6 @@ watch(() => route.fullPath, refreshToday)
   .nav-item { white-space: nowrap; padding: 0 10px; }
   .right { margin-left: auto; gap: 10px; }
   .username, .today { display: none; }
+  .language-switch { margin-left: auto; }
 }
 </style>

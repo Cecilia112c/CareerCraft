@@ -1,0 +1,10 @@
+{
+  "scope": "pilot_with_ai_proxy_review",
+  "planned_runs": 64,
+  "recorded_runs": 64,
+  "done": 63,
+  "rejected": 1,
+  "waiting_user": 0,
+  "failed": 0,
+  "running": 0
+}

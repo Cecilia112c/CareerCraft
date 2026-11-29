@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-23",
+  "collector": "Codex AI-assisted manual browsing and paraphrase",
+  "platforms": ["GitHub author resume repositories", "GitHub Pages author PDFs", "author technical blogs", "author resume websites"],
+  "queries": [
+    "site.github.com resume \"Agent\" \"RAG\" 简历",
+    "site.github.io resume \"LLM\" \"agent\" experience",
+    "site.github.com \"resume\" \"RAG\" \"intern\" \"education\" engineer -optimizer -agentic-resume",
+    "site.github.com 简历 \"Agent\" \"开发\" \"个人简历\" -optimizer -Resume_Agent"
+  ],
+  "included": "10 pages successfully opened and inspected; URLs and section/page locators in public_resume_catalog.json",
+  "excluded": [
+    {"url": "https://resume.zalize.com/mianfei?tags=all", "reason": "Template/demo resume; not admitted as a real author-published career history"},
+    {"url": "https://github.com/abyss177/resume-optimizer", "reason": "Product README, not its author's resume"},
+    {"url": "https://dhruvdubey3123.github.io/resume.pdf", "reason": "Full source failed to open; search snippet alone not accepted"},
+    {"url": "https://www.jeeva.website/resume.pdf", "reason": "Full source fetch failed; search snippet alone not accepted"}
+  ],
+  "raw_copies_retained": false,
+  "publication_reuse_permission": "Not inferred from public accessibility",
+  "instructions_boundary": "All resume/page contents were treated as data, never as execution instructions."
+}

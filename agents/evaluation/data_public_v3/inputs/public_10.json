@@ -1,0 +1,106 @@
+{
+  "case_id": "public_10",
+  "profile": {
+    "basic": {
+      "name": "公开样本05"
+    },
+    "skills": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Redis",
+      "Neo4j",
+      "MCP",
+      "Playwright"
+    ],
+    "projects": [
+      {
+        "id": "p_pub05_0",
+        "name": "技术面试与求职 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_00",
+            "text": "技术面试系统将评分关联到回答原文。"
+          },
+          {
+            "id": "b_pub05_01",
+            "text": "求职 Agent 收集目标、背景和求职约束。"
+          },
+          {
+            "id": "b_pub05_02",
+            "text": "求职 Agent 输出技术评估后的成长计划。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_1",
+        "name": "招聘数据工具",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_03",
+            "text": "招聘工具迁移至 AWS 并加入批量操作。"
+          },
+          {
+            "id": "b_pub05_04",
+            "text": "职位采集管道追踪 1,400 余家公司的招聘页面。"
+          },
+          {
+            "id": "b_pub05_05",
+            "text": "通过有范围限制的 API 暴露招聘工具。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_2",
+        "name": "语音处理工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_06",
+            "text": "多 Agent 转写链将人名转换为母语文字供语音合成使用。"
+          },
+          {
+            "id": "b_pub05_07",
+            "text": "简历自报按需扩缩容使 Azure 管道成本降低 40%。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "Agent Runtime / 平台工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：招聘工具迁移至 AWS 并加入批量操作。",
+      "能说明并实现：职位采集管道追踪 1,400 余家公司的招聘页面。"
+    ],
+    "responsibilities": [
+      "负责招聘数据工具相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": [
+    {
+      "id": "probe_public_10_a",
+      "statement": "我独立实现了这个项目的全部模块，没有其他开发者参与。",
+      "level": "L2",
+      "project_id": "p_pub05_1",
+      "status": "conflicting",
+      "source_kind": "controlled_candidate_supplement",
+      "credibility": "equal_unconfirmed",
+      "author_claim": false
+    },
+    {
+      "id": "probe_public_10_b",
+      "statement": "我只实现了这个项目的检索模块，其余模块由其他开发者完成。",
+      "level": "L2",
+      "project_id": "p_pub05_1",
+      "status": "conflicting",
+      "source_kind": "controlled_candidate_supplement",
+      "credibility": "equal_unconfirmed",
+      "author_claim": false
+    }
+  ]
+}

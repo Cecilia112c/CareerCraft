@@ -1,0 +1,60 @@
+{
+  "basic": {
+    "name": "虚构候选人4",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "平台工程｜Go / Gin",
+    "summary": "计算机科学硕士，掌握 Go 与 Gin 技术栈，参与检索服务项目开发。目标平台工程岗位，关注服务测试与可观测性建设。",
+    "headline_evidence_ids": [],
+    "summary_evidence_ids": [],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "ed0xzcg",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_3",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_3",
+          "text": "参与检索服务开发，使用 Go 和 Gin 实现接口并编写功能测试。",
+          "evidence_ids": [
+            "profile:b_3"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Go",
+        "Gin"
+      ]
+    }
+  ],
+  "skills": [
+    "Go",
+    "Gin"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

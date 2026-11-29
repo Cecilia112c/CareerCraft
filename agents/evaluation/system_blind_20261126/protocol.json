@@ -1,0 +1,58 @@
+{
+  "rubric": "对简历润色评分，每维0至4：0不可用，1空泛，2基本有效，3具体有说服力，4优秀。结合提供的代码、用户资料和原简历判断，允许合理归纳、增强措辞和提炼未显式写出的能力。不要因新增关键词或职责强化自动扣分，不要求逐字一致。明确材料实质冲突单独列出。岗位相关性、项目表达、多源证据利用、可读性分别评分。只输出符合schema的JSON。",
+  "roles": [
+    "招聘评阅",
+    "工程项目评阅"
+  ],
+  "independent_human_review": false,
+  "group_blinded": true,
+  "schema": {
+    "properties": {
+      "relevance": {
+        "maximum": 4,
+        "minimum": 0,
+        "title": "Relevance",
+        "type": "number"
+      },
+      "project_expression": {
+        "maximum": 4,
+        "minimum": 0,
+        "title": "Project Expression",
+        "type": "number"
+      },
+      "evidence_use": {
+        "maximum": 4,
+        "minimum": 0,
+        "title": "Evidence Use",
+        "type": "number"
+      },
+      "readability": {
+        "maximum": 4,
+        "minimum": 0,
+        "title": "Readability",
+        "type": "number"
+      },
+      "rationale": {
+        "title": "Rationale",
+        "type": "string"
+      },
+      "substantive_conflicts": {
+        "default": [],
+        "items": {
+          "type": "string"
+        },
+        "title": "Substantive Conflicts",
+        "type": "array"
+      }
+    },
+    "required": [
+      "relevance",
+      "project_expression",
+      "evidence_use",
+      "readability",
+      "rationale"
+    ],
+    "title": "Review",
+    "type": "object"
+  }
+}

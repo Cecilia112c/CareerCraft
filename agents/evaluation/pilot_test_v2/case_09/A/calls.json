@@ -1,0 +1,12 @@
+[
+  {
+    "input_hash": "ff8dd6dfaf8a885f8d4bf35745977e0d95bbd1a2f527e7617ea8056eae4d8c99",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1897,
+      "completion_tokens": 235
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.7190000000409782
+  }
+]

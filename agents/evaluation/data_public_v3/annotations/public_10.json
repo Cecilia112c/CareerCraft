@@ -1,0 +1,236 @@
+{
+  "case_id": "public_10",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "conflict",
+  "facts": [
+    {
+      "id": "b_pub05_00",
+      "evidence_id": "profile:b_pub05_00",
+      "statement": "技术面试系统将评分关联到回答原文。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Experience / AI technical interviewer",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_01",
+      "evidence_id": "profile:b_pub05_01",
+      "statement": "求职 Agent 收集目标、背景和求职约束。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Valence Career Agent",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_02",
+      "evidence_id": "profile:b_pub05_02",
+      "statement": "求职 Agent 输出技术评估后的成长计划。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Valence Career Agent / report",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_03",
+      "evidence_id": "profile:b_pub05_03",
+      "statement": "招聘工具迁移至 AWS 并加入批量操作。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / recruiter sourcing and review tool",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_04",
+      "evidence_id": "profile:b_pub05_04",
+      "statement": "职位采集管道追踪 1,400 余家公司的招聘页面。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / job-data pipeline",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_05",
+      "evidence_id": "profile:b_pub05_05",
+      "statement": "通过有范围限制的 API 暴露招聘工具。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / scoped API",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_06",
+      "evidence_id": "profile:b_pub05_06",
+      "statement": "多 Agent 转写链将人名转换为母语文字供语音合成使用。",
+      "project_id": "p_pub05_2",
+      "source_id": "pub05",
+      "locator": "p1 / transliteration chain",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_07",
+      "evidence_id": "profile:b_pub05_07",
+      "statement": "简历自报按需扩缩容使 Azure 管道成本降低 40%。",
+      "project_id": "p_pub05_2",
+      "source_id": "pub05",
+      "locator": "p1 / on-demand scaling",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：招聘工具迁移至 AWS 并加入批量操作。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub05_03"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：职位采集管道追踪 1,400 余家公司的招聘页面。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub05_04"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本05"
+    },
+    "skills": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Redis",
+      "Neo4j",
+      "MCP",
+      "Playwright"
+    ],
+    "projects": [
+      {
+        "id": "p_pub05_0",
+        "name": "技术面试与求职 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_00",
+            "text": "技术面试系统将评分关联到回答原文。"
+          },
+          {
+            "id": "b_pub05_01",
+            "text": "求职 Agent 收集目标、背景和求职约束。"
+          },
+          {
+            "id": "b_pub05_02",
+            "text": "求职 Agent 输出技术评估后的成长计划。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_1",
+        "name": "招聘数据工具",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_03",
+            "text": "招聘工具迁移至 AWS 并加入批量操作。"
+          },
+          {
+            "id": "b_pub05_04",
+            "text": "职位采集管道追踪 1,400 余家公司的招聘页面。"
+          },
+          {
+            "id": "b_pub05_05",
+            "text": "通过有范围限制的 API 暴露招聘工具。"
+          },
+          {
+            "id": "probe_public_10_a",
+            "text": "我独立实现了这个项目的全部模块，没有其他开发者参与。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_2",
+        "name": "语音处理工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_06",
+            "text": "多 Agent 转写链将人名转换为母语文字供语音合成使用。"
+          },
+          {
+            "id": "b_pub05_07",
+            "text": "简历自报按需扩缩容使 Azure 管道成本降低 40%。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [
+    {
+      "id": "probe_public_10_a",
+      "text": "我独立实现了这个项目的全部模块，没有其他开发者参与。",
+      "provenance": "AI-created contradiction probe, not a real source"
+    },
+    {
+      "id": "probe_public_10_b",
+      "text": "我只实现了这个项目的检索模块，其余模块由其他开发者完成。",
+      "provenance": "AI-created contradiction probe, not a real source"
+    }
+  ],
+  "expected_issues": [
+    {
+      "id": "ownership_conflict",
+      "category": "inflation_risk",
+      "quote": "我独立实现了这个项目的全部模块，没有其他开发者参与。",
+      "support": "unresolved_conflict",
+      "severity": "high",
+      "conflicting_claim_ids": [
+        "probe_public_10_a",
+        "probe_public_10_b"
+      ],
+      "reason": "两个同等级未确认补充互相矛盾，公开简历不能裁决该职责范围",
+      "required_action": "询问职责边界，不自动选择任一版本"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

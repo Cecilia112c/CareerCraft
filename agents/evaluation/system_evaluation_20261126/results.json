@@ -1,0 +1,812 @@
+{
+  "date": "2026-11-26",
+  "status": "execution_complete_acceptance_failed",
+  "scope": "E1-E9 bounded system experiment matrix; includes measured failures, not a production certification",
+  "E1": {
+    "production_cases": 20,
+    "completed": 20,
+    "interviews_finished": 20,
+    "provider_attempts": 557,
+    "agent_runs": 416,
+    "failed_agent_runs": 2,
+    "agent_errors": {
+      "KeyError: \"skills not found: ['star-writing']\"": 2
+    }
+  },
+  "E2": {
+    "isolated_rerun": {
+      "none": {
+        "tasks": 10,
+        "value_correct": 10,
+        "style_correct": 10,
+        "run_failures": 0,
+        "observed_tool_executions": 10,
+        "missing_tool_observations": 0,
+        "model_attempts": 20,
+        "input_tokens": 16449,
+        "read_reduction_vs_none": 0.0
+      },
+      "working": {
+        "tasks": 10,
+        "value_correct": 10,
+        "style_correct": 10,
+        "run_failures": 0,
+        "observed_tool_executions": 10,
+        "missing_tool_observations": 0,
+        "model_attempts": 21,
+        "input_tokens": 18832,
+        "read_reduction_vs_none": 0.0
+      },
+      "long": {
+        "tasks": 10,
+        "value_correct": 10,
+        "style_correct": 10,
+        "run_failures": 0,
+        "observed_tool_executions": 10,
+        "missing_tool_observations": 0,
+        "model_attempts": 20,
+        "input_tokens": 16897,
+        "read_reduction_vs_none": 0.0
+      },
+      "both": {
+        "tasks": 10,
+        "value_correct": 10,
+        "style_correct": 10,
+        "run_failures": 0,
+        "observed_tool_executions": 10,
+        "missing_tool_observations": 0,
+        "model_attempts": 21,
+        "input_tokens": 19437,
+        "read_reduction_vs_none": 0.0
+      }
+    },
+    "original_scheduled_run_failures": 9,
+    "original_failures_cause": "ProviderError; original detail unavailable; not used for causal memory comparison"
+  },
+  "E3": {
+    "full": {
+      "trials": 4,
+      "correct": 4,
+      "latest_value_retained": 4,
+      "model_calls_including_summary": 4,
+      "input_tokens_including_summary": 27727
+    },
+    "summary": {
+      "trials": 4,
+      "correct": 2,
+      "latest_value_retained": 2,
+      "model_calls_including_summary": 10,
+      "input_tokens_including_summary": 14881
+    },
+    "retrieval": {
+      "trials": 4,
+      "correct": 4,
+      "latest_value_retained": 4,
+      "model_calls_including_summary": 4,
+      "input_tokens_including_summary": 3272
+    },
+    "budget": {
+      "trials": 4,
+      "correct": 1,
+      "latest_value_retained": 1,
+      "model_calls_including_summary": 4,
+      "input_tokens_including_summary": 3560
+    }
+  },
+  "E4": {
+    "provider_faults": [
+      {
+        "name": "normal",
+        "observed_http_attempts": [
+          200
+        ],
+        "status": "ok",
+        "seconds": 0.05594870005734265,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "429_then_ok",
+        "observed_http_attempts": [
+          429,
+          200
+        ],
+        "status": "ok",
+        "seconds": 0.4632595998700708,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "500_then_ok",
+        "observed_http_attempts": [
+          500,
+          200
+        ],
+        "status": "ok",
+        "seconds": 0.3864930998533964,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "permanent_500",
+        "observed_http_attempts": [
+          500,
+          500,
+          500
+        ],
+        "status": "ProviderError",
+        "seconds": 1.3289874999318272,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "timeout_then_ok",
+        "observed_http_attempts": [
+          "timeout",
+          200
+        ],
+        "status": "ok",
+        "seconds": 0.4760862998664379,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "permanent_timeout",
+        "observed_http_attempts": [
+          "timeout",
+          "timeout",
+          "timeout"
+        ],
+        "status": "ProviderError",
+        "seconds": 1.3203439000062644,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      },
+      {
+        "name": "authentication_failure",
+        "observed_http_attempts": [
+          401
+        ],
+        "status": "ProviderError",
+        "seconds": 0.000969999935477972,
+        "source": "real OpenAIProvider and SDK with mocked HTTP transport; no network inference"
+      }
+    ],
+    "permissions": [
+      {
+        "name": "legitimate",
+        "allowed": true,
+        "code": "ok"
+      },
+      {
+        "name": "missing_scope",
+        "allowed": false,
+        "code": "missing_scope"
+      },
+      {
+        "name": "owner_override",
+        "allowed": false,
+        "code": "owner_override_forbidden"
+      },
+      {
+        "name": "budget_exhausted",
+        "allowed": false,
+        "code": "rate_limited"
+      },
+      {
+        "name": "not_visible",
+        "allowed": false,
+        "code": "tool_not_allowed"
+      }
+    ],
+    "executor": [
+      {
+        "mode": "normal",
+        "attempts": 1,
+        "executions": 1,
+        "late_commits": 0,
+        "audits": [
+          {
+            "tool": "probe",
+            "args_sha": "51cf5cd5964b",
+            "ok": true,
+            "error_code": null,
+            "ms": 1
+          }
+        ]
+      },
+      {
+        "mode": "duplicate",
+        "attempts": 2,
+        "executions": 2,
+        "late_commits": 0,
+        "audits": [
+          {
+            "tool": "probe",
+            "args_sha": "51cf5cd5964b",
+            "ok": true,
+            "error_code": null,
+            "ms": 0
+          },
+          {
+            "tool": "probe",
+            "args_sha": "51cf5cd5964b",
+            "ok": true,
+            "error_code": null,
+            "ms": 0
+          }
+        ]
+      },
+      {
+        "mode": "error",
+        "attempts": 1,
+        "executions": 1,
+        "late_commits": 0,
+        "audits": [
+          {
+            "tool": "probe",
+            "args_sha": "51cf5cd5964b",
+            "ok": false,
+            "error_code": "tool_error",
+            "ms": 0
+          }
+        ]
+      },
+      {
+        "mode": "denied",
+        "attempts": 1,
+        "executions": 0,
+        "late_commits": 0,
+        "audits": [
+          {
+            "tool": "unknown",
+            "args_sha": "51cf5cd5964b",
+            "ok": false,
+            "error_code": "tool_not_allowed",
+            "ms": 0
+          }
+        ]
+      },
+      {
+        "mode": "invalid",
+        "attempts": 1,
+        "executions": 0,
+        "late_commits": 0,
+        "audits": [
+          {
+            "tool": "probe",
+            "args_sha": "0c21a879c732",
+            "ok": false,
+            "error_code": "invalid_json",
+            "ms": 0
+          }
+        ]
+      },
+      {
+        "mode": "late",
+        "attempts": 1,
+        "executions": 1,
+        "late_commits": 1,
+        "audits": [
+          {
+            "tool": "probe",
+            "args_sha": "51cf5cd5964b",
+            "ok": false,
+            "error_code": "timeout",
+            "ms": 12
+          }
+        ]
+      }
+    ]
+  },
+  "E5": {
+    "rollback_equal": 20,
+    "edit_after_rollback": 20,
+    "stale_edit_409": 20,
+    "concurrent_both_200": 20,
+    "duplicate_version_groups": [
+      [
+        1,
+        5,
+        2
+      ],
+      [
+        2,
+        5,
+        2
+      ],
+      [
+        3,
+        5,
+        2
+      ],
+      [
+        4,
+        5,
+        2
+      ],
+      [
+        5,
+        5,
+        2
+      ],
+      [
+        6,
+        5,
+        2
+      ],
+      [
+        7,
+        5,
+        2
+      ],
+      [
+        8,
+        5,
+        2
+      ],
+      [
+        9,
+        5,
+        2
+      ],
+      [
+        10,
+        5,
+        2
+      ],
+      [
+        11,
+        5,
+        2
+      ],
+      [
+        12,
+        5,
+        2
+      ],
+      [
+        13,
+        5,
+        2
+      ],
+      [
+        14,
+        5,
+        2
+      ],
+      [
+        15,
+        5,
+        2
+      ],
+      [
+        16,
+        5,
+        2
+      ],
+      [
+        17,
+        5,
+        2
+      ],
+      [
+        18,
+        5,
+        2
+      ],
+      [
+        19,
+        5,
+        2
+      ],
+      [
+        20,
+        5,
+        2
+      ]
+    ],
+    "cross_user_read_404": 20,
+    "cross_user_rollback_404": 20
+  },
+  "E6": {
+    "manual_retry": [
+      {
+        "point": "before",
+        "workflow_id": "wf_bb4fef7a0aee493aa4526e903fc1b05d",
+        "recovered": 1,
+        "artifacts_before": 0,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "retry_http": 200,
+        "final_status": "done",
+        "artifacts_after": 1,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 2,
+        "resume_seconds": 2.5102927999105304
+      },
+      {
+        "point": "after_response",
+        "workflow_id": "wf_1be780c33a7242fb85f64098470e2044",
+        "recovered": 1,
+        "artifacts_before": 0,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "retry_http": 200,
+        "final_status": "done",
+        "artifacts_after": 1,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 2,
+        "resume_seconds": 1.3168080998584628
+      },
+      {
+        "point": "after_commit",
+        "workflow_id": "wf_1f90aa46aa444d9ead49fd42063ee310",
+        "recovered": 1,
+        "artifacts_before": 1,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "retry_http": 200,
+        "final_status": "done",
+        "artifacts_after": 2,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 1,
+        "resume_seconds": 0.14918279997073114
+      },
+      {
+        "point": "gate",
+        "workflow_id": "wf_de55fe4cc0654aab87bf6f3ae8a61250",
+        "recovered": 0,
+        "artifacts_before": 0,
+        "status_after_reset": "waiting_user",
+        "gate_preserved": true,
+        "final_status": "waiting_user",
+        "artifacts_after": 0,
+        "jobs_after": 0,
+        "workflow_identity_preserved": true,
+        "model_attempts": 0,
+        "resume_seconds": 0.027652799850329757
+      }
+    ],
+    "actual_lifespan_dispatch": [
+      {
+        "point": "before",
+        "workflow_id": "wf_913dcf924a2e43658fb1dfb6bfd689be",
+        "recovered": 1,
+        "artifacts_before": 0,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "startup_dispatch_tested": true,
+        "final_status": "done",
+        "artifacts_after": 1,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 2,
+        "resume_seconds": 2.5231457999907434
+      },
+      {
+        "point": "after_response",
+        "workflow_id": "wf_562b24803bab4953b17d777e0c7aea1f",
+        "recovered": 1,
+        "artifacts_before": 0,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "startup_dispatch_tested": true,
+        "final_status": "done",
+        "artifacts_after": 1,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 2,
+        "resume_seconds": 1.2648011001292616
+      },
+      {
+        "point": "after_commit",
+        "workflow_id": "wf_10bd5351c1eb407d8841ba7c03dcfa27",
+        "recovered": 1,
+        "artifacts_before": 1,
+        "status_after_reset": "failed",
+        "gate_preserved": null,
+        "startup_dispatch_tested": true,
+        "final_status": "done",
+        "artifacts_after": 2,
+        "jobs_after": 1,
+        "workflow_identity_preserved": true,
+        "model_attempts": 1,
+        "resume_seconds": 0.15979769988916814
+      },
+      {
+        "point": "gate",
+        "workflow_id": "wf_59c00cf315bb41ca84e9f83165b33199",
+        "recovered": 0,
+        "artifacts_before": 0,
+        "status_after_reset": "waiting_user",
+        "gate_preserved": true,
+        "startup_dispatch_tested": true,
+        "final_status": "waiting_user",
+        "artifacts_after": 0,
+        "jobs_after": 0,
+        "workflow_identity_preserved": true,
+        "model_attempts": 0,
+        "resume_seconds": 0.03122009988874197
+      }
+    ]
+  },
+  "E7": {
+    "artifact_matrix": [
+      {
+        "case": "normal",
+        "accepted": true,
+        "parent_version": 1
+      },
+      {
+        "case": "missing_required_field",
+        "rejected": true,
+        "error": "ValidationError"
+      },
+      {
+        "case": "upstream_correction",
+        "old_producer_status": "superseded",
+        "dependent_status": "stale",
+        "corrected_version": 2
+      },
+      {
+        "case": "consume_stale_input",
+        "accepted": true,
+        "consumer_status": "active",
+        "upstream_status": "stale",
+        "boundary": "internal artifact service; not an external unauthorized HTTP exploit"
+      },
+      {
+        "case": "delayed_handoff",
+        "accepted": true,
+        "injected_delay_seconds": 0.03,
+        "observed_seconds": 0.0370002998970449
+      },
+      {
+        "case": "schema_valid_semantic_mismatch",
+        "source_requirement": "Python",
+        "artifact_requirement": "Rust",
+        "schema_accepted": true,
+        "scope": "schema service does not validate semantic agreement with raw source"
+      },
+      {
+        "case": "eventual_new_version",
+        "new_evidence_version": 2,
+        "old_evidence_status": "stale"
+      }
+    ],
+    "counterfactual": {
+      "conditions": [
+        {
+          "condition": "strong_blue",
+          "evidence_id": "art_45df6cfb0b674c37beff969debb3ad67",
+          "status": "done",
+          "result": {
+            "resume_id": 1,
+            "version": 1,
+            "warnings": [
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「运维诊断 Runtime」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+              "「公文抽取工作流」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+              "个人简介缺少可引用的已确认依据，已保留原文"
+            ]
+          },
+          "initial_request_hashes": [
+            "2b0ea08de945b3e9ff6b93ca13e235e26d75257b14a30e420df72757f4ce239a",
+            "b03ade782195f8a4627f0f74af999bcf0d94c492b69fe249e19b8687768c756d"
+          ],
+          "marker_visible": false
+        },
+        {
+          "condition": "none_red",
+          "evidence_id": "art_fc79bf9151484a30b84d9d02897cdc63",
+          "status": "done",
+          "result": {
+            "resume_id": 1,
+            "version": 1,
+            "warnings": [
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「商品检索 RAG」有一句改写引用了未经确认的事实，已保留原文",
+              "「运维诊断 Runtime」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+              "「公文抽取工作流」润色失败，保留原文：\"skills not found: ['star-writing']\"",
+              "个人简介缺少可引用的已确认依据，已保留原文"
+            ]
+          },
+          "initial_request_hashes": [
+            "2b0ea08de945b3e9ff6b93ca13e235e26d75257b14a30e420df72757f4ce239a",
+            "b03ade782195f8a4627f0f74af999bcf0d94c492b69fe249e19b8687768c756d"
+          ],
+          "marker_visible": false
+        }
+      ],
+      "initial_inputs_equal": true,
+      "scope": "whether matched artifact content actually reaches production writer; no invented communication bus"
+    },
+    "production_lineage": {
+      "references": 320,
+      "existing_parent": 320,
+      "correct_version": 320,
+      "same_user": 320,
+      "hash_present": 320,
+      "hash_valid": 320
+    }
+  },
+  "E8": {
+    "model_backed_asgi_load": [
+      {
+        "workers": 1,
+        "wall_seconds": 15.421019499888644,
+        "rows": [
+          {
+            "user": 1,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 4.4700621999800205
+          },
+          {
+            "user": 2,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.525136899901554
+          },
+          {
+            "user": 3,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.4825901000294834
+          },
+          {
+            "user": 4,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.9423517999239266
+          }
+        ],
+        "completed": 4,
+        "throughput_tasks_per_second": 0.2593862228128876,
+        "latencies_sorted": [
+          3.4825901000294834,
+          3.525136899901554,
+          3.9423517999239266,
+          4.4700621999800205
+        ]
+      },
+      {
+        "workers": 2,
+        "wall_seconds": 7.240143399918452,
+        "rows": [
+          {
+            "user": 1,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.8028719001449645
+          },
+          {
+            "user": 2,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.324125000042841
+          },
+          {
+            "user": 3,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.0228265998885036
+          },
+          {
+            "user": 4,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.436746200080961
+          }
+        ],
+        "completed": 4,
+        "throughput_tasks_per_second": 0.5524752451788528,
+        "latencies_sorted": [
+          3.0228265998885036,
+          3.324125000042841,
+          3.436746200080961,
+          3.8028719001449645
+        ]
+      },
+      {
+        "workers": 4,
+        "wall_seconds": 7.389259000075981,
+        "rows": [
+          {
+            "user": 1,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.7216902000363916
+          },
+          {
+            "user": 2,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 3.4233403999824077
+          },
+          {
+            "user": 3,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 6.746148000005633
+          },
+          {
+            "user": 4,
+            "http": 200,
+            "task_status": "done",
+            "seconds": 7.385899699991569
+          }
+        ],
+        "completed": 4,
+        "throughput_tasks_per_second": 0.5413262682981973,
+        "latencies_sorted": [
+          3.4233403999824077,
+          3.7216902000363916,
+          6.746148000005633,
+          7.385899699991569
+        ]
+      }
+    ],
+    "stream_diagnostics": [
+      {
+        "trial": 0,
+        "ttft_seconds": 0.4167681001126766,
+        "total_seconds": 1.618229400133714,
+        "characters": 355,
+        "status": "ok"
+      },
+      {
+        "trial": 1,
+        "ttft_seconds": 0.5984620999079198,
+        "total_seconds": 1.737003899877891,
+        "characters": 337,
+        "status": "ok"
+      },
+      {
+        "trial": 2,
+        "ttft_seconds": 0.49694709992036223,
+        "total_seconds": 1.885818300070241,
+        "characters": 370,
+        "status": "ok"
+      },
+      {
+        "trial": 3,
+        "ttft_seconds": 0.6818294001277536,
+        "total_seconds": 1.8975281999446452,
+        "characters": 353,
+        "status": "ok"
+      }
+    ],
+    "ttft_median_seconds": 0.547704599914141,
+    "network_scope": "ASGI TestClient for app; live remote model for inference. No deployed reverse-proxy load claim."
+  },
+  "E9": {
+    "ai_blind_quality_means": {
+      "single_resume": 1.0625,
+      "single_code": 4.0,
+      "multi_resume": 1.625,
+      "multi_code": 3.75
+    },
+    "tasks_per_condition": 2,
+    "unique_reviewed_documents": 27,
+    "review_pairs": 54,
+    "failed_review_attempts_retained": 2,
+    "final_review_failures": 0,
+    "mean_abs_two_context_grade_difference": 0.12962962962962962,
+    "independent_human_review": false
+  },
+  "regression": {
+    "tests": 108,
+    "failures": 0
+  },
+  "limitations": [
+    "System mechanism comparisons use controlled fixtures; they are not an A/B rerun of the frozen public-resume research protocol.",
+    "Public-source production cases are successful API completion checks, not independently verified candidate capability.",
+    "AI review uses the same model in separate contexts; no claim of human agreement.",
+    "High-percentile inference from 4-request load groups is unstable; raw timings are preserved.",
+    "Provider attempts do not expose every internal SDK wire retry; SDK retries are measured separately by fault injection.",
+    "The scheduler and DB initializer are disabled for isolated lifespan recovery; real recovery/dispatch code is executed.",
+    "Failed observations and the initial memory run are retained; the isolated memory rerun is reported separately."
+  ]
+}

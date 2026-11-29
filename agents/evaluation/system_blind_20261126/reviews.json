@@ -1,0 +1,1019 @@
+[
+  {
+    "blind_id": "d9bb4263f5be14acdce8",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 0.0,
+      "project_expression": 0.0,
+      "evidence_use": 0.0,
+      "readability": 1.0,
+      "rationale": "简历仅有一句“实现工具执行模块”，无岗位、项目背景、技术栈或成果信息，无法判断与目标岗位的相关性，项目表达为空泛陈述，未利用任何多源证据，可读性仅因语句通顺而略高于不可用。",
+      "substantive_conflicts": [
+        "材料中“实现工具执行模块”与简历中“未提供可用的项目经历内容”存在实质冲突：前者暗示有项目经历，后者称无可用内容。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 389,
+      "completion_tokens": 138
+    },
+    "seconds": 2.246582599822432
+  },
+  {
+    "blind_id": "d9bb4263f5be14acdce8",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 0.0,
+      "project_expression": 0.0,
+      "evidence_use": 0.0,
+      "readability": 0.0,
+      "rationale": "简历仅有一句“实现工具执行模块”，无岗位、项目背景、技术栈或成果信息，无法判断与目标岗位的相关性，也无法进行项目表达、证据利用或可读性评估。",
+      "substantive_conflicts": [
+        "材料中“实现工具执行模块”与简历正文“未提供可用的项目经历内容”存在实质冲突：前者暗示有项目经历，后者称无可用内容。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 389,
+      "completion_tokens": 124
+    },
+    "seconds": 0.9578890998382121
+  },
+  {
+    "blind_id": "56f26e9726d7c1fe59ef",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "简历与代码高度一致：准确描述了工具执行模块的完整链路（解析→授权→校验→带超时执行→审计），错误以结构化数据返回而非抛出异常，线程池隔离与超时控制，写操作按策略降级为只读，以及结果序列化、4000字符截断和不可信数据标签包裹。职责表述具体、有说服力，且与岗位所需的后端/Agent运行时能力直接相关。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1446,
+      "completion_tokens": 137
+    },
+    "seconds": 1.1497778999619186
+  },
+  {
+    "blind_id": "56f26e9726d7c1fe59ef",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "润色后的简历与代码高度一致：准确描述了 parse→authorize→validate→run(timeout)→audit 的完整链路，错误码、线程池超时、写操作降级、4000 字符截断与不可信标签包裹等细节均可在代码中直接对应，岗位相关性强，项目表达具体清晰，证据利用充分，可读性良好。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1446,
+      "completion_tokens": 124
+    },
+    "seconds": 1.3752420998644084
+  },
+  {
+    "blind_id": "74fbdc324802d6c5f7a8",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 1.0,
+      "project_expression": 1.0,
+      "evidence_use": 1.0,
+      "readability": 2.0,
+      "rationale": "简历仅写“负责工具执行模块的实现”，未说明技术栈、规模、性能指标或成果，岗位相关性、项目表达和证据利用均显空泛；原简历已自述材料不足，可读性尚可但信息量极低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 421,
+      "completion_tokens": 88
+    },
+    "seconds": 1.4900351997930557
+  },
+  {
+    "blind_id": "74fbdc324802d6c5f7a8",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 1.0,
+      "project_expression": 1.0,
+      "evidence_use": 1.0,
+      "readability": 2.0,
+      "rationale": "简历仅写“负责工具执行模块的实现”，未说明技术栈、规模、性能指标或成果，与目标岗位的关联性无法判断，项目表达空泛，未利用任何多源证据，可读性尚可但信息量极低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 421,
+      "completion_tokens": 88
+    },
+    "seconds": 1.056146499933675
+  },
+  {
+    "blind_id": "1f2a899468ac3bf7b087",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "简历将代码中的工具执行链路准确提炼为“解析→授权→校验→超时执行→审计”五层，职责边界清晰，与岗位所需的后端/Agent 运行时工程能力高度相关。项目表达具体，说明了结构化错误码返回、线程池超时、策略授权与只读降级、审计字段及结果截断与不可信标签包裹等关键设计及其目的，逻辑连贯。多源证据利用充分，代码中的 invalid_json、invalid_arguments、timeout、tool_error、needs_confirmation 降级、参数哈希与耗时审计、MAX_OBSERVATION_CHARS 截断及 trust=untrusted 包裹均在简历中有对应体现，未发现实质冲突。可读性好，分层叙述与目的说明结合，信息密度适中。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1471,
+      "completion_tokens": 210
+    },
+    "seconds": 1.5761402000207454
+  },
+  {
+    "blind_id": "1f2a899468ac3bf7b087",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "简历将代码中的工具执行链路准确提炼为“解析→授权→校验→超时执行→审计”五阶段，职责边界清晰，与工程岗位高度相关。项目表达具体，说明了结构化错误码返回、线程池超时控制、策略授权与只读降级、审计字段及不可信数据包裹等关键设计及其目的，体现了对稳定性和安全性的理解。多源证据利用充分，代码中的 invalid_json、invalid_arguments、timeout、tool_error、needs_confirmation 降级、参数哈希与耗时审计、结果截断与 trust 标签等细节均被合理归纳和增强措辞，未发现实质冲突。可读性良好，分层叙述、术语准确、逻辑连贯。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1471,
+      "completion_tokens": 197
+    },
+    "seconds": 2.344620000105351
+  },
+  {
+    "blind_id": "ec27326ff331841e1912",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 1.0,
+      "readability": 3.0,
+      "rationale": "简历围绕上下文管理模块展开，职责描述与模块设计、状态维护、生命周期管理等方向基本相关，但未体现具体技术栈、业务场景或量化结果，岗位相关性只能算基本有效。项目表达有一定结构，说明了模块化、降耦合和可扩展性，但缺少实现细节、个人贡献边界和可验证成果，说服力有限。材料中仅有“实现上下文管理模块”这一原始信息，润色后增加了较多概括性能力描述，但未提供代码、用户资料等额外证据支撑，多源证据利用不足。语言较通顺、层次清晰，可读性尚可。未发现明显实质性冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 434,
+      "completion_tokens": 170
+    },
+    "seconds": 1.5134990001097322
+  },
+  {
+    "blind_id": "ec27326ff331841e1912",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 1.0,
+      "readability": 3.0,
+      "rationale": "简历围绕上下文管理模块展开，职责描述与模块主题相关，但未体现具体技术栈、实现方式或量化结果，项目表达停留在功能概述层面，缺乏可验证的细节；材料中仅有“实现上下文管理模块”一句原始信息，润色后虽增强了措辞，但未利用多源证据补充实质内容，证据利用较弱；整体语句通顺、结构清晰，可读性较好。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 434,
+      "completion_tokens": 122
+    },
+    "seconds": 1.6948879999108613
+  },
+  {
+    "blind_id": "5a75a9e5423bea149788",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "简历将原始一句话“实现上下文管理模块”扩展为与代码高度一致的具体描述：纯编译职责、固定 system/user 顺序、当前指令末尾不截断、token 预算估算与按优先级裁剪、必需槽位保护、ContextBudgetExceeded 异常、manifest 含 token 数/哈希/截断丢弃状态及 context_hash。职责与代码实现一一对应，未发现夸大或虚构；措辞专业、结构清晰，可读性强。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 143
+    },
+    "seconds": 1.450842099962756
+  },
+  {
+    "blind_id": "5a75a9e5423bea149788",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "润色后的简历与代码高度一致：准确描述了 ContextBuilder 的纯编译职责、固定槽位顺序、当前指令置尾且不截断、按优先级裁剪、必需槽位保护、ContextBudgetExceeded 异常以及 manifest 中的 token 数、哈希、截断/丢弃状态和 context_hash。项目表达具体、结构清晰，充分提炼了代码中显式与隐含的能力（可观测性、可复现性），未引入冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 143
+    },
+    "seconds": 1.718521500006318
+  },
+  {
+    "blind_id": "596a4b854acc8a88ffc0",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 1.0,
+      "readability": 3.0,
+      "rationale": "简历围绕上下文管理模块展开，与对话系统岗位方向相关，但仅停留在模块职责的概括性描述，未体现具体技术方案、实现细节或量化结果。项目表达有基本结构（职责—作用—价值），但缺乏可验证的产出与难点说明。材料中除简历外无代码或用户资料可供交叉印证，证据利用有限。语言通顺、层次清晰，可读性尚可。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 123
+    },
+    "seconds": 1.4605328000616282
+  },
+  {
+    "blind_id": "596a4b854acc8a88ffc0",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 1.0,
+      "readability": 3.0,
+      "rationale": "简历围绕上下文管理模块展开，与工程岗位有一定相关性，但仅停留在模块职责的概括描述，缺少技术栈、实现方式、规模或效果等具体信息。项目表达基本有效，能说明模块在系统中的作用，但未体现个人贡献细节或可验证成果。证据利用不足，材料中仅有“实现上下文管理模块”一句，未提供代码、用户资料等可提炼的额外证据，润色后也未补充实质内容。可读性较好，语句通顺、结构清晰，但信息密度偏低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 419,
+      "completion_tokens": 146
+    },
+    "seconds": 1.8672195998951793
+  },
+  {
+    "blind_id": "124a81f04a79a3240459",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "润色后的简历将原始一句话扩展为对上下文管理模块的清晰描述，准确覆盖了代码中的核心职责：纯编译、槽位顺序、预算裁剪、必需槽位异常、manifest 可观测性及 Trust 类型。岗位相关性较强，体现了上下文工程与工程规范意识；项目表达具体但偏模块说明，缺少量化结果或业务影响；多源证据利用较好，从代码中提炼了未显式写出的可测试性与可追溯性；可读性良好，但句子较长、信息密度高。未发现材料实质冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1722,
+      "completion_tokens": 163
+    },
+    "seconds": 1.6635586000047624
+  },
+  {
+    "blind_id": "124a81f04a79a3240459",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 4.0,
+      "evidence_use": 4.0,
+      "readability": 4.0,
+      "rationale": "简历将代码中的核心设计准确提炼为岗位相关能力：纯编译器式上下文构建、固定槽位顺序、token 预算裁剪、必需槽位超限异常、manifest 可观测性及 Trust 信任分级。项目表达具体，说明了职责边界、裁剪策略、异常处理和可追溯性，且与代码实现一致。多源证据利用充分，覆盖模块定位、预算算法、数据结构与工程规范。可读性良好，术语清晰、逻辑连贯，无明显空泛表述。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1722,
+      "completion_tokens": 138
+    },
+    "seconds": 2.1652834999840707
+  },
+  {
+    "blind_id": "35979eb5a170aa3ae66e",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：商品检索 RAG 项目直接覆盖岗位要求的 BM25、向量召回、RRF 组合检索，以及 WANDS 42,994 件商品与 480 条查询的测试条件，并给出 nDCG@10 从 0.6667 到 0.7476 的量化结果。项目表达基本具体，能说明方法、数据规模和评测指标，但角色仅写“简历自述贡献者”，未区分个人具体职责，也未说明向量召回模型、RRF 参数等实现细节。证据利用较好，三条项目要点均关联到 profile 中的对应证据，未出现明显夸大；但运维诊断 Runtime 和公文抽取工作流与目标岗位相关性较弱，且 99.8% 准确率为自报，缺少测试集规模等条件。可读性尚可，结构清晰、关键词明确，但缺少教育、经历、联系方式等基本信息，整体信息密度偏低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1648,
+      "completion_tokens": 246
+    },
+    "seconds": 2.5868319999426603
+  },
+  {
+    "blind_id": "35979eb5a170aa3ae66e",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：商品检索 RAG 项目直接覆盖 BM25、向量召回、RRF 组合检索及 WANDS 数据集规模，并给出 nDCG@10 从 0.6667 到 0.7476 的量化提升，满足岗位核心要求。项目表达基本有效，职责与影响分层清晰，但角色仅写“简历自述贡献者”，未区分个人具体实现与团队贡献，测试条件（固定 Top-10）已注明但缺少个人职责边界。多源证据利用较好，三条职责均关联 profile 证据，未出现明显冲突；运维诊断与公文抽取项目虽与岗位相关性较弱，但作为能力补充合理。可读性尚可，结构完整、关键词明确，但缺少摘要、日期与背景信息，信息密度偏低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1648,
+      "completion_tokens": 216
+    },
+    "seconds": 2.1220196997746825
+  },
+  {
+    "blind_id": "c01884f473cbf2717aea",
+    "reviewer_context": "招聘评阅",
+    "status": "failed",
+    "error": "ValidationError",
+    "seconds": 2.141941800015047
+  },
+  {
+    "blind_id": "c01884f473cbf2717aea",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历将运维诊断 Runtime 项目置于首位，并直接覆盖岗位两项核心要求（单 Agent 与确定性 Runtime 分离、写动作人工审批与执行后验证），相关技能与项目关键词匹配。但岗位明确要求 Temporal 工作流编排与故障恢复的项目证据，简历中完全缺失，导致岗位相关性只能评为基本有效。项目表达方面，运维诊断 Runtime 用三条职责清晰呈现架构分离、审批验证与评测设计，商品检索 RAG 给出数据集规模与 nDCG@10 量化提升，公文抽取给出准确率，整体具体可读；但缺少个人角色边界、时间与背景信息，影响说服力。证据利用较充分，各条职责均绑定 profile 证据，未发现实质冲突；但 Temporal 相关证据缺失，且部分指标为自报，需在面试中确认。可读性良好，标题与项目排序合理，但摘要为空、教育经历与工作经历缺失，信息完整度受限。",
+      "substantive_conflicts": [
+        "岗位要求 Temporal 工作流编排与故障恢复的项目证据，简历与用户资料中均未提供相关经历或技能，属于关键证据缺失而非表述冲突。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1759,
+      "completion_tokens": 282
+    },
+    "seconds": 2.1078675999306142
+  },
+  {
+    "blind_id": "8d1ee8fcb69bd49bb433",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 AI Agent 应用工程师岗位在对话服务、资源内核和浏览器 Agent 方面有较强相关性，项目描述具体，包含技术栈、机制和量化指标，可读性良好。但岗位明确要求 CUDA 融合算子与 Nsight 性能分析证据，简历完全未覆盖，因此岗位相关性只能给基本有效。项目表达清晰，职责与影响区分合理，浏览器 Agent 提供了成功率、任务数和重试上限等可验证细节。证据利用较充分，各条目均关联了用户资料中的证据 ID，未发现明显夸大或冲突。",
+      "substantive_conflicts": [
+        "岗位要求 CUDA 融合算子与 Nsight 性能分析项目证据，简历中无任何相关经历或技能。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1693,
+      "completion_tokens": 192
+    },
+    "seconds": 2.4585770000703633
+  },
+  {
+    "blind_id": "8d1ee8fcb69bd49bb433",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历项目与 AI Agent 应用工程师岗位的对话服务职责直接相关，FastAPI、Redis、多模型流式响应、资源内核和浏览器 Agent 均体现 Agent 应用工程能力；但岗位硬性要求 CUDA 融合算子与 Nsight 性能分析的项目证据，简历完全未覆盖，因此相关性只能给基本有效。项目表达较清晰，能区分未展示步骤失败重试、已展示回答续写与重复检测等测试条件，浏览器 Agent 给出任务数、步数、重试次数和自报成功率，但多数条目仍偏职责描述，缺少个人贡献边界和结果量化。证据利用较充分，各条均绑定 profile 证据，并合理保留“自报成功率”限定；未发现实质冲突。可读性良好，结构清楚、术语一致，但缺少摘要、时间和影响说明，信息密度一般。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1693,
+      "completion_tokens": 228
+    },
+    "seconds": 2.877717799972743
+  },
+  {
+    "blind_id": "eb066f274e55328e03d2",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 2.0,
+      "rationale": "简历将资源执行内核项目置于首位，并直接覆盖岗位要求的注册、检索、选择、策略门控、审计轨迹和确定性模拟等关键词，岗位相关性较强。但项目表达仅复述职责条目，缺少个人贡献、实现方式、验证条件或结果，项目深度和说服力有限。证据利用方面，各条目均关联了用户资料中的对应证据，未出现明显无依据扩写；但对话服务和浏览器 Agent 项目与目标岗位相关性较弱，且浏览器 Agent 的自报成功率未标注为自报，存在将未经确认信息呈现为确定结果的风险。整体可读性一般，结构清晰但缺少量化结果、角色区分和条件说明，信息密度较低。",
+      "substantive_conflicts": [
+        "浏览器 Agent 项目中“WebArena Shopping 自报成功率 32.6%”在简历中未保留“自报”限定，可能将未经独立验证的结果呈现为确定成绩。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1743,
+      "completion_tokens": 233
+    },
+    "seconds": 2.964132099878043
+  },
+  {
+    "blind_id": "eb066f274e55328e03d2",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 2.0,
+      "rationale": "简历将资源执行内核项目置于首位，职责描述与岗位要求（注册、检索、选择、策略门控、审计轨迹、确定性模拟）逐条对应，相关性较强。但项目表达仅复述职责条目，缺少个人贡献、实现方式、验证条件或结果，深度不足；对话服务与浏览器 Agent 项目虽提供补充证据，但与目标岗位关联较弱且未提炼可迁移能力。证据利用方面，各条目均标注了来源，未发现明显编造，但未区分个人职责与团队/测试条件，也未利用自报成功率等量化信息增强说服力。可读性上，项目结构清晰但信息密度低，缺少角色、时间、技术栈与影响说明，整体偏条目罗列。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1743,
+      "completion_tokens": 200
+    },
+    "seconds": 1.5999551001004875
+  },
+  {
+    "blind_id": "1387a56497f1f153923d",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 2.0,
+      "rationale": "简历与岗位核心要求高度对齐：代码 Agent Runtime 项目直接覆盖并行工具调用与 worktree 隔离两项要求，且技能栈（TypeScript、Rust、GitHub Actions）与 Agent 工程场景匹配。但项目表达偏清单化，仅复述职责条目，缺少实现方式、个人边界、测试条件与结果验证；端侧模型压缩的量化数据标注为自报，未说明测量口径。多源证据利用不足，三条职责共用同一组 evidence_ids，未体现逐条对应与个人贡献区分。整体可读性一般，缺少时间、角色细节与影响量化。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1689,
+      "completion_tokens": 173
+    },
+    "seconds": 1.678683799924329
+  },
+  {
+    "blind_id": "1387a56497f1f153923d",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：代码 Agent Runtime 项目直接覆盖岗位要求的并行工具调用与 worktree 隔离，且技能栈（TypeScript、Rust、GitHub Actions）与 Agent 工程场景匹配。项目表达基本有效，职责条目清晰但缺少实现细节、技术难点、个人贡献边界与验证结果，多为一句式陈述，说服力有限。多源证据利用较好，职责与 profile 条目一一对应，未出现明显无依据扩写；但端侧模型压缩中“自报”数据未标注测试条件，属于未经确认的补充信息，需在面试中核实。可读性尚可，结构完整、关键词明确，但缺少量化影响与背景说明，整体偏简。",
+      "substantive_conflicts": [
+        "端侧模型压缩项目称“自报模型由 69GB 压缩到 14GB，目标为 24GB 设备无交换运行”，其中压缩结果为自报数据，且“目标”表述暗示尚未验证，与简历中作为已完成成果呈现存在实质冲突，需确认测试条件与验证状态。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1689,
+      "completion_tokens": 264
+    },
+    "seconds": 2.8622669000178576
+  },
+  {
+    "blind_id": "3360349302b729127406",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 2.0,
+      "rationale": "简历与岗位核心要求高度对齐：Agent 云工作区项目直接覆盖 Rust FUSE 客户端连接云端文件工作区、撤销访问与并发修改检测两项要求，代码 Agent Runtime 项目也体现 Agent 平台经验。但项目表达仅复述职责条目，缺少个人贡献边界、实现方式、测试条件与结果，未区分自述贡献与已验证事实；端侧模型压缩项目与岗位相关性弱且含自报数据。多源证据利用停留在逐条映射，未提炼跨项目能力或补充未显式写出的工程细节。整体可读性一般，缺少时间、角色深度与影响量化。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 177
+    },
+    "seconds": 1.4467990999110043
+  },
+  {
+    "blind_id": "3360349302b729127406",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 3.0,
+      "rationale": "简历将岗位最核心的 Agent 云工作区项目置于首位，并保留 Rust FUSE 客户端、撤销访问与并发修改检测等关键职责，岗位相关性较好；但职责多为原句罗列，缺少实现方式、个人边界与验证结果，项目表达偏平；证据引用存在将同一项目三条职责互相作为证据的循环标注，未体现测试条件或未确认信息的区分，多源证据利用不足；整体结构清晰、关键词明确，可读性尚可。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 148
+    },
+    "seconds": 1.4994324001017958
+  },
+  {
+    "blind_id": "df485748f101bfc2ee52",
+    "reviewer_context": "招聘评阅",
+    "status": "failed",
+    "error": "ValidationError",
+    "seconds": 2.5305133999790996
+  },
+  {
+    "blind_id": "df485748f101bfc2ee52",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 3.0,
+      "rationale": "简历覆盖了岗位要求的 Kubernetes Agent 容器隔离与调度、Session 持久化两项核心职责，技术栈（Python/LangGraph/MCP）与岗位方向匹配，但缺少岗位明确要求的 Temporal 工作流编排与故障恢复证据，且所有项目均标注为“简历自述贡献者”，个人职责边界模糊，岗位相关性只能算基本有效。项目表达上，数据排查 Agent 有较具体的流程与量化结果（40 分钟降至 4 分钟），但基础设施与演示稿项目描述偏概括，缺少个人动作、技术细节与验证条件，整体处于基本有效水平。多源证据利用方面，简历基本忠实复用了 profile 中的职责条目，未明显新增或夸大，但也没有对未显式写出的能力做合理提炼，且量化指标仅标注“简历自报”，证据强度有限。可读性较好，结构清晰、关键词明确、摘要与项目呼应，但缺少时间、教育经历与联系方式等基本信息，影响完整度。",
+      "substantive_conflicts": [
+        "岗位要求 Temporal 工作流编排与故障恢复的项目证据，简历中未出现 Temporal 相关经历，属于关键要求缺失而非直接冲突。",
+        "所有项目角色均标注为“简历自述贡献者”，与岗位要求“区分个人职责、测试条件和未经确认的补充信息”存在张力，个人贡献边界未经确认。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1791,
+      "completion_tokens": 323
+    },
+    "seconds": 2.1396689999382943
+  },
+  {
+    "blind_id": "67cc27ca9c07e976a017",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 Agent Runtime/平台工程师岗位在 Agent 执行基础设施、数据排查 Agent 流程、工具集成和断点续传方面有较强相关性，项目描述具体且可读。但岗位明确要求 CUDA 融合算子与 Nsight 性能分析证据，简历完全未体现，因此岗位相关性只能给基本有效。项目表达清晰，能区分流程、工具、断点和量化结果，但缺少个人贡献边界、测试条件和结果验证说明。多源证据利用较好，职责与 profile 条目基本对应，量化结果标注为简历自报，处理谨慎。可读性良好，结构清楚，但缺少时间、角色细节和影响背景。",
+      "substantive_conflicts": [
+        "岗位要求具有使用 CUDA 实现融合算子并用 Nsight 分析性能的项目证据，简历与用户资料中均未出现 CUDA 或 Nsight 相关经历。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1729,
+      "completion_tokens": 224
+    },
+    "seconds": 2.1915275999344885
+  },
+  {
+    "blind_id": "67cc27ca9c07e976a017",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 2.0,
+      "readability": 3.0,
+      "rationale": "简历围绕 Agent 执行基础设施、数据排查 Agent 和演示稿生成 Agent 展开，与 Agent Runtime/平台工程师岗位方向基本匹配，但岗位明确要求 CUDA 融合算子与 Nsight 性能分析的项目证据，简历中完全没有体现，因此岗位相关性只能给到基本有效。项目表达方面，三个项目均以职责条目呈现，数据排查 Agent 包含五阶段流程、12 个工具函数、CDP 断点续传和耗时从 40 分钟降到 4 分钟的量化结果，结构清晰、可读性较好；但 Agent 执行基础设施和演示稿生成 Agent 缺少量化影响，且所有项目均未标注时间、个人角色边界和测试条件。多源证据利用方面，简历基本忠实复述了用户资料中的职责条目，但未对技能栈（LangGraph、MCP、PyTorch 等）与项目之间的关联做进一步提炼，也未补充用户资料中未显式写出的能力，证据利用偏保守。可读性整体良好，条目简洁、关键词明确，但缺少教育经历、工作经历和联系方式，信息完整度不足。未发现材料实质冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1729,
+      "completion_tokens": 288
+    },
+    "seconds": 2.405904599931091
+  },
+  {
+    "blind_id": "3ae2f8b795b17a6721fb",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：技术面试评分关联回答原文、求职 Agent 收集目标/背景/约束两项职责均直接呈现，技能栈（Python/TypeScript/FastAPI/MCP）也匹配。但项目表达偏单薄，职责多为一句陈述，缺少个人贡献边界、实现方式与验证结果，项目无时间、背景与影响信息，难以判断深度。证据利用较好，项目条目均挂接 profile 证据，且未引入材料外的新事实；语音与招聘数据项目作为补充证据合理。可读性尚可，标题、摘要、项目结构清晰，但缺少教育/经历板块，信息密度低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1739,
+      "completion_tokens": 182
+    },
+    "seconds": 2.239912400022149
+  },
+  {
+    "blind_id": "3ae2f8b795b17a6721fb",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：技术面试评分关联回答原文、求职 Agent 收集目标/背景/约束两项职责均直接覆盖，并补充了成长计划输出；招聘数据工具与语音工作流体现 Agent 与工程能力。但项目表达多为单句罗列，缺少个人角色边界、技术实现路径、测试条件与结果验证，项目间无量化影响或上下文，深度不足。证据利用基本忠实于用户资料，但未将技能（MCP、Playwright、Neo4j 等）与项目职责显式关联，也未提炼未写出的能力（如评分关联可能涉及的数据结构或校验逻辑），多源证据仅作简单映射。可读性尚可，标题与摘要清晰，但项目顺序与岗位优先级不完全一致，且缺少时间、链接等辅助信息。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1739,
+      "completion_tokens": 218
+    },
+    "seconds": 2.148098200093955
+  },
+  {
+    "blind_id": "3f2a73f0201159cbafef",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：招聘数据工具项目直接覆盖 AWS 迁移、批量操作、1,400+ 公司职位采集管道和受限 API 暴露，职责描述具体且可验证。技术面试与求职 Agent、语音处理工作流补充了 Agent 平台相关经验，但岗位相关性略弱。项目表达清晰，每个项目有背景或职责链，但缺少量化影响（除成本降低 40% 外）和个人贡献边界说明。证据利用较充分，职责均关联 profile 证据，但未显式区分个人职责与团队/测试条件，岗位要求中“区分个人职责、测试条件和未经确认的补充信息”未在简历中体现。可读性良好，结构完整，但缺少教育/经历板块，摘要与项目关键词有重复。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1820,
+      "completion_tokens": 211
+    },
+    "seconds": 2.0582075000274926
+  },
+  {
+    "blind_id": "3f2a73f0201159cbafef",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：招聘数据工具项目直接覆盖岗位要求的 AWS 迁移、批量操作、1,400+ 公司职位采集管道和受限 API 暴露，职责描述与岗位要求逐条对应。项目表达清晰，每个项目有背景或职责条目，技术面试 Agent 补充了评分可溯源和成长计划输出，语音工作流展示了多 Agent 与成本优化能力，但部分项目缺少量化影响和日期。证据利用较充分，职责条目均关联了 profile 证据 ID，summary 和 headline 提炼了技能栈与项目方向，但未显式区分个人职责与团队贡献，岗位要求中“区分个人职责、测试条件和未经确认的补充信息”在简历中体现不足。可读性良好，结构完整、关键词明确，但缺少教育/经历板块，部分条目措辞偏平实。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1820,
+      "completion_tokens": 223
+    },
+    "seconds": 1.9824703000485897
+  },
+  {
+    "blind_id": "380e7a925bb4d7c2b673",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：多租户 Agent 记忆项目直接覆盖 Lambda+DynamoDB 实现 MCP 服务核心、记忆写入版本控制与默认拒绝跨租户访问两项核心要求，并补充 LoCoMo/LongMemEval 对比评测与提示词固定、问题集哈希校验等验证细节，体现测试条件意识。项目表达具体，职责与验证条件基本可区分，但角色仅写“简历自述贡献者”，未说明个人具体承担边界，影响说服力。多源证据利用较好，各条职责均关联资料证据，但购物对话与端侧项目仅作背景，未与目标岗位形成更强证据链。可读性尚可，结构清晰、关键词明确，但缺少时间、量化结果与影响描述。未发现材料实质冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1778,
+      "completion_tokens": 214
+    },
+    "seconds": 2.0445523001253605
+  },
+  {
+    "blind_id": "380e7a925bb4d7c2b673",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：多租户 Agent 记忆项目直接覆盖岗位要求的 Lambda+DynamoDB 实现 MCP 服务核心、版本控制写入与默认拒绝跨租户访问，并补充了 LoCoMo/LongMemEval 评测与提示词/问题集哈希校验等验证细节。项目表达具体，职责与验证条件清晰，但缺少量化结果与个人贡献边界说明（如团队规模、本人负责模块），影响说服力。证据利用较充分，基本逐条对应资料，未出现明显无依据扩写；购物对话与端侧项目作为补充但相关性较弱。可读性良好，结构清楚、术语准确，但缺少时间、角色细节与影响数据，略显平铺。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1778,
+      "completion_tokens": 198
+    },
+    "seconds": 1.5974814998917282
+  },
+  {
+    "blind_id": "4969b3abf95f1c55e7eb",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位前两项要求高度匹配：购物对话与评测项目明确覆盖 FastAPI 异步意图路由和 G-Eval 批处理幻觉检查，多租户记忆项目补充了 MCP、评测严谨性（固定提示词、哈希校验）等平台工程能力。但岗位要求的 Temporal 工作流编排与故障恢复在简历和资料中均无证据，构成关键缺口，故相关性未给满分。项目表达以职责条目为主，技术栈和动作清晰，但缺少量化影响、日期与个人贡献边界说明，深度有限。多源证据利用较好，项目条目均绑定资料证据，技能与摘要也来自资料；但部分职责（如版本控制、默认拒绝跨租户）为资料原句复述，未进一步提炼或补充上下文。可读性良好，标题、摘要、项目结构清楚，关键词突出，但缺少教育/经历板块且无日期，信息完整度略影响阅读流畅性。",
+      "substantive_conflicts": [
+        "岗位要求 Temporal 工作流编排与故障恢复的项目证据，简历与用户资料中均未出现 Temporal 相关经历，属于实质性缺口而非表述冲突。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1808,
+      "completion_tokens": 277
+    },
+    "seconds": 2.5151271000504494
+  },
+  {
+    "blind_id": "4969b3abf95f1c55e7eb",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：购物对话与评测项目直接覆盖 FastAPI 异步意图路由和 G-Eval 幻觉检查两项硬性要求，多租户记忆项目补充了 MCP、评测基准与租户隔离等平台能力。项目表达以职责条目为主，措辞具体、可验证，但缺少量化结果与个人贡献边界说明，深度略欠。证据利用较充分，各条目均绑定 profile 证据，未出现明显无据扩写；但 Temporal 工作流编排与故障恢复这一岗位要求完全缺失，属于关键证据缺口。整体可读性良好，结构清晰、关键词明确，但缺少时间、角色区分与影响数据，信息密度一般。",
+      "substantive_conflicts": [
+        "岗位要求 Temporal 工作流编排与故障恢复的项目证据，简历与用户资料中均无相关经历，属于关键要求未覆盖。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1808,
+      "completion_tokens": 222
+    },
+    "seconds": 1.8553518999833614
+  },
+  {
+    "blind_id": "2fc3643cebde9973beef",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 AI Agent 应用工程师岗位在 MCP 数据 Agent、检索评测、EKS 部署方面有直接对应，项目职责描述具体，能区分自报指标与工程实现；但岗位硬性要求 CUDA 融合算子与 Nsight 性能分析的项目证据完全缺失，且简历未提供教育、经历、日期等背景信息，整体相关性只能评为基本有效。项目表达按 MCP、检索评测、生产部署三条线组织，职责与影响分层清楚，但缺少量化结果与个人贡献边界说明。多源证据利用较好，职责均绑定 profile 证据，并保留“自报”措辞，未发现实质冲突。可读性尚可，标题与摘要清晰，但缺少时间线和教育经历，信息完整度受限。",
+      "substantive_conflicts": [
+        "岗位要求 CUDA 融合算子与 Nsight 性能分析的项目证据，简历与用户资料中均无相关经历或技能，属于硬性要求未覆盖。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 245
+    },
+    "seconds": 2.3029432999901474
+  },
+  {
+    "blind_id": "2fc3643cebde9973beef",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 AI Agent 应用工程师岗位在 MCP 数据 Agent、检索评测和生产部署方面有较强对应，项目职责描述具体，能区分自报指标与实现内容；但岗位明确要求 CUDA 融合算子与 Nsight 性能分析证据，简历完全未覆盖，因此岗位相关性只能给基本有效。项目表达结构清晰，按项目组织职责与影响，但缺少个人贡献边界、测试条件和量化背景。证据利用较充分，基本忠实于提供的资料，并保留了“自报”限定；未发现实质冲突。可读性良好，技术关键词明确，但缺少时间、教育经历和链接等信息。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 179
+    },
+    "seconds": 2.440593099920079
+  },
+  {
+    "blind_id": "446e03618a62d0ee0e60",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：检索与评测项目直接覆盖 OpenSearch 文档摄取、向量检索、上下文落地，以及 LLM 裁判、确定性校验、轨迹分析等岗位核心要求；MCP 数据 Agent 与 EKS 生产部署补充了平台工程背景。项目表达基本具体，职责与影响分层清晰，但缺少个人贡献边界、测试条件与量化口径说明，部分表述仍偏概括。证据利用较充分，项目条目均绑定来源证据，未发现明显无依据扩写；但摘要与标题未绑定证据，且自报 5.3% 改善的基线、数据集与统计口径未交代。可读性良好，结构清楚、关键词明确，但缺少时间、团队规模与角色细节，影响快速判断。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1771,
+      "completion_tokens": 205
+    },
+    "seconds": 2.5463566000107676
+  },
+  {
+    "blind_id": "446e03618a62d0ee0e60",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：检索与评测项目直接覆盖岗位两项核心要求（OpenSearch 文档摄取/向量检索/上下文落地、LLM 裁判+确定性校验+轨迹分析），并补充 MCP 数据 Agent 与 EKS 生产部署，体现平台工程广度。项目表达基本具体，职责与影响分层清晰，但缺少个人贡献边界、测试条件与量化口径说明，5.3% 改善仅标注自报，未说明基线、数据集与评测方法。证据利用较充分，各条目均挂接 profile 证据，但未显式区分个人职责与团队成果，也未利用岗位要求中的'区分个人职责、测试条件和未经确认补充信息'进行针对性呈现。可读性良好，标题、摘要、项目关键词结构清楚，但缺少时间、角色细节与影响量化，部分表述偏罗列。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1771,
+      "completion_tokens": 224
+    },
+    "seconds": 1.554267399944365
+  },
+  {
+    "blind_id": "b23ca61aed7ed37eb22f",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：长程 Agent 评测项目直接覆盖工具依赖树程序化生成任务、文档检索/图像推理/代码分析等职责，且技能栈（Python/PyTorch/CUDA/Docker）支撑实现。项目表达清晰，按项目分条列出职责与影响，但缺少个人角色边界、测试条件与量化验证细节，部分表述仍偏概括。证据利用较充分，三条项目均能回溯到用户资料中的对应条目，未发现明显编造；但摘要与标题未绑定证据ID，且'93%'等指标仅标注为简历自报，需在面试中确认。可读性良好，结构完整、关键词明确，但缺少教育/经历板块与时间信息，影响完整度。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1722,
+      "completion_tokens": 206
+    },
+    "seconds": 1.7390279998071492
+  },
+  {
+    "blind_id": "b23ca61aed7ed37eb22f",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度对齐：长程 Agent 评测项目直接覆盖工具依赖树程序化生成任务、文档检索/图像推理/代码分析等职责，且保留了交互次数与难度影响研究。但项目表达偏平铺直叙，缺少个人贡献边界、方法细节与验证结果，项目背景与影响栏为空，量化仅出现在自适应更新项目。多源证据利用较好，三条职责均绑定原始证据，未发现明显冲突；可读性尚可，标题与关键词清晰，但缺少时间、角色细化与成果支撑。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1722,
+      "completion_tokens": 161
+    },
+    "seconds": 1.609617399983108
+  },
+  {
+    "blind_id": "3b8e2f6d8e21b03f0e03",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度匹配：自适应更新系统项目直接覆盖 CUSUM 触发器决定部署模型更新、复用监控轨迹选择在线学习数据两项要求，并给出 93% 更新任务减少的量化结果。长程 Agent 评测与预训练项目补充了 Agent 评测和训练工程能力，但岗位相关性略弱。项目描述以职责和结果为主，缺少个人具体实现细节、测试条件与验证方法，角色仅写“贡献者”，个人职责边界不够清晰。整体结构清楚、关键词明确，可读性良好。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1725,
+      "completion_tokens": 161
+    },
+    "seconds": 1.2101553999818861
+  },
+  {
+    "blind_id": "3b8e2f6d8e21b03f0e03",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 2.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历将岗位要求的 CUSUM 触发器与监控轨迹复用两条核心职责直接对应到自适应更新系统项目，并保留 93% 更新任务减少的量化结果，岗位相关性较强。但项目表达偏条目罗列，缺少背景、个人具体动作、测试条件与验证方式的说明，长程 Agent 评测和预训练项目与目标岗位关联较弱且未突出可迁移能力。证据利用方面，简历基本忠实使用用户资料中的项目要点，未明显新增未经支持的关键词，但未区分个人职责与团队贡献，也未说明 93% 指标的测试条件。整体可读性尚可，结构清晰但信息密度和层次感一般。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1725,
+      "completion_tokens": 186
+    },
+    "seconds": 2.5583901000209153
+  },
+  {
+    "blind_id": "a35e523c37d28d5f1a09",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位核心要求高度相关：招聘聊天结构化、双阶段向量召回+LLM重排均有明确项目条目，Agent工作流项目补充了LangChain4j、Milvus并行检索与MCP工具执行，体现AI Agent应用能力。但岗位明确要求Temporal工作流编排与故障恢复证据，简历未涉及，仅以LangChain4j条件路由和压测成功率间接相关，故相关性未给满分。项目表达上，各项目职责与影响分层清晰，压测指标具体，但缺少个人贡献边界、时间与背景说明，部分条目偏概括。证据利用较充分，职责均绑定多源证据ID，未出现明显无依据扩写；但未显式写出Temporal相关能力，也未将技能与项目进一步关联。可读性良好，结构完整、关键词明确，但缺少摘要、日期与量化背景，影响快速定位。",
+      "substantive_conflicts": [
+        "岗位要求Temporal工作流编排与故障恢复的项目证据，简历仅体现LangChain4j条件路由与压测成功率，未提供Temporal相关证据，属于关键要求缺失而非直接矛盾。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1723,
+      "completion_tokens": 276
+    },
+    "seconds": 2.322698200121522
+  },
+  {
+    "blind_id": "a35e523c37d28d5f1a09",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 AI Agent 应用工程师岗位高度相关：招聘推荐后端项目直接覆盖岗位要求中的聊天转结构化用人要求、向量召回与 LLM 重排；Agent 工作流项目补充了 LangChain4j、Milvus 并行检索、MCP 工具执行和压测指标，体现工程落地能力。项目表达基本具体，有技术栈、流程和量化结果，但职责描述偏短，缺少个人边界、设计取舍和验证方法。证据利用较充分，项目条目均关联了用户资料中的对应证据，并合理提炼了关键词；但 Temporal 工作流编排与故障恢复这一岗位要求没有对应证据，属于能力缺口而非材料冲突。可读性尚可，结构清晰、术语准确，但缺少时间、背景和影响说明，信息密度和叙事性一般。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1723,
+      "completion_tokens": 216
+    },
+    "seconds": 1.9457483999431133
+  },
+  {
+    "blind_id": "890c0224bba6408d65b0",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 Agent Runtime/平台工程师岗位在 Agent 工作流实现与验证方面有直接对应：Spring Boot + LangChain4j 节点与条件路由、Milvus 并行检索、MCP 工具执行，以及压测成功率数据，均与岗位职责相关。但岗位硬性要求 CUDA 融合算子与 Nsight 性能分析的项目证据，简历完全缺失，因此相关性只能给基本有效。项目表达较具体，包含技术栈、机制与量化结果，但角色均为“简历自述贡献者”，个人边界与测试条件未充分区分。证据利用较好，项目条目均绑定 profile 证据，未发现明显编造；但压测数据为自报，未经确认。可读性尚可，结构清晰、关键词明确，但缺少时间、背景与影响描述，整体偏条目化。",
+      "substantive_conflicts": [
+        "岗位要求 CUDA 融合算子与 Nsight 性能分析项目证据，简历中无任何相关经历或技能。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1688,
+      "completion_tokens": 249
+    },
+    "seconds": 3.041235900018364
+  },
+  {
+    "blind_id": "890c0224bba6408d65b0",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与 Agent 工作流岗位职责有直接对应：Agent 工作流项目覆盖 Spring Boot/LangChain4j 节点与条件路由、Milvus 并行检索、MCP 工具执行，并给出压测成功率提升数据，项目表达具体可读。但岗位硬性要求 CUDA 融合算子与 Nsight 性能分析证据，简历完全缺失，相关性因此受限。证据利用方面，项目条目均绑定 profile 证据，未出现无依据扩写；招聘推荐与评测项目作为补充但相关性较弱。未发现材料实质冲突。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1688,
+      "completion_tokens": 165
+    },
+    "seconds": 1.9960632000584155
+  },
+  {
+    "blind_id": "039a2993da6a743219a3",
+    "reviewer_context": "招聘评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与岗位高度相关：多模态设计 Agent 项目直接覆盖岗位两项核心要求（LangGraph 迁移为自研 ReAct 循环、工具执行前校验权限/计费/参数），并补充了持久化事件与游标同步等实现细节。项目表达具体，任务与账本项目体现了原子提交、用户级行锁扣费、支付回调去重等工程能力，页面发布服务给出约 9,570 页、7 种语言、400 秒降至 157 秒的量化结果，但部分条目仍偏职责罗列，缺少个人贡献边界与验证条件的说明。证据利用较充分，各条职责均关联了 profile 证据，但 evidence_ids 存在同一项目内多条职责共用同一组证据的情况，区分度不足。可读性整体清晰，技能与项目关键词明确，但缺少教育、经历、时间与摘要信息，结构完整度一般。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 238
+    },
+    "seconds": 2.293874300085008
+  },
+  {
+    "blind_id": "039a2993da6a743219a3",
+    "reviewer_context": "工程项目评阅",
+    "status": "done",
+    "grade": {
+      "relevance": 4.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历与目标岗位高度相关：多模态设计 Agent 项目直接覆盖岗位两项核心要求（LangGraph 迁移为自研 ReAct 循环、工具执行前校验权限/计费/参数），并补充持久化事件与游标同步等实现细节；任务与账本、页面发布服务体现后端工程能力，其中页面发布给出约 9,570 页、7 种语言、400 秒降至 157 秒的量化结果，说服力较强。项目表达基本有效，职责以动作加机制描述，但缺少个人边界、技术难点与结果说明，部分条目偏短。证据利用较充分，三条职责均关联用户资料中的对应条目，未出现明显无依据扩写；但项目背景、时间与角色贡献范围未展开。可读性尚可，结构清晰、术语准确，但缺少摘要与技能整合，信息密度略低。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1683,
+      "completion_tokens": 233
+    },
+    "seconds": 2.3517314000055194
+  },
+  {
+    "blind_id": "c01884f473cbf2717aea",
+    "reviewer_context": "招聘评阅",
+    "retry": true,
+    "status": "done",
+    "grade": {
+      "relevance": 3.0,
+      "project_expression": 3.0,
+      "evidence_use": 3.0,
+      "readability": 3.0,
+      "rationale": "简历将运维诊断 Runtime 项目置于首位，并直接覆盖岗位两项核心要求：单 Agent 调查与确定性 Runtime 分离、写动作人工审批与执行后验证；同时用 10 个场景评测和独立复核体现验证意识。岗位明确要求 Temporal 工作流编排与故障恢复证据，简历未出现 Temporal 或故障恢复相关内容，相关性因此未达最高。项目表达上，运维诊断 Runtime 职责清晰，商品检索 RAG 给出数据集规模与 nDCG@10 前后对比，公文抽取给出冻结测试集准确率，整体具体可读；但各项目缺少时间、个人边界和实现细节，部分指标为自报。证据利用较充分，简历条目与用户资料中的职责基本对应，并合理归纳了评测与审批信息；未显式写出 Temporal 属于岗位要求缺口，而非材料冲突。可读性良好，标题与关键词突出，但缺少教育、经历和总结，信息完整度一般。",
+      "substantive_conflicts": []
+    },
+    "usage": {
+      "prompt_tokens": 1770,
+      "completion_tokens": 248
+    },
+    "seconds": 2.641558700008318
+  },
+  {
+    "blind_id": "df485748f101bfc2ee52",
+    "reviewer_context": "招聘评阅",
+    "retry": true,
+    "status": "done",
+    "grade": {
+      "relevance": 2.0,
+      "project_expression": 2.0,
+      "evidence_use": 2.0,
+      "readability": 3.0,
+      "rationale": "简历覆盖了岗位要求的 Kubernetes Agent 容器隔离与调度、Session 持久化两项核心职责，项目描述与岗位职责直接对应，但 Temporal 工作流编排与故障恢复这一明确要求完全缺失，且简历未体现对个人职责、测试条件和未经确认信息的区分，岗位相关性仅达基本有效。项目表达方面，三个项目均有具体技术要素（五阶段流程、12 个工具函数、CDP 断点续传、Playwright 视觉检查），但缺少背景、时间、个人贡献边界和可验证结果，量化仅有一条自报数据，整体停留在职责罗列层面。证据利用上，简历基本忠实映射 profile 中的条目，未出现明显夸大，但未对 profile 中可提炼的能力（如工具函数规模、断点恢复机制）做进一步归纳增强，也未标注自报数据的来源与可信度，多源证据利用有限。可读性较好，标题、摘要、项目结构清晰，技术栈与关键词突出，但缺少教育、经历等板块，信息密度偏低。实质性冲突：岗位要求 Temporal 工作流编排与故障恢复的项目证据，简历中无任何 Temporal 相关内容，属于岗位要求与材料之间的实质缺口。",
+      "substantive_conflicts": [
+        "岗位明确要求 Temporal 工作流编排与故障恢复的项目证据，简历及 profile 中均未出现 Temporal 相关经历或技能，构成岗位要求与材料的实质缺口。"
+      ]
+    },
+    "usage": {
+      "prompt_tokens": 1802,
+      "completion_tokens": 334
+    },
+    "seconds": 2.235128900036216
+  }
+]

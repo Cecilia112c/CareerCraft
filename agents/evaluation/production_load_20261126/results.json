@@ -1,0 +1,116 @@
+[
+  {
+    "workers": 1,
+    "wall_seconds": 15.421019499888644,
+    "rows": [
+      {
+        "user": 1,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 4.4700621999800205
+      },
+      {
+        "user": 2,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.525136899901554
+      },
+      {
+        "user": 3,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.4825901000294834
+      },
+      {
+        "user": 4,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.9423517999239266
+      }
+    ],
+    "completed": 4,
+    "throughput_tasks_per_second": 0.2593862228128876,
+    "latencies_sorted": [
+      3.4825901000294834,
+      3.525136899901554,
+      3.9423517999239266,
+      4.4700621999800205
+    ]
+  },
+  {
+    "workers": 2,
+    "wall_seconds": 7.240143399918452,
+    "rows": [
+      {
+        "user": 1,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.8028719001449645
+      },
+      {
+        "user": 2,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.324125000042841
+      },
+      {
+        "user": 3,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.0228265998885036
+      },
+      {
+        "user": 4,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.436746200080961
+      }
+    ],
+    "completed": 4,
+    "throughput_tasks_per_second": 0.5524752451788528,
+    "latencies_sorted": [
+      3.0228265998885036,
+      3.324125000042841,
+      3.436746200080961,
+      3.8028719001449645
+    ]
+  },
+  {
+    "workers": 4,
+    "wall_seconds": 7.389259000075981,
+    "rows": [
+      {
+        "user": 1,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.7216902000363916
+      },
+      {
+        "user": 2,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 3.4233403999824077
+      },
+      {
+        "user": 3,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 6.746148000005633
+      },
+      {
+        "user": 4,
+        "http": 200,
+        "task_status": "done",
+        "seconds": 7.385899699991569
+      }
+    ],
+    "completed": 4,
+    "throughput_tasks_per_second": 0.5413262682981973,
+    "latencies_sorted": [
+      3.4233403999824077,
+      3.7216902000363916,
+      6.746148000005633,
+      7.385899699991569
+    ]
+  }
+]

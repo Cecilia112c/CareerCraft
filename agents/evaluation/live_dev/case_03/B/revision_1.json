@@ -1,0 +1,67 @@
+{
+  "basic": {
+    "name": "虚构候选人2",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "后端开发",
+    "summary": "计算机科学硕士，掌握 Java 与 Spring，在检索服务项目中承担接口实现与功能测试工作。",
+    "headline_evidence_ids": [
+      "p_1"
+    ],
+    "summary_evidence_ids": [
+      "p_1",
+      "b_1"
+    ],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "edu_1",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_1",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_1",
+          "text": "使用 Java 和 Spring 实现检索服务接口，并编写功能测试。",
+          "evidence_ids": [
+            "b_1"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Java",
+        "Spring",
+        "检索接口",
+        "功能测试"
+      ]
+    }
+  ],
+  "skills": [
+    "Java",
+    "Spring"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

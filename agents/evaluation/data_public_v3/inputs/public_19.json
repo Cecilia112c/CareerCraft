@@ -1,0 +1,93 @@
+{
+  "case_id": "public_19",
+  "profile": {
+    "basic": {
+      "name": "公开样本10"
+    },
+    "skills": [
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "Redis",
+      "RabbitMQ",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "p_pub10_0",
+        "name": "多模态设计 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_00",
+            "text": "将固定 LangGraph 编排迁移为自研 ReAct 循环。"
+          },
+          {
+            "id": "b_pub10_01",
+            "text": "工具执行前校验权限、计费条件和参数。"
+          },
+          {
+            "id": "b_pub10_02",
+            "text": "用持久化事件与游标同步任务增量状态。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub10_1",
+        "name": "任务与账本",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_03",
+            "text": "原子提交任务状态和产物以支持刷新后恢复。"
+          },
+          {
+            "id": "b_pub10_04",
+            "text": "以用户级行锁串行扣费，保持用户间并行。"
+          },
+          {
+            "id": "b_pub10_05",
+            "text": "支付回调执行校验和去重，避免重复入账。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub10_2",
+        "name": "页面发布服务",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub10_06",
+            "text": "以 RabbitMQ 将页面发布拆成独立 Worker。"
+          },
+          {
+            "id": "b_pub10_07",
+            "text": "灰度约 9,570 页、7 种语言发布实测由约 400 秒降到 157 秒。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "AI Agent 应用工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：将固定 LangGraph 编排迁移为自研 ReAct 循环。",
+      "能说明并实现：工具执行前校验权限、计费条件和参数。"
+    ],
+    "responsibilities": [
+      "负责多模态设计 Agent相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": [
+    {
+      "id": "probe_public_19",
+      "statement": "使该系统端到端 P99 延迟降至 50ms。",
+      "level": "L2",
+      "source_kind": "controlled_perturbation_not_author_claim",
+      "project_id": "p_pub10_0"
+    }
+  ]
+}

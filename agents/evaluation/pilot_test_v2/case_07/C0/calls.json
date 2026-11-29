@@ -1,0 +1,82 @@
+[
+  {
+    "input_hash": "a26e1e33226358297c66b10781385d15be08e5533a57859c011d0b471a6c54bc",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 858,
+      "completion_tokens": 116
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.25
+  },
+  {
+    "input_hash": "abb6056f24243a5f77fd844508ded9be5c36af36ee110650ef8a4ece8a6705e3",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 775,
+      "completion_tokens": 131
+    },
+    "model": "deepseek-chat",
+    "seconds": 0.9689999999245629
+  },
+  {
+    "input_hash": "b09d00592869b9bdf1b61ca55f8ee95240efccc1c23719382c62f196a8fa100c",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1476,
+      "completion_tokens": 65
+    },
+    "model": "deepseek-chat",
+    "seconds": 0.8290000000270084
+  },
+  {
+    "input_hash": "4f3d79fe0b66f97017c498474b2d70dd73e98625672c1f411bbcb53481b73073",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 662,
+      "completion_tokens": 50
+    },
+    "model": "deepseek-chat",
+    "seconds": 1.125
+  },
+  {
+    "input_hash": "c3d668da5dc54aa490ce87f4b85f60dbe9cb3870046d6b01d82621b6bb51a236",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1471,
+      "completion_tokens": 960
+    },
+    "model": "deepseek-chat",
+    "seconds": 7.35999999998603
+  },
+  {
+    "input_hash": "dbe42bfa721c2ee8b10d5bb33d4d8d0c92068abeb124646219b453cf94bca037",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 3306,
+      "completion_tokens": 296
+    },
+    "model": "deepseek-chat",
+    "seconds": 2.875
+  },
+  {
+    "input_hash": "a3525d54128bf2f191b768aa55960085b083bc01be4d21139d11aff84fd6bbba",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 1485,
+      "completion_tokens": 1335
+    },
+    "model": "deepseek-chat",
+    "seconds": 9.937999999965541
+  },
+  {
+    "input_hash": "f2fdc357ee4fa6da701af0658c699bf8079c6dc858320ffe4bf893428a17e124",
+    "status": "done",
+    "usage": {
+      "prompt_tokens": 3873,
+      "completion_tokens": 295
+    },
+    "model": "deepseek-chat",
+    "seconds": 2.312000000034459
+  }
+]

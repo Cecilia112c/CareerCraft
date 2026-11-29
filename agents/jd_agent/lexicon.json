@@ -1,0 +1,490 @@
+{
+  "LEXICON": {
+    "Python": [
+      "lang",
+      "python"
+    ],
+    "Java": [
+      "lang",
+      "java"
+    ],
+    "Go": [
+      "lang",
+      "Go",
+      "golang"
+    ],
+    "C++": [
+      "lang",
+      "c++",
+      "cpp"
+    ],
+    "C#": [
+      "lang",
+      "c#"
+    ],
+    "C语言": [
+      "lang",
+      "C语言"
+    ],
+    "JavaScript": [
+      "lang",
+      "javascript",
+      "JS"
+    ],
+    "TypeScript": [
+      "lang",
+      "typescript",
+      "TS"
+    ],
+    "Rust": [
+      "lang",
+      "rust"
+    ],
+    "Kotlin": [
+      "lang",
+      "kotlin"
+    ],
+    "Swift": [
+      "lang",
+      "swift"
+    ],
+    "PHP": [
+      "lang",
+      "php"
+    ],
+    "Scala": [
+      "lang",
+      "scala"
+    ],
+    "Shell": [
+      "lang",
+      "shell",
+      "bash"
+    ],
+    "SQL": [
+      "lang",
+      "sql"
+    ],
+    "MATLAB": [
+      "lang",
+      "matlab"
+    ],
+    "Vue": [
+      "fe",
+      "vue",
+      "vue.js",
+      "vue3"
+    ],
+    "React": [
+      "fe",
+      "react",
+      "react.js"
+    ],
+    "HTML/CSS": [
+      "fe",
+      "html",
+      "css"
+    ],
+    "Node.js": [
+      "fe",
+      "node.js",
+      "nodejs",
+      "node"
+    ],
+    "小程序": [
+      "fe",
+      "小程序"
+    ],
+    "Webpack": [
+      "fe",
+      "webpack",
+      "vite"
+    ],
+    "Android": [
+      "fe",
+      "android",
+      "安卓"
+    ],
+    "iOS": [
+      "fe",
+      "iOS"
+    ],
+    "Flutter": [
+      "fe",
+      "flutter"
+    ],
+    "Spring": [
+      "be",
+      "spring",
+      "springboot",
+      "spring boot",
+      "spring cloud"
+    ],
+    "Django": [
+      "be",
+      "django"
+    ],
+    "Flask": [
+      "be",
+      "flask"
+    ],
+    "FastAPI": [
+      "be",
+      "fastapi"
+    ],
+    "Gin": [
+      "be",
+      "gin"
+    ],
+    "微服务": [
+      "be",
+      "微服务",
+      "microservice"
+    ],
+    "分布式": [
+      "be",
+      "分布式",
+      "distributed"
+    ],
+    "高并发": [
+      "be",
+      "高并发",
+      "高可用"
+    ],
+    "RPC": [
+      "be",
+      "rpc",
+      "grpc",
+      "thrift",
+      "dubbo"
+    ],
+    "RESTful API": [
+      "be",
+      "restful",
+      "rest api",
+      "api设计",
+      "api 设计"
+    ],
+    "设计模式": [
+      "be",
+      "设计模式"
+    ],
+    "数据结构与算法": [
+      "be",
+      "数据结构",
+      "算法基础",
+      "leetcode"
+    ],
+    "操作系统": [
+      "be",
+      "操作系统"
+    ],
+    "计算机网络": [
+      "be",
+      "计算机网络",
+      "tcp/ip",
+      "http协议"
+    ],
+    "多线程": [
+      "be",
+      "多线程",
+      "并发编程"
+    ],
+    "MySQL": [
+      "data",
+      "mysql"
+    ],
+    "PostgreSQL": [
+      "data",
+      "postgresql",
+      "postgres"
+    ],
+    "Redis": [
+      "data",
+      "redis"
+    ],
+    "MongoDB": [
+      "data",
+      "mongodb",
+      "mongo"
+    ],
+    "Elasticsearch": [
+      "data",
+      "elasticsearch",
+      "ES"
+    ],
+    "Kafka": [
+      "data",
+      "kafka"
+    ],
+    "RabbitMQ": [
+      "data",
+      "rabbitmq"
+    ],
+    "消息队列": [
+      "data",
+      "消息队列",
+      "MQ"
+    ],
+    "ClickHouse": [
+      "data",
+      "clickhouse"
+    ],
+    "HBase": [
+      "data",
+      "hbase"
+    ],
+    "Hive": [
+      "data",
+      "hive"
+    ],
+    "Spark": [
+      "data",
+      "spark",
+      "pyspark"
+    ],
+    "Flink": [
+      "data",
+      "flink"
+    ],
+    "Hadoop": [
+      "data",
+      "hadoop"
+    ],
+    "数据仓库": [
+      "data",
+      "数据仓库",
+      "数仓"
+    ],
+    "ETL": [
+      "data",
+      "etl"
+    ],
+    "Linux": [
+      "ops",
+      "linux"
+    ],
+    "Docker": [
+      "ops",
+      "docker",
+      "容器"
+    ],
+    "Kubernetes": [
+      "ops",
+      "kubernetes",
+      "k8s"
+    ],
+    "Git": [
+      "ops",
+      "git",
+      "github",
+      "gitlab"
+    ],
+    "CI/CD": [
+      "ops",
+      "ci/cd",
+      "jenkins",
+      "持续集成"
+    ],
+    "云计算": [
+      "ops",
+      "云计算",
+      "aws",
+      "阿里云",
+      "腾讯云"
+    ],
+    "Nginx": [
+      "ops",
+      "nginx"
+    ],
+    "机器学习": [
+      "ai",
+      "机器学习",
+      "machine learning"
+    ],
+    "深度学习": [
+      "ai",
+      "深度学习",
+      "deep learning"
+    ],
+    "PyTorch": [
+      "ai",
+      "pytorch",
+      "torch"
+    ],
+    "TensorFlow": [
+      "ai",
+      "tensorflow"
+    ],
+    "大模型": [
+      "ai",
+      "大模型",
+      "LLM",
+      "大语言模型",
+      "gpt"
+    ],
+    "Agent": [
+      "ai",
+      "agent",
+      "智能体"
+    ],
+    "LangChain": [
+      "ai",
+      "langchain",
+      "llamaindex"
+    ],
+    "RAG": [
+      "ai",
+      "RAG",
+      "检索增强"
+    ],
+    "Prompt": [
+      "ai",
+      "prompt",
+      "提示词"
+    ],
+    "微调": [
+      "ai",
+      "微调",
+      "fine-tune",
+      "fine-tuning",
+      "lora",
+      "sft"
+    ],
+    "NLP": [
+      "ai",
+      "nlp",
+      "自然语言处理"
+    ],
+    "计算机视觉": [
+      "ai",
+      "计算机视觉",
+      "CV",
+      "图像识别",
+      "opencv"
+    ],
+    "推荐系统": [
+      "ai",
+      "推荐系统",
+      "推荐算法"
+    ],
+    "搜索算法": [
+      "ai",
+      "搜索算法",
+      "搜索引擎"
+    ],
+    "强化学习": [
+      "ai",
+      "强化学习"
+    ],
+    "多模态": [
+      "ai",
+      "多模态"
+    ],
+    "向量数据库": [
+      "ai",
+      "向量数据库",
+      "milvus",
+      "faiss"
+    ],
+    "数据分析": [
+      "biz",
+      "数据分析"
+    ],
+    "Excel": [
+      "biz",
+      "excel"
+    ],
+    "Tableau": [
+      "biz",
+      "tableau",
+      "power bi",
+      "powerbi"
+    ],
+    "A/B 测试": [
+      "biz",
+      "a/b",
+      "ab测试",
+      "ab 测试"
+    ],
+    "统计学": [
+      "biz",
+      "统计学",
+      "统计分析"
+    ],
+    "Pandas": [
+      "biz",
+      "pandas",
+      "numpy"
+    ],
+    "用户研究": [
+      "biz",
+      "用户研究",
+      "用户调研"
+    ],
+    "需求分析": [
+      "biz",
+      "需求分析",
+      "prd",
+      "需求文档"
+    ],
+    "Axure/Figma": [
+      "biz",
+      "axure",
+      "figma",
+      "原型设计"
+    ],
+    "项目管理": [
+      "biz",
+      "项目管理",
+      "敏捷",
+      "scrum"
+    ],
+    "自动化测试": [
+      "qa",
+      "自动化测试",
+      "selenium",
+      "pytest",
+      "接口测试"
+    ],
+    "性能测试": [
+      "qa",
+      "性能测试",
+      "压测",
+      "jmeter"
+    ],
+    "沟通能力": [
+      "soft",
+      "沟通能力",
+      "沟通协调",
+      "表达能力"
+    ],
+    "团队协作": [
+      "soft",
+      "团队协作",
+      "团队合作"
+    ],
+    "英语": [
+      "soft",
+      "英语",
+      "英文",
+      "cet-6",
+      "cet6"
+    ],
+    "学习能力": [
+      "soft",
+      "学习能力"
+    ]
+  },
+  "CATEGORY_LABELS": {
+    "lang": "编程语言",
+    "fe": "前端/客户端",
+    "be": "后端/架构",
+    "data": "数据/中间件",
+    "ops": "运维/云",
+    "ai": "AI/算法",
+    "biz": "数据分析/产品",
+    "qa": "测试",
+    "soft": "通用素质"
+  }
+}

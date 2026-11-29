@@ -1,0 +1,16 @@
+{
+  "protocol_version": 4,
+  "runtime": "typescript",
+  "dataset": "D:\\project\\Resume\\CareerCraft\\agents\\evaluation\\data_public_v3",
+  "split": "dev",
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "C0"
+  ],
+  "real_model": false,
+  "exploratory": true,
+  "created_at": "2026-11-27T07:30:21.661Z",
+  "test_suites_are_not_formal_experiments": true
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "span": 1,
+    "step_id": "step_b2576f8fc860450baba60f910f31edde",
+    "started": 1134561.2894023,
+    "input_hash": "b03ade782195f8a4627f0f74af999bcf0d94c492b69fe249e19b8687768c756d",
+    "message_characters": 3431,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": false,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 1549,
+      "completion_tokens": 168
+    },
+    "seconds": 1.1619214999955148
+  },
+  {
+    "span": 2,
+    "step_id": "step_b2576f8fc860450baba60f910f31edde",
+    "started": 1134562.4616529,
+    "input_hash": "2b0ea08de945b3e9ff6b93ca13e235e26d75257b14a30e420df72757f4ce239a",
+    "message_characters": 1374,
+    "message_roles": [
+      "system",
+      "user"
+    ],
+    "controlled_handoff_marker_visible": false,
+    "status": "ok",
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 622,
+      "completion_tokens": 63
+    },
+    "seconds": 0.8040467998944223
+  }
+]

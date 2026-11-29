@@ -34,14 +34,14 @@
           <p>{{ parsed.detail.title }} · {{ parsed.detail.salary || '薪资待确认' }} · {{ parsed.detail.company }}</p>
           <p class="muted">{{ parsed.detail.area }} · {{ parsed.detail.skills.join(' / ') }}</p>
           <el-input v-model="parsed.detail.description" type="textarea" :rows="8" />
-          <el-button type="primary" class="mt8" :loading="task.running.value" @click="saveDetail">保存到职位库</el-button>
+          <el-button type="primary" class="mt8" :loading="savingClip" @click="saveDetail">保存到职位库</el-button>
         </template>
         <template v-if="parsed?.cards.length">
           <h3>本页职位卡片（{{ parsed.cards.length }}）</h3>
           <el-checkbox-group v-model="selectedCards">
             <div v-for="card in parsed.cards" :key="card.url"><el-checkbox :value="card.url">{{ card.title }} · {{ card.salary || '薪资待确认' }} · {{ card.company }}</el-checkbox></div>
           </el-checkbox-group>
-          <el-button class="mt8" :loading="task.running.value" :disabled="!selectedCards.length" @click="saveCards">加入职位库</el-button>
+          <el-button class="mt8" :loading="savingClip" :disabled="!selectedCards.length" @click="saveCards">加入职位库</el-button>
         </template>
         <template v-if="!parsed?.detail && !parsed?.cards.length">
           <div class="muted mb8">未识别出结构化职位，请检查内容后手动保存。</div>
@@ -82,6 +82,7 @@ const text = ref('')
 const parsed = ref<ClipResult | null>(null)
 const selectedCards = ref<string[]>([])
 const task = useTask()
+const savingClip = ref(false)
 
 function onMessage(e: MessageEvent) {
   const msg = e.data
@@ -104,22 +105,24 @@ function onMessage(e: MessageEvent) {
 
 async function saveDetail() {
   if (!parsed.value?.detail) return
+  savingClip.value = true
   try {
-    const res = await task.run(() => api.saveClip({ detail: parsed.value!.detail, cards: [] }))
+    const res = await api.saveClip({ detail: parsed.value.detail, cards: [] })
     savedId.value = res.job_ids?.[0] ?? null
     savedTitle.value = parsed.value.detail.title
     saved.value = true
-  } catch (e) { showError(e) }
+  } catch (e) { showError(e) } finally { savingClip.value = false }
 }
 
 async function saveCards() {
   if (!parsed.value) return
+  savingClip.value = true
   try {
     const cards = parsed.value.cards.filter((c) => selectedCards.value.includes(c.url))
-    const res = await task.run(() => api.saveClip({ cards }))
+    const res = await api.saveClip({ cards })
     ElMessage.success(`已收藏 ${res.new || 0} 个职位摘要，请打开职位详情补全 JD`)
     selectedCards.value = []
-  } catch (e) { showError(e) }
+  } catch (e) { showError(e) } finally { savingClip.value = false }
 }
 
 async function save() {

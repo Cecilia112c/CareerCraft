@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-26",
+  "status": "exploratory_batch_finished_full_protocol_not_finished",
+  "regression": {
+    "passed": 108,
+    "source": "regression.xml"
+  },
+  "memory": {
+    "none": {
+      "correct": 5,
+      "tasks": 5,
+      "tool_executions": 5,
+      "model_attempts": 10,
+      "seconds": 8.584341999609023,
+      "prompt_tokens": 7656,
+      "completion_tokens": 233
+    },
+    "working": {
+      "correct": 5,
+      "tasks": 5,
+      "tool_executions": 5,
+      "model_attempts": 10,
+      "seconds": 6.714424300240353,
+      "prompt_tokens": 8448,
+      "completion_tokens": 234
+    },
+    "long": {
+      "correct": 5,
+      "tasks": 5,
+      "tool_executions": 5,
+      "model_attempts": 10,
+      "seconds": 7.966136999661103,
+      "prompt_tokens": 7656,
+      "completion_tokens": 233
+    },
+    "both": {
+      "correct": 5,
+      "tasks": 5,
+      "tool_executions": 5,
+      "model_attempts": 10,
+      "seconds": 8.838105100439861,
+      "prompt_tokens": 8448,
+      "completion_tokens": 233
+    }
+  },
+  "live_workflow_conditions": {
+    "single_resume": {
+      "runs": 2,
+      "seconds": 5.363565100124106,
+      "model_attempts": 4,
+      "prompt_tokens": 1703,
+      "quality_mean": 1.0
+    },
+    "single_code": {
+      "runs": 2,
+      "seconds": 10.549953700043261,
+      "model_attempts": 4,
+      "prompt_tokens": 5740,
+      "quality_mean": 3.5
+    },
+    "multi_resume": {
+      "runs": 2,
+      "seconds": 6.958533300086856,
+      "model_attempts": 6,
+      "prompt_tokens": 2788,
+      "quality_mean": 1.0
+    },
+    "multi_code": {
+      "runs": 2,
+      "seconds": 15.276248899986967,
+      "model_attempts": 6,
+      "prompt_tokens": 9611,
+      "quality_mean": 3.5
+    }
+  },
+  "context_40_turns": {
+    "unbounded_estimated_input": 494008,
+    "bounded_estimated_input": 47408,
+    "estimated_reduction": 0.9040339427701576,
+    "model_quality_not_measured": true
+  },
+  "observed_findings": [
+    "Identical fixture tool request executed twice; executor has no generic deduplication.",
+    "Timed-out fixture operation continued and committed after timeout response.",
+    "Production version service restored exact content and rejected stale edits.",
+    "Artifact version update superseded producer and marked dependent stale.",
+    "Malformed handoff contract rejected.",
+    "Killed-process recovery preserved gate; non-gate workflows became retryable failed/pending.",
+    "Explicit replay after committed fixture effect did not deduplicate the effect.",
+    "Working memory did not reduce material reads in this live fixture; input usage increased.",
+    "Actual code improved AI-judged output on two synthetic tasks; extra analysis stage did not improve those scores."
+  ],
+  "coverage": {
+    "E1": "partial: experimental harness chain plus production workflow/version services, not complete production JD/Resume/Interview chain",
+    "E2": "partial: real model four-condition versioned-value fixture; no preset long-term preferences, no broad task cohort",
+    "E3": "partial: actual compiler growth/retention probes; no live quality comparison of all context strategies",
+    "E4": "partial: duplicates, errors, invalid arguments, denied tools, late commits; no full transient failure/retry matrix",
+    "E5": "partial: version service and eight live rollback sequences; no full HTTP/concurrent editing acceptance",
+    "E6": "partial: real kill/restart and explicit replay probes; no automatic production end-to-end continuation measurement",
+    "E7": "partial: artifact contract/invalidation plus experimental analysis handoff; semantic consumption not independently scored",
+    "E8": "partial: 24 fixture tools at 1/2/4/8 workers; no model-backed HTTP load test",
+    "E9": "partial: two synthetic tasks using actual repository code; no public-cohort multi-source re-evaluation"
+  },
+  "interpretation_limits": [
+    "No claim that all nine experiments in the full revised plan have completed.",
+    "Model-driven tasks are small exploratory fixtures, not independent public-author test samples.",
+    "Writer and judge use the same configured model; grades are not independent human ratings.",
+    "Model timing includes judging in workflow totals, not a pure end-user generation latency.",
+    "Local context estimates are distinct from billed provider tokens.",
+    "Tool load uses artificial 20ms operations and does not establish production throughput."
+  ],
+  "source_hashes_after_execution": {
+    "system_benchmark.py": "0f8a5f7733d81cfde88f4f830007d0d05056518cbfb9798789b8b8582f7b4251",
+    "system_memory_live.py": "a66df97c95675fde0debebb4f55ea7ff9e2a659aee063d405e9d8fbfe0aee865",
+    "system_workflow_live.py": "ca719d2f39a687a2fe97bcbd40c8a0cb70c6b11bd14bf5d736fbe7e737bbdab2"
+  },
+  "remaining_work": "Complete production trace instrumentation, full workflow adapters, benchmark cohorts, fault matrices, HTTP load and independent adjudication before claiming full protocol execution."
+}

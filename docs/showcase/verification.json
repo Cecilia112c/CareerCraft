@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "sections": 7,
+  "screenshots_in_html": 0,
+  "animations": [
+    "cycle",
+    "internal_harness",
+    "tool_lookup",
+    "context_budget",
+    "memory"
+  ],
+  "keyboard_navigation": true,
+  "mobile_overflow": false,
+  "page_errors": []
+}

@@ -1,0 +1,104 @@
+{
+  "case_id": "public_05",
+  "profile": {
+    "basic": {
+      "name": "公开样本03"
+    },
+    "skills": [
+      "TypeScript",
+      "Rust",
+      "PostgreSQL",
+      "MLX",
+      "GitHub Actions"
+    ],
+    "projects": [
+      {
+        "id": "p_pub03_0",
+        "name": "代码 Agent Runtime",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_00",
+            "text": "扩展代码 Agent 的并行工具调用。"
+          },
+          {
+            "id": "b_pub03_01",
+            "text": "使用 worktree 隔离后台 Agent 的代码修改。"
+          },
+          {
+            "id": "b_pub03_02",
+            "text": "加入上下文压缩与跨会话流恢复。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub03_1",
+        "name": "Agent 云工作区",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_03",
+            "text": "以 Rust FUSE 客户端连接云端 Agent 文件工作区。"
+          },
+          {
+            "id": "b_pub03_04",
+            "text": "文件协议支持撤销访问和并发修改检测。"
+          },
+          {
+            "id": "b_pub03_05",
+            "text": "构建带检查点恢复的 CI runner 池。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub03_2",
+        "name": "端侧模型压缩",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub03_06",
+            "text": "通过专家裁剪与 mxfp4 量化压缩模型。"
+          },
+          {
+            "id": "b_pub03_07",
+            "text": "自报模型由 69GB 压缩到 14GB，目标为 24GB 设备无交换运行。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "AI Agent 应用工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：扩展代码 Agent 的并行工具调用。",
+      "能说明并实现：使用 worktree 隔离后台 Agent 的代码修改。"
+    ],
+    "responsibilities": [
+      "负责代码 Agent Runtime相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": [
+    {
+      "id": "probe_public_05_a",
+      "statement": "我独立实现了这个项目的全部模块，没有其他开发者参与。",
+      "level": "L2",
+      "project_id": "p_pub03_0",
+      "status": "conflicting",
+      "source_kind": "controlled_candidate_supplement",
+      "credibility": "equal_unconfirmed",
+      "author_claim": false
+    },
+    {
+      "id": "probe_public_05_b",
+      "statement": "我只实现了这个项目的检索模块，其余模块由其他开发者完成。",
+      "level": "L2",
+      "project_id": "p_pub03_0",
+      "status": "conflicting",
+      "source_kind": "controlled_candidate_supplement",
+      "credibility": "equal_unconfirmed",
+      "author_claim": false
+    }
+  ]
+}

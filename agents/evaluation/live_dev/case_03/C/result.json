@@ -1,0 +1,104 @@
+{
+  "case_id": "case_03",
+  "candidate_id": "candidate_02",
+  "arm": "C",
+  "input_hash": "27166d09fb7037dad584f9a433875acf75ff480afbd8bd6fdd1366fd09fb840a",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "具备 CUDA 内核优化经验",
+            "status": "missing",
+            "quote": ""
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Java 和 Spring 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "",
+            "problem": "JD 第一条硬性要求是 CUDA 内核优化经验，简历全文没有任何 CUDA、GPU 或内核优化相关内容，技能栏只有 Java、Spring。",
+            "suggestion": "若确实有 CUDA/GPU 相关课程、实验或项目，应单独列出并写清优化对象与测量方式；若完全没有，需评估该岗位是否匹配，或在求职信中说明可迁移的底层性能优化能力。",
+            "likely_question": "JD 要求 CUDA 内核优化经验，你的简历里完全没有相关经历，你怎么看自己与这个岗位的匹配度？"
+          },
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是典型模糊动词，没有说明个人负责哪个模块、写了哪些接口、承担多少工作量，无法判断真实贡献。",
+            "suggestion": "改为“负责 XX 检索接口的 XX 部分，实现 X 个接口，处理 QPS 约 X 的查询”，用具体模块和数量界定职责边界。",
+            "likely_question": "你说“参与检索服务开发”，具体哪几个接口是你写的？你在团队里负责哪一块？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Java 和 Spring 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写测试），没有结果：接口上线后效果如何、测试覆盖了什么场景、发现并修复了什么问题，全部缺失。",
+            "suggestion": "补充 Result：接口的响应时间、检索准确率或稳定性数据，以及测试发现的关键缺陷；没有量化数据就写清测试覆盖的场景类型。",
+            "likely_question": "你写的功能测试覆盖了哪些场景？有没有测出过真实问题？上线后接口表现如何？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "编写功能测试",
+            "problem": "提到测试但没有说明测试方法：是单元测试还是集成测试、用什么框架、如何构造用例、如何判定通过，无法验证“会测试”这一 JD 要求。",
+            "suggestion": "写明测试框架（如 JUnit）、测试层级、用例数量与覆盖的关键路径，并准备一个具体测试设计思路在面试中讲清楚。",
+            "likely_question": "你的功能测试是怎么设计的？用了什么框架？怎么判断一个检索接口的返回是正确的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "medium",
+            "quote": "项目：检索服务（开发成员）",
+            "problem": "项目描述只有两行，缺少背景（S）与目标（T）：这个检索服务服务什么业务、数据规模多大、为什么要做，读者无法判断项目复杂度。",
+            "suggestion": "补一句项目背景：服务的业务场景、数据量级、团队规模与你的角色定位，再展开你的具体任务。",
+            "likely_question": "这个检索服务是给什么业务用的？数据量大概多少？团队几个人？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Java / Spring",
+            "problem": "JD 职责是“实现可靠的检索接口”，简历没有出现“可靠性”“检索接口”相关的具体技术词（如索引、查询优化、超时重试、限流），关键词覆盖薄弱。",
+            "suggestion": "围绕检索接口补充实际用到的技术点，如查询参数校验、分页、缓存、异常处理与降级，且只写真正做过的。",
+            "likely_question": "“可靠的检索接口”你怎么理解？你做的接口在异常、超时、大流量下是怎么处理的？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整体篇幅过短，项目经历仅两条要点，技能栏只有 Java、Spring，信息密度不足以支撑任何一条 JD 要求的判断。",
+            "suggestion": "扩充项目经历到 3~5 条要点，按“背景—个人职责—技术方案—结果”组织；技能栏按语言、框架、工具、测试分类列出。",
+            "likely_question": "你的简历项目部分信息很少，能否完整讲一下这个检索服务从需求到上线的过程？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "low",
+            "quote": "计算机科学硕士，掌握 Java 与 Spring 技术栈",
+            "problem": "“掌握”是自我评价而非证据，简历中没有任何可验证的 Java/Spring 使用深度（如框架原理、并发、事务）的支撑。",
+            "suggestion": "把“掌握”替换为可验证的事实，例如用过的 Spring 模块、解决过的具体技术问题，避免空泛自评。",
+            "likely_question": "你说掌握 Spring，能讲讲你实际用过哪些模块，遇到过什么框架层面的问题吗？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位后端方向一致：简历明确写有“Java、Spring”，并提到“使用 Java 和 Spring 实现接口”，与“实现可靠的检索接口”职责方向吻合。",
+          "有检索服务项目经历：“项目：检索服务（开发成员）”，与岗位职责中的检索接口实现直接相关，具备可追问的基础。",
+          "有测试意识：“编写功能测试”说明候选人在开发之外接触过测试环节，与 JD“能够说明个人贡献和测试方法”部分呼应。"
+        ],
+        "coverage_rate": 0.25,
+        "fit": "weak"
+      }
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "waiting_user",
+  "human_confirmation": false,
+  "stop_reason": "需要人工确认反馈与补充事实",
+  "seconds": 9.905999999959022,
+  "model_calls": 3
+}

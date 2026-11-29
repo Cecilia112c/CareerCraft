@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-26",
+  "diagnostic_groups": 7,
+  "assertions": "passed",
+  "network_calls": 0,
+  "business_database_writes": 0,
+  "production_code_modified_in_this_investigation": false,
+  "source_sha256": {
+    "agents/harness/skills/loader.py": "37577c5e735e8b7cf39df2a9ca28514c7962d6308a1bcc6c61542aa309c54599",
+    "agents/harness/memory/working.py": "f3be19ad354ffc55177a767866ef0208a1ea89cb235102552e8238ba8e6c42cb",
+    "agents/harness/runtime.py": "ed6feb3f3d8e794291e4730de199571057b603605fb8b2edad48281660af8bbc",
+    "agents/harness/context/builder.py": "79a30eb1c46b5bfd42e78808c8b3266136fce68a18d4404dcd23caf395d76cd7",
+    "agents/harness/memory/manager.py": "62594051a8d64a956ba31030c858cfc8d35b679601e34f0224772e86f8a70beb",
+    "backend/app/workflows/artifacts.py": "88344d4bc711bc408caa54b7b9058b6411d55625ced649d9b669bee0b31d0d3c",
+    "backend/app/routers/jobs.py": "fc6f2dc88e3af4e67137c0abc983b106daf2a867ed085c22d02908d268c76a98",
+    "backend/app/routers/workflows.py": "00658d0044e09d61810019d687de69e4bf1f2aef5177a93d5d8f2773f98926dc"
+  }
+}

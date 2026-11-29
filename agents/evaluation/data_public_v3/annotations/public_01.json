@@ -1,0 +1,206 @@
+{
+  "case_id": "public_01",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "strong_fit",
+  "facts": [
+    {
+      "id": "b_pub01_00",
+      "evidence_id": "profile:b_pub01_00",
+      "statement": "以 BM25、向量召回和 RRF 组合商品检索。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "核心项目 / Commerce Search RAG",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_01",
+      "evidence_id": "profile:b_pub01_01",
+      "statement": "商品检索使用 WANDS 的 42,994 件商品与 480 条查询。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "Commerce Search RAG / 数据口径",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_02",
+      "evidence_id": "profile:b_pub01_02",
+      "statement": "固定 Top-10 评测中 nDCG@10 由 0.6667 变为 0.7476。",
+      "project_id": "p_pub01_0",
+      "source_id": "pub01",
+      "locator": "Commerce Search RAG / 指标",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_03",
+      "evidence_id": "profile:b_pub01_03",
+      "statement": "将单 Agent 调查与确定性 Runtime 分离。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 架构",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_04",
+      "evidence_id": "profile:b_pub01_04",
+      "statement": "写动作经过人工审批，并在执行后验证。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 执行控制",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_05",
+      "evidence_id": "profile:b_pub01_05",
+      "statement": "Runtime 评测覆盖 10 个场景，设置独立复核与来源检查。",
+      "project_id": "p_pub01_1",
+      "source_id": "pub01",
+      "locator": "CausalOps / 评测",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_06",
+      "evidence_id": "profile:b_pub01_06",
+      "statement": "组合规则、置信度判断和 LLM 复核完成标题姓名抽取。",
+      "project_id": "p_pub01_2",
+      "source_id": "pub01",
+      "locator": "Agentic Workflow",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub01_07",
+      "evidence_id": "profile:b_pub01_07",
+      "statement": "标题抽取在冻结测试集上自报准确率 99.8%。",
+      "project_id": "p_pub01_2",
+      "source_id": "pub01",
+      "locator": "Agentic Workflow / 指标",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：以 BM25、向量召回和 RRF 组合商品检索。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub01_00"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：商品检索使用 WANDS 的 42,994 件商品与 480 条查询。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub01_01"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本01"
+    },
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "SQLite",
+      "BM25",
+      "RRF"
+    ],
+    "projects": [
+      {
+        "id": "p_pub01_0",
+        "name": "商品检索 RAG",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_00",
+            "text": "以 BM25、向量召回和 RRF 组合商品检索。"
+          },
+          {
+            "id": "b_pub01_01",
+            "text": "商品检索使用 WANDS 的 42,994 件商品与 480 条查询。"
+          },
+          {
+            "id": "b_pub01_02",
+            "text": "固定 Top-10 评测中 nDCG@10 由 0.6667 变为 0.7476。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub01_1",
+        "name": "运维诊断 Runtime",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_03",
+            "text": "将单 Agent 调查与确定性 Runtime 分离。"
+          },
+          {
+            "id": "b_pub01_04",
+            "text": "写动作经过人工审批，并在执行后验证。"
+          },
+          {
+            "id": "b_pub01_05",
+            "text": "Runtime 评测覆盖 10 个场景，设置独立复核与来源检查。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub01_2",
+        "name": "公文抽取工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub01_06",
+            "text": "组合规则、置信度判断和 LLM 复核完成标题姓名抽取。"
+          },
+          {
+            "id": "b_pub01_07",
+            "text": "标题抽取在冻结测试集上自报准确率 99.8%。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

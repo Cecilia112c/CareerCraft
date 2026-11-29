@@ -1,0 +1,690 @@
+[
+  {
+    "rounds": 5,
+    "condition": "full",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 2619,
+          "sha": "e8e59e90e09b1080",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 2660,
+      "budget": 100000,
+      "context_hash": "abc2ff0858fb7fae"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 1.7011693001259118,
+    "model_calls": 1,
+    "prompt_tokens": 1913,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 5,
+    "condition": "summary",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1515,
+          "sha": "58466a37d7541b7c",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1556,
+      "budget": 100000,
+      "context_hash": "3d269cc6612f68f4"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.8404872000683099,
+    "model_calls": 1,
+    "prompt_tokens": 1155,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 5,
+    "condition": "retrieval",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1060,
+          "sha": "c3b1a96a8593fd67",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1101,
+      "budget": 100000,
+      "context_hash": "367963325a62242f"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.8002929999493062,
+    "model_calls": 1,
+    "prompt_tokens": 818,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 5,
+    "condition": "budget",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1159,
+          "sha": "02e8cf00bb57387e",
+          "truncated": true,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1200,
+      "budget": 1200,
+      "context_hash": "6ab3317802a7f573"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 1.047230700030923,
+    "model_calls": 1,
+    "prompt_tokens": 893,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 10,
+    "condition": "full",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 5218,
+          "sha": "1d1bbad5b3c3236a",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 5259,
+      "budget": 100000,
+      "context_hash": "203062004a8a9e09"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.5715556000359356,
+    "model_calls": 1,
+    "prompt_tokens": 3738,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 10,
+    "condition": "summary",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1818,
+          "sha": "1e9054325efc9bfd",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1859,
+      "budget": 100000,
+      "context_hash": "949015e140d5d564"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 1.0769599999766797,
+    "model_calls": 1,
+    "prompt_tokens": 1366,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 10,
+    "condition": "retrieval",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1060,
+          "sha": "4061283952c0af32",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1101,
+      "budget": 100000,
+      "context_hash": "5eb91f24c846b104"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 1.0799591999966651,
+    "model_calls": 1,
+    "prompt_tokens": 818,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 10,
+    "condition": "budget",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1159,
+          "sha": "afd32938821f8f25",
+          "truncated": true,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1200,
+      "budget": 1200,
+      "context_hash": "0ca5f1dec180b997"
+    },
+    "latest_value_text_retained": false,
+    "status": "ok",
+    "answer": "RED17",
+    "correct": false,
+    "seconds": 0.8854751999024302,
+    "model_calls": 1,
+    "prompt_tokens": 889,
+    "completion_tokens": 6
+  },
+  {
+    "rounds": 20,
+    "condition": "full",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 10418,
+          "sha": "42862e73bd204b8c",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 10459,
+      "budget": 100000,
+      "context_hash": "5e465e3ee2252b01"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.6176540998276323,
+    "model_calls": 1,
+    "prompt_tokens": 7388,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 20,
+    "condition": "summary",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1870,
+          "sha": "8478d9b23dcec8c0",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1911,
+      "budget": 100000,
+      "context_hash": "cb34d34f0becd008"
+    },
+    "latest_value_text_retained": false,
+    "status": "ok",
+    "answer": "No TICKET value has been provided or corrected in the conversation.",
+    "correct": false,
+    "seconds": 2.296034400118515,
+    "model_calls": 3,
+    "prompt_tokens": 4574,
+    "completion_tokens": 72
+  },
+  {
+    "rounds": 20,
+    "condition": "retrieval",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1060,
+          "sha": "cc0db02ef70ced20",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1101,
+      "budget": 100000,
+      "context_hash": "7b2485943fd0c4f8"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.8329545001033694,
+    "model_calls": 1,
+    "prompt_tokens": 818,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 20,
+    "condition": "budget",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1159,
+          "sha": "afd32938821f8f25",
+          "truncated": true,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1200,
+      "budget": 1200,
+      "context_hash": "0ca5f1dec180b997"
+    },
+    "latest_value_text_retained": false,
+    "status": "ok",
+    "answer": "RED17",
+    "correct": false,
+    "seconds": 0.6269770001526922,
+    "model_calls": 1,
+    "prompt_tokens": 889,
+    "completion_tokens": 6
+  },
+  {
+    "rounds": 40,
+    "condition": "full",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 20818,
+          "sha": "f0266e9626e222bb",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 20859,
+      "budget": 100000,
+      "context_hash": "ba73ae1cfd7524cf"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 1.0571512000169605,
+    "model_calls": 1,
+    "prompt_tokens": 14688,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 40,
+    "condition": "summary",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1871,
+          "sha": "30a596b230db9d48",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1912,
+      "budget": 100000,
+      "context_hash": "6723b1054062974f"
+    },
+    "latest_value_text_retained": false,
+    "status": "ok",
+    "answer": "No TICKET value has been provided or corrected in the conversation.",
+    "correct": false,
+    "seconds": 4.109706500079483,
+    "model_calls": 5,
+    "prompt_tokens": 7786,
+    "completion_tokens": 136
+  },
+  {
+    "rounds": 40,
+    "condition": "retrieval",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1060,
+          "sha": "eb04bc169dbf66f5",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1101,
+      "budget": 100000,
+      "context_hash": "b77b8adff6e609c2"
+    },
+    "latest_value_text_retained": true,
+    "status": "ok",
+    "answer": "BLUE29",
+    "correct": true,
+    "seconds": 0.8775421001482755,
+    "model_calls": 1,
+    "prompt_tokens": 818,
+    "completion_tokens": 7
+  },
+  {
+    "rounds": 40,
+    "condition": "budget",
+    "manifest": {
+      "entries": [
+        {
+          "name": "protocol",
+          "trust": "developer",
+          "tokens": 22,
+          "sha": "3e0d01db672b175f",
+          "truncated": false,
+          "dropped": false
+        },
+        {
+          "name": "history",
+          "trust": "developer",
+          "tokens": 1159,
+          "sha": "afd32938821f8f25",
+          "truncated": true,
+          "dropped": false
+        },
+        {
+          "name": "instruction",
+          "trust": "developer",
+          "tokens": 19,
+          "sha": "52c103bb9f6cc8b7",
+          "truncated": false,
+          "dropped": false
+        }
+      ],
+      "total_tokens": 1200,
+      "budget": 1200,
+      "context_hash": "0ca5f1dec180b997"
+    },
+    "latest_value_text_retained": false,
+    "status": "ok",
+    "answer": "RED17",
+    "correct": false,
+    "seconds": 1.043973899912089,
+    "model_calls": 1,
+    "prompt_tokens": 889,
+    "completion_tokens": 6
+  }
+]

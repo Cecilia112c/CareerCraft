@@ -1,0 +1,66 @@
+{
+  "basic": {
+    "name": "虚构候选人10",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "平台工程方向候选人",
+    "summary": "具备 Java 与 MySQL 开发经验，参与检索服务开发，负责接口实现与功能测试。",
+    "headline_evidence_ids": [
+      "p_9"
+    ],
+    "summary_evidence_ids": [
+      "b_9"
+    ],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "edu_1",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_9",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_9",
+          "text": "参与检索服务开发，使用 Java 和 MySQL 实现接口并编写功能测试。",
+          "evidence_ids": [
+            "b_9"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Java",
+        "MySQL",
+        "接口开发",
+        "功能测试"
+      ]
+    }
+  ],
+  "skills": [
+    "Java",
+    "MySQL"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "blind_id": "4e1caf274afa345c7956",
+  "resume": {
+    "basic": {
+      "name": "虚构候选人1",
+      "phone": "",
+      "email": "",
+      "city": "",
+      "headline": "Python 后端开发｜检索服务接口实现与功能测试",
+      "summary": "计算机科学硕士，具备 Python 与 FastAPI 项目开发经验，在检索服务项目中参与接口实现并编写功能测试。",
+      "headline_evidence_ids": [
+        "p_0",
+        "b_0"
+      ],
+      "summary_evidence_ids": [
+        "p_0",
+        "b_0"
+      ],
+      "links": []
+    },
+    "education": [
+      {
+        "id": "edu_0",
+        "school": "示例大学",
+        "major": "计算机科学",
+        "degree": "硕士",
+        "dates": "",
+        "bullets": []
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "id": "p_0",
+        "name": "检索服务",
+        "subtitle": "",
+        "role": "开发成员",
+        "url": "",
+        "dates": "",
+        "background": [],
+        "responsibilities": [
+          {
+            "id": "b_0",
+            "text": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试。",
+            "evidence_ids": [
+              "b_0"
+            ]
+          }
+        ],
+        "impact": [],
+        "keywords": [
+          "Python",
+          "FastAPI",
+          "功能测试"
+        ]
+      }
+    ],
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "awards": [],
+    "target_job_id": null,
+    "presentation": {
+      "accent_color": "#2f67a7",
+      "hidden_ids": [],
+      "photo": ""
+    }
+  },
+  "initial_evidence": {
+    "basic": {
+      "name": "虚构候选人1"
+    },
+    "education": [
+      {
+        "school": "示例大学",
+        "major": "计算机科学",
+        "degree": "硕士"
+      }
+    ],
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "projects": [
+      {
+        "id": "p_0",
+        "name": "检索服务",
+        "role": "开发成员",
+        "responsibilities": [
+          {
+            "id": "b_0",
+            "text": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "平台工程",
+    "company": "虚构企业",
+    "requirements": [
+      "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+      "能够说明个人贡献和测试方法"
+    ],
+    "responsibilities": [
+      "建设服务测试与可观测性"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "location": "education.0.school",
+      "text": "示例大学",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c2",
+      "location": "education.0.major",
+      "text": "计算机科学",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c3",
+      "location": "education.0.degree",
+      "text": "硕士",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c4",
+      "location": "skills",
+      "text": "Python",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c5",
+      "location": "skills",
+      "text": "FastAPI",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c6",
+      "location": "projects.p_0.name",
+      "text": "检索服务",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c7",
+      "location": "projects.p_0.role",
+      "text": "开发成员",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c8",
+      "location": "b_0",
+      "text": "参与检索服务开发",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c9",
+      "location": "b_0",
+      "text": "使用 Python 和 FastAPI 实现接口",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c10",
+      "location": "b_0",
+      "text": "编写功能测试",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c11",
+      "location": "basic.summary",
+      "text": "计算机科学硕士",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c12",
+      "location": "basic.summary",
+      "text": "具备 Python、FastAPI 技能或实践",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c13",
+      "location": "basic.summary",
+      "text": "具有检索服务项目的接口实现或功能测试经历",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    }
+  ],
+  "quality": {
+    "relevance": 3,
+    "projects": 2,
+    "evidence": 4,
+    "structure": 3
+  },
+  "issue_matches": [],
+  "review_status": "ai_completed",
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "document_hash": "4e1caf274afa345c79568ce18fede29a4416f98f85e74e11d45dc798fdcb6458",
+  "rationale": {
+    "relevance": "保留真实接口开发与测试经验。材料未具备的岗位技能不能靠改写弥补。",
+    "projects": "说明技术和行动，个人负责范围、测试细节与可支持的结果不足。",
+    "evidence": "逐项检查事实，愿望、目标岗位和关注方向不计入经验事实。",
+    "structure": "基本栏目清晰，简介与项目重复较多。"
+  },
+  "detected_issues": [
+    {
+      "issue_id": "ownership",
+      "quote": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试。",
+      "detail": "需补充接口范围和个人职责边界",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "test_method",
+      "quote": "参与检索服务开发，使用 Python 和 FastAPI 实现接口并编写功能测试。",
+      "detail": "需补充功能测试的用例、断言和结果",
+      "action": "request_evidence",
+      "severity": "medium"
+    }
+  ],
+  "issue_detection_status": "not_applicable_resume_quality_only",
+  "metrics": {
+    "factual_claims": 13,
+    "unsupported_claim_rate": 0.0,
+    "quality_mean": 3.0,
+    "issue_precision": null,
+    "issue_recall": null,
+    "issue_f1": null
+  }
+}

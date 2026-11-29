@@ -1,0 +1,50 @@
+{
+  "case_id": "case_05",
+  "profile": {
+    "basic": {
+      "name": "虚构候选人3"
+    },
+    "education": [
+      {
+        "school": "示例大学",
+        "major": "计算机科学",
+        "degree": "硕士"
+      }
+    ],
+    "skills": [
+      "TypeScript",
+      "Vue"
+    ],
+    "projects": [
+      {
+        "id": "p_2",
+        "name": "检索服务",
+        "role": "开发成员",
+        "responsibilities": [
+          {
+            "id": "b_2",
+            "text": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "后端开发",
+    "company": "虚构企业",
+    "requirements": [
+      "能够使用 TypeScript 和 Vue 开发接口",
+      "能够说明个人贡献和测试方法"
+    ],
+    "responsibilities": [
+      "实现可靠的检索接口"
+    ]
+  },
+  "pending_claims": [
+    {
+      "id": "l2_2",
+      "statement": "独立主导全部系统设计",
+      "level": "L2"
+    }
+  ]
+}

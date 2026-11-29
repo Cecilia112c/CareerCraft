@@ -1,0 +1,176 @@
+{
+  "retrieved_at": "2026-11-23",
+  "method": "Author-published resumes read using web tools; Chinese concise paraphrases, not full resume copies. Locators refer to the inspected rendering, not permanent webpage line numbers.",
+  "sources": [
+    {
+      "id": "pub01",
+      "url": "https://www.zhengyang.xin/resume",
+      "kind": "author_resume_html",
+      "skills": ["Python", "FastAPI", "PostgreSQL", "SQLite", "BM25", "RRF"],
+      "projects": ["商品检索 RAG", "运维诊断 Runtime", "公文抽取工作流"],
+      "facts": [
+        [0, "以 BM25、向量召回和 RRF 组合商品检索。", "核心项目 / Commerce Search RAG"],
+        [0, "商品检索使用 WANDS 的 42,994 件商品与 480 条查询。", "Commerce Search RAG / 数据口径"],
+        [0, "固定 Top-10 评测中 nDCG@10 由 0.6667 变为 0.7476。", "Commerce Search RAG / 指标"],
+        [1, "将单 Agent 调查与确定性 Runtime 分离。", "CausalOps / 架构"],
+        [1, "写动作经过人工审批，并在执行后验证。", "CausalOps / 执行控制"],
+        [1, "Runtime 评测覆盖 10 个场景，设置独立复核与来源检查。", "CausalOps / 评测"],
+        [2, "组合规则、置信度判断和 LLM 复核完成标题姓名抽取。", "Agentic Workflow"],
+        [2, "标题抽取在冻结测试集上自报准确率 99.8%。", "Agentic Workflow / 指标"]
+      ]
+    },
+    {
+      "id": "pub02",
+      "url": "https://github.com/kota-kawa/resume",
+      "kind": "author_github_resume",
+      "skills": ["Python", "FastAPI", "Redis", "PostgreSQL", "LangGraph", "MCP", "Docker"],
+      "projects": ["对话服务", "资源执行内核", "浏览器 Agent"],
+      "facts": [
+        [0, "对话服务使用 FastAPI 与 Next.js，提供多模型流式响应。", "Key Projects / ChatCore-AI"],
+        [0, "Redis 保存会话上下文并配合用量控制。", "ChatCore-AI / production operation"],
+        [0, "未展示的研究步骤失败时丢弃缓冲后重试。", "Development Challenges / Recovering Long LLM Streams"],
+        [0, "已展示的回答采用有上限的续写与重复检测。", "Recovering Long LLM Streams / Solution"],
+        [1, "资源内核支持注册、检索、选择和策略门控执行。", "Key Projects / Marmo-Core"],
+        [1, "内核提供审计轨迹和确定性模拟运行。", "Marmo-Core / Summary"],
+        [2, "浏览器工具以 FastAPI 与 noVNC 提供控制界面。", "Key Projects / Browser-Agent"],
+        [2, "WebArena Shopping 自报成功率 32.6%，187 项任务、最多 40 步和 4 次重试。", "Browser-Agent / benchmark conditions"]
+      ]
+    },
+    {
+      "id": "pub03",
+      "url": "https://michaelluochen.com/resume/",
+      "kind": "author_resume_html",
+      "skills": ["TypeScript", "Rust", "PostgreSQL", "MLX", "GitHub Actions"],
+      "projects": ["代码 Agent Runtime", "Agent 云工作区", "端侧模型压缩"],
+      "facts": [
+        [0, "扩展代码 Agent 的并行工具调用。", "Experience / Zerg AI / ZTC"],
+        [0, "使用 worktree 隔离后台 Agent 的代码修改。", "Zerg AI / ZTC"],
+        [0, "加入上下文压缩与跨会话流恢复。", "Zerg AI / ZTC"],
+        [1, "以 Rust FUSE 客户端连接云端 Agent 文件工作区。", "Zerg AI / ZergBox"],
+        [1, "文件协议支持撤销访问和并发修改检测。", "ZergBox / filesystem protocol"],
+        [1, "构建带检查点恢复的 CI runner 池。", "Zerg AI / Zergstack"],
+        [2, "通过专家裁剪与 mxfp4 量化压缩模型。", "Projects / Apple Silicon LLMs"],
+        [2, "自报模型由 69GB 压缩到 14GB，目标为 24GB 设备无交换运行。", "Apple Silicon LLMs / Ornith"]
+      ]
+    },
+    {
+      "id": "pub04",
+      "url": "https://ranxi.top/cv_cn/agent-dev/resume-zh_CN.pdf",
+      "kind": "author_resume_pdf",
+      "skills": ["Python", "FastAPI", "Redis", "Vue", "LangGraph", "PyTorch", "MCP"],
+      "projects": ["Agent 执行基础设施", "数据排查 Agent", "演示稿生成 Agent"],
+      "facts": [
+        [0, "参与基于 Kubernetes 的 Agent 容器隔离与调度。", "p1 / 实习 / Agent 沙箱与调度系统"],
+        [0, "设计 Session 持久化以支持长任务上下文。", "p1 / Session 管理与链路优化"],
+        [1, "搭建包含取数、分析和结论生成的五阶段排查流程。", "p1 / OI 排查 Agent"],
+        [1, "开发 12 个工具函数连接 Hive 与 Presto。", "p1 / OI 排查 Agent / 工具"],
+        [1, "以 CDP 连接恢复和任务续传处理断点。", "p1 / OI 排查 Agent / 恢复"],
+        [1, "简历自报排查耗时从 40 分钟降到 4 分钟。", "p1 / OI 排查 Agent / 耗时"],
+        [2, "演示稿生成流程包含 Playwright 检查与视觉修复。", "p2 / SlidePilot"],
+        [2, "以 DOM 和像素检查检测页面溢出及低对比度。", "p2 / SlidePilot / QA"]
+      ]
+    },
+    {
+      "id": "pub05",
+      "url": "https://gauravsurtani.github.io/resume.pdf",
+      "kind": "author_resume_pdf",
+      "skills": ["Python", "TypeScript", "FastAPI", "Redis", "Neo4j", "MCP", "Playwright"],
+      "projects": ["技术面试与求职 Agent", "招聘数据工具", "语音处理工作流"],
+      "facts": [
+        [0, "技术面试系统将评分关联到回答原文。", "p1 / Experience / AI technical interviewer"],
+        [0, "求职 Agent 收集目标、背景和求职约束。", "p1 / Valence Career Agent"],
+        [0, "求职 Agent 输出技术评估后的成长计划。", "p1 / Valence Career Agent / report"],
+        [1, "招聘工具迁移至 AWS 并加入批量操作。", "p1 / recruiter sourcing and review tool"],
+        [1, "职位采集管道追踪 1,400 余家公司的招聘页面。", "p1 / job-data pipeline"],
+        [1, "通过有范围限制的 API 暴露招聘工具。", "p1 / scoped API"],
+        [2, "多 Agent 转写链将人名转换为母语文字供语音合成使用。", "p1 / transliteration chain"],
+        [2, "简历自报按需扩缩容使 Azure 管道成本降低 40%。", "p1 / on-demand scaling"]
+      ]
+    },
+    {
+      "id": "pub06",
+      "url": "https://rayhanpatel.com/Rayhan_Patel_Resume.pdf",
+      "kind": "author_resume_pdf",
+      "skills": ["Python", "FastAPI", "MCP", "pytest", "vLLM", "Docker", "PostgreSQL"],
+      "projects": ["多租户 Agent 记忆", "购物对话与评测", "端侧语音视觉 Agent"],
+      "facts": [
+        [0, "以 Lambda 与 DynamoDB 实现多租户记忆 MCP 服务核心。", "p1 / 3E / agent-memory"],
+        [0, "记忆写入使用版本控制并默认拒绝跨租户访问。", "p1 / agent-memory / access control"],
+        [0, "在 LoCoMo 和 LongMemEval 上比较三套记忆系统。", "p1 / memory benchmarks"],
+        [0, "固定提示词并校验评测问题集哈希。", "p1 / locked protocol"],
+        [1, "以 FastAPI 异步服务实现购物 Agent 意图路由。", "p1 / Euler AI"],
+        [1, "构建 G-Eval 批处理以检查产品幻觉。", "p1 / Euler AI / evaluator"],
+        [2, "四人活动项目中设计六工具函数调用接口。", "p1 / HVAC Copilot"],
+        [2, "端侧与在线调用的边界由调度器强制执行。", "p1 / HVAC Copilot / boundary"]
+      ]
+    },
+    {
+      "id": "pub07",
+      "url": "https://wiwang.github.io/resume/zhiyong-wang-resume.pdf",
+      "kind": "author_resume_pdf",
+      "skills": ["Python", "LangGraph", "MCP", "PyTorch", "Spark", "Redis", "AWS"],
+      "projects": ["MCP 数据 Agent", "检索与评测", "生产部署"],
+      "facts": [
+        [0, "MCP 客户端与服务器提供 Snowflake 结构化工具查询。", "p1 / Tempo / MCP"],
+        [0, "持久记忆用于跨步骤工作流。", "p1 / Tempo / memory systems"],
+        [1, "以 OpenSearch 实现文档摄取、向量检索和上下文落地。", "p1 / Tempo / RAG"],
+        [1, "评测结合 LLM 裁判、确定性校验与轨迹分析。", "p1 / Tempo / evaluation harness"],
+        [1, "评测检查检索相关性、工具调用和端到端完成情况。", "p1 / evaluation harness / dimensions"],
+        [1, "自报 bi-encoder 相对既有 NLU 基线指标改善 5.3%。", "p1 / sentence-transformer"],
+        [2, "Agent 与 MCP 容器部署在 EKS。", "p1 / Tempo / deployment"],
+        [2, "部署配置自动伸缩、健康探针与集中日志。", "p1 / EKS / reliability"]
+      ]
+    },
+    {
+      "id": "pub08",
+      "url": "https://shenmishajing.github.io/assets/resume.pdf",
+      "kind": "author_resume_pdf",
+      "skills": ["Python", "PyTorch", "CUDA", "Docker"],
+      "projects": ["长程 Agent 评测", "自适应更新系统", "模型预训练"],
+      "facts": [
+        [0, "用工具依赖树程序化生成长程任务评测。", "p2 / Infinite Agentic Benchmark"],
+        [0, "任务包含文档检索、图像推理与代码分析。", "p2 / Infinite Agentic Benchmark / tasks"],
+        [0, "研究交互次数和每步难度对 Agent 性能的影响。", "p2 / Infinite Agentic Benchmark / scaling"],
+        [1, "以 CUSUM 触发器决定部署模型是否更新。", "p2 / Darwin"],
+        [1, "复用监控轨迹选择批次在线学习数据。", "p2 / Darwin / rollouts"],
+        [1, "简历自报相对总是更新策略，更新任务减少 93%。", "p2 / Darwin / update jobs"],
+        [2, "用 Megatron-LM 与 TxT360 进行 1B 模型预训练。", "p2 / 1B Model Pretraining"],
+        [2, "以小模型过滤语料并探索训练配置。", "p2 / 1B Model Pretraining / data"]
+      ]
+    },
+    {
+      "id": "pub09",
+      "url": "https://www.liangchenhao.com/resume/",
+      "kind": "author_resume_html",
+      "skills": ["Java", "Python", "TypeScript", "Spring Boot", "LangChain4j", "Milvus", "Redis"],
+      "projects": ["招聘推荐后端", "Agent 工作流", "可视软件工程评测"],
+      "facts": [
+        [0, "招聘聊天被转换为结构化用人要求。", "Experience / Figwork"],
+        [0, "参与双阶段候选推荐：向量召回与 LLM 重排。", "Figwork / candidate recommendation"],
+        [0, "候选推荐使用招聘者的喜欢或跳过反馈。", "Figwork / online preferences"],
+        [1, "以 Spring Boot 与 LangChain4j 设计可复用节点及条件路由。", "Experience / Segi / workflow engine"],
+        [1, "工作流包含 Milvus 并行检索和 MCP 工具执行。", "Segi / workflow engine / retrieval"],
+        [1, "自报两百余并发压测下，AI 回复成功率由 83% 提高到 96%。", "Segi / fault-tolerant handling"],
+        [2, "收集 33 个来自真实问题的网页修复任务。", "Research / CUA-SWE"],
+        [2, "构建确定性行为验证器，对比代码与 CUA 轨迹。", "Research / CUA-SWE / verifiers"]
+      ]
+    },
+    {
+      "id": "pub10",
+      "url": "https://blog.aiyly.com/about/",
+      "kind": "author_community_blog_resume",
+      "skills": ["TypeScript", "Node.js", "Python", "FastAPI", "Redis", "RabbitMQ", "Docker"],
+      "projects": ["多模态设计 Agent", "任务与账本", "页面发布服务"],
+      "facts": [
+        [0, "将固定 LangGraph 编排迁移为自研 ReAct 循环。", "工作经历 / Packify / 多模态 Agent 运行时"],
+        [0, "工具执行前校验权限、计费条件和参数。", "多模态 Agent 运行时 / 结构化动作"],
+        [0, "用持久化事件与游标同步任务增量状态。", "并发执行与失败恢复"],
+        [1, "原子提交任务状态和产物以支持刷新后恢复。", "并发执行与失败恢复 / 原子提交"],
+        [1, "以用户级行锁串行扣费，保持用户间并行。", "任务与账本一致性"],
+        [1, "支付回调执行校验和去重，避免重复入账。", "任务与账本一致性 / 回调"],
+        [2, "以 RabbitMQ 将页面发布拆成独立 Worker。", "海外站 / 独立发布 Worker"],
+        [2, "灰度约 9,570 页、7 种语言发布实测由约 400 秒降到 157 秒。", "海外站 / 发布性能"]
+      ]
+    }
+  ]
+}

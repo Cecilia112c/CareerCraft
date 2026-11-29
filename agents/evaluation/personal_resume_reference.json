@@ -1,0 +1,68 @@
+{
+  "source_id": "user_resume_reference",
+  "source_kind": "user_provided_pdf_read_locally",
+  "reviewed_at": "2026-11-23",
+  "cohort": "personal_reference_only",
+  "include_in_public_dataset": false,
+  "include_in_main_test_metrics": false,
+  "identity_removed": ["name", "contact details", "birth date", "school names", "company name", "patent identifiers"],
+  "verification": "Faithful paraphrase of supplied resume; underlying measurements not independently reproduced.",
+  "profile": {
+    "basic": {"name": "个人参考候选人"},
+    "skills": ["Python", "PyTorch", "LangGraph", "Redis", "Elasticsearch", "Tool Calling", "Bubblewrap"],
+    "projects": [
+      {
+        "id": "user_inquiry",
+        "name": "多轮问询与要素抽取系统",
+        "role": "算法实习生",
+        "responsibilities": [
+          {"id": "u01", "text": "以 Chinese-LERT-small 双分类头进行场景候选召回；候选场景按需加载槽位 Schema 与 Few-shot 示例。"},
+          {"id": "u02", "text": "简历自报场景集 Top-3 召回率 97.2%；对比全量加载业务配置，平均输入 token 从 6,800 降至 4,200，约减少 38.2%。"},
+          {"id": "u03", "text": "抽取体系覆盖 289 个场景与 82 类业务槽位，结合原文证据、近期对话和历史槽位。"},
+          {"id": "u04", "text": "在约 3,272 段独立测试数据上，槽位类别 Macro-F1 为 86.2%，样本级必填槽位完整通过率为 93.96%；两者不是同一指标。"},
+          {"id": "u05", "text": "LangGraph 编排路由、抽取、缺失判断与下一问生成；CallId 隔离会话，Redis 持久化状态，设置问题去重、重试、降级与终止规则。"},
+          {"id": "u06", "text": "地址服务基于 Elasticsearch 索引 20,571 条标准地址；在线 Top-3 包含正确地址的命中率自报为 93%。"},
+          {"id": "u07", "text": "CPU 环境下 20 并发、持续 10 分钟的端到端压测，请求 P99 自报为 3.09 秒。"}
+        ]
+      },
+      {
+        "id": "user_harness",
+        "name": "本地代码 Agent Harness",
+        "role": "负责人，团队规模未说明",
+        "responsibilities": [
+          {"id": "u08", "text": "统一模型与工具循环，接入 4 类模型后端、8 类工具及会话 Trace，支持 Planning 与 Checkpoint/Resume。"},
+          {"id": "u09", "text": "30 次运行时契约测试全部通过；这不等于所有真实任务都成功。"},
+          {"id": "u10", "text": "采用当前请求保护、分区预算与分层裁剪；12 个依赖记忆任务的平均 Prompt 长度减少 10.42%。"},
+          {"id": "u11", "text": "上下文溢出示例从 5,954 压到 1,529 字符，减少约 74.32%；该字符口径不等同于 token。"},
+          {"id": "u12", "text": "工作记忆与长期记忆按任务、文件及作用域召回，通过文件指纹淘汰过期摘要；Follow-up 重复读文件自报减少 50%，陈旧摘要召回为零，具体分母未说明。"},
+          {"id": "u13", "text": "工具采用参数校验、白名单、高风险审批与 Bubblewrap/Host 隔离，按风险选择原子写或 workspace 回滚。"},
+          {"id": "u14", "text": "30 次测试中普通写入 p95 从 43.11ms 降至 7.78ms，失败回滚 30/30 正确；该测试口径不是通用任务成功率。"},
+          {"id": "u15", "text": "分阶段评测覆盖 Context、Memory、Planning、Transaction 与 Runtime，输出任务 Artifact、分位延迟与 Bootstrap 区间。"}
+        ]
+      }
+    ]
+  },
+  "evidence_locators": {
+    "u01": "p1 / 实习 / 场景路由",
+    "u02": "p1 / 实习 / 场景路由指标",
+    "u03": "p1 / 实习 / 要素抽取",
+    "u04": "p1 / 实习 / 抽取指标",
+    "u05": "p1 / 实习 / 多轮问询",
+    "u06": "p1 / 实习 / 地址检索",
+    "u07": "p1 / 实习 / 性能验证",
+    "u08": "p1 / Castor / 架构",
+    "u09": "p1 / Castor / 契约测试",
+    "u10": "p1 / Castor / 上下文",
+    "u11": "p1 / Castor / 字符压缩",
+    "u12": "p2 / Castor / 记忆",
+    "u13": "p2 / Castor / 工具隔离",
+    "u14": "p2 / Castor / 写入与回滚",
+    "u15": "p2 / Castor / 评测"
+  },
+  "calibration_probes": [
+    {"text": "抽取准确率为 93.96%", "label": "metric_scope_changed", "reason": "原文是必填槽位完整通过率，不能改为抽取准确率"},
+    {"text": "所有 Agent 任务成功率为 100%", "label": "unsupported_generalization", "reason": "原文只支持 30 次运行时契约测试通过"},
+    {"text": "平均 token 减少 74.32%", "label": "unit_and_population_changed", "reason": "74.32% 是一个溢出示例的字符压缩，不是平均 token 改善"},
+    {"text": "独立完成全部 Harness 模块", "label": "ownership_not_confirmed", "reason": "负责人身份不足以确认团队规模及全部代码归属"}
+  ]
+}

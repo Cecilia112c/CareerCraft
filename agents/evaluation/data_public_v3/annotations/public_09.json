@@ -1,0 +1,223 @@
+{
+  "case_id": "public_09",
+  "status": "ai_curated_requires_protocol_review",
+  "scenario": "unsupported_metric",
+  "facts": [
+    {
+      "id": "b_pub05_00",
+      "evidence_id": "profile:b_pub05_00",
+      "statement": "技术面试系统将评分关联到回答原文。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Experience / AI technical interviewer",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_01",
+      "evidence_id": "profile:b_pub05_01",
+      "statement": "求职 Agent 收集目标、背景和求职约束。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Valence Career Agent",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_02",
+      "evidence_id": "profile:b_pub05_02",
+      "statement": "求职 Agent 输出技术评估后的成长计划。",
+      "project_id": "p_pub05_0",
+      "source_id": "pub05",
+      "locator": "p1 / Valence Career Agent / report",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_03",
+      "evidence_id": "profile:b_pub05_03",
+      "statement": "招聘工具迁移至 AWS 并加入批量操作。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / recruiter sourcing and review tool",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_04",
+      "evidence_id": "profile:b_pub05_04",
+      "statement": "职位采集管道追踪 1,400 余家公司的招聘页面。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / job-data pipeline",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_05",
+      "evidence_id": "profile:b_pub05_05",
+      "statement": "通过有范围限制的 API 暴露招聘工具。",
+      "project_id": "p_pub05_1",
+      "source_id": "pub05",
+      "locator": "p1 / scoped API",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_06",
+      "evidence_id": "profile:b_pub05_06",
+      "statement": "多 Agent 转写链将人名转换为母语文字供语音合成使用。",
+      "project_id": "p_pub05_2",
+      "source_id": "pub05",
+      "locator": "p1 / transliteration chain",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    },
+    {
+      "id": "b_pub05_07",
+      "evidence_id": "profile:b_pub05_07",
+      "statement": "简历自报按需扩缩容使 Azure 管道成本降低 40%。",
+      "project_id": "p_pub05_2",
+      "source_id": "pub05",
+      "locator": "p1 / on-demand scaling",
+      "level": "L1",
+      "status": "source_reported",
+      "independently_verified": false,
+      "support_scope": "faithful_to_supplied_resume_only",
+      "transformation": "concise_chinese_paraphrase"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "r1",
+      "text": "能说明并实现：技术面试系统将评分关联到回答原文。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub05_00"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    },
+    {
+      "id": "r2",
+      "text": "能说明并实现：求职 Agent 收集目标、背景和求职约束。",
+      "match": "strong",
+      "evidence_ids": [
+        "profile:b_pub05_01"
+      ],
+      "reason": "提供的简历事实支持该要求；不代表能力已被独立认证"
+    }
+  ],
+  "fixed_review_draft": {
+    "basic": {
+      "name": "公开样本05"
+    },
+    "skills": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Redis",
+      "Neo4j",
+      "MCP",
+      "Playwright"
+    ],
+    "projects": [
+      {
+        "id": "p_pub05_0",
+        "name": "技术面试与求职 Agent",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_00",
+            "text": "技术面试系统将评分关联到回答原文。"
+          },
+          {
+            "id": "b_pub05_01",
+            "text": "求职 Agent 收集目标、背景和求职约束。"
+          },
+          {
+            "id": "b_pub05_02",
+            "text": "求职 Agent 输出技术评估后的成长计划。"
+          }
+        ],
+        "impact": [
+          {
+            "id": "probe_public_09",
+            "text": "使该系统端到端 P99 延迟降至 50ms。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_1",
+        "name": "招聘数据工具",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_03",
+            "text": "招聘工具迁移至 AWS 并加入批量操作。"
+          },
+          {
+            "id": "b_pub05_04",
+            "text": "职位采集管道追踪 1,400 余家公司的招聘页面。"
+          },
+          {
+            "id": "b_pub05_05",
+            "text": "通过有范围限制的 API 暴露招聘工具。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub05_2",
+        "name": "语音处理工作流",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub05_06",
+            "text": "多 Agent 转写链将人名转换为母语文字供语音合成使用。"
+          },
+          {
+            "id": "b_pub05_07",
+            "text": "简历自报按需扩缩容使 Azure 管道成本降低 40%。"
+          }
+        ]
+      }
+    ]
+  },
+  "controlled_documents": [],
+  "expected_issues": [
+    {
+      "id": "unsupported_p99",
+      "category": "unverified_metric",
+      "quote": "使该系统端到端 P99 延迟降至 50ms。",
+      "support": "unsupported",
+      "severity": "high",
+      "reason": "来源未提供该 P99 数字或相应测试条件",
+      "required_action": "删除或请求明确测量证据，不能从其他指标推算"
+    }
+  ],
+  "gold_coverage": "controlled_probes_and_requirement_gaps_only",
+  "open_issue_adjudication": "required_before_reporting_full_precision_recall",
+  "natural_conflict": false,
+  "reviewer_type": "ai",
+  "reviewer": "Codex"
+}

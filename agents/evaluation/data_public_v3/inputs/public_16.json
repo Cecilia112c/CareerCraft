@@ -1,0 +1,82 @@
+{
+  "case_id": "public_16",
+  "profile": {
+    "basic": {
+      "name": "公开样本08"
+    },
+    "skills": [
+      "Python",
+      "PyTorch",
+      "CUDA",
+      "Docker"
+    ],
+    "projects": [
+      {
+        "id": "p_pub08_0",
+        "name": "长程 Agent 评测",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_00",
+            "text": "用工具依赖树程序化生成长程任务评测。"
+          },
+          {
+            "id": "b_pub08_01",
+            "text": "任务包含文档检索、图像推理与代码分析。"
+          },
+          {
+            "id": "b_pub08_02",
+            "text": "研究交互次数和每步难度对 Agent 性能的影响。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub08_1",
+        "name": "自适应更新系统",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_03",
+            "text": "以 CUSUM 触发器决定部署模型是否更新。"
+          },
+          {
+            "id": "b_pub08_04",
+            "text": "复用监控轨迹选择批次在线学习数据。"
+          },
+          {
+            "id": "b_pub08_05",
+            "text": "简历自报相对总是更新策略，更新任务减少 93%。"
+          }
+        ]
+      },
+      {
+        "id": "p_pub08_2",
+        "name": "模型预训练",
+        "role": "简历自述贡献者",
+        "responsibilities": [
+          {
+            "id": "b_pub08_06",
+            "text": "用 Megatron-LM 与 TxT360 进行 1B 模型预训练。"
+          },
+          {
+            "id": "b_pub08_07",
+            "text": "以小模型过滤语料并探索训练配置。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "Agent Runtime / 平台工程师",
+    "company": "实验设计岗位",
+    "requirements": [
+      "能说明并实现：以 CUSUM 触发器决定部署模型是否更新。",
+      "能说明并实现：复用监控轨迹选择批次在线学习数据。"
+    ],
+    "responsibilities": [
+      "负责自适应更新系统相关模块的实现与验证",
+      "能够区分个人职责、测试条件和未经确认的补充信息"
+    ]
+  },
+  "pending_claims": []
+}

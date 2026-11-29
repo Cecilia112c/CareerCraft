@@ -1,0 +1,14 @@
+[
+  {
+    "blind_id": "dc035e6f426b1c55fae7",
+    "case_id": "case_01",
+    "arm": "B",
+    "phase": "draft"
+  },
+  {
+    "blind_id": "37b54312de9f94eb2b10",
+    "case_id": "case_01",
+    "arm": "B",
+    "phase": "final"
+  }
+]

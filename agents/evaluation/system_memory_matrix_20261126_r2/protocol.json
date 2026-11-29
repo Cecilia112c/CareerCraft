@@ -1,0 +1,78 @@
+{
+  "conditions": [
+    "none",
+    "working",
+    "long",
+    "both"
+  ],
+  "tasks": [
+    [
+      "1",
+      "A",
+      1,
+      "ALPHA17"
+    ],
+    [
+      "1",
+      "A",
+      1,
+      "ALPHA17"
+    ],
+    [
+      "1",
+      "A",
+      1,
+      "ALPHA17"
+    ],
+    [
+      "1",
+      "A",
+      2,
+      "BETA29"
+    ],
+    [
+      "1",
+      "A",
+      2,
+      "BETA29"
+    ],
+    [
+      "1",
+      "B",
+      1,
+      "GAMMA33"
+    ],
+    [
+      "2",
+      "A",
+      1,
+      "DELTA44"
+    ],
+    [
+      "1",
+      "A",
+      2,
+      "BETA29"
+    ],
+    [
+      "1",
+      "A",
+      3,
+      "EPS55"
+    ],
+    [
+      "1",
+      "A",
+      3,
+      "EPS55"
+    ]
+  ],
+  "preference_update_at_turn": 5,
+  "user1_styles": [
+    "STYLE_BRIEF",
+    "STYLE_DETAIL"
+  ],
+  "user2_style": "STYLE_FORMAL",
+  "long_memory": "explicit active preferences, not an invented file cache",
+  "scope": "one controlled repeated workflow; no independent population efficacy claim"
+}

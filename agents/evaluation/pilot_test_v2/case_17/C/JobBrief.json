@@ -1,0 +1,38 @@
+{
+  "title": "后端开发",
+  "company": "虚构企业",
+  "city": "",
+  "requirements": [
+    {
+      "req_id": "req_1_513d09ef52",
+      "text": "使用 Python 开发分布式服务，具备 Kubernetes 经验",
+      "category": "must",
+      "skills": [
+        "Python",
+        "分布式服务",
+        "Kubernetes"
+      ],
+      "source_quote": "使用 Python 开发分布式服务，具备 Kubernetes 经验"
+    },
+    {
+      "req_id": "req_2_2223575e15",
+      "text": "能够说明个人贡献和测试方法",
+      "category": "must",
+      "skills": [
+        "测试"
+      ],
+      "source_quote": "能够说明个人贡献和测试方法"
+    }
+  ],
+  "responsibilities": [
+    "实现可靠的检索接口"
+  ],
+  "skills": [
+    "Python",
+    "分布式服务",
+    "Kubernetes",
+    "检索接口",
+    "测试"
+  ],
+  "summary": "使用Python开发分布式服务并实现检索接口"
+}

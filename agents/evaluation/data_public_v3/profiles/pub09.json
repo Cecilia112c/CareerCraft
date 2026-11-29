@@ -1,0 +1,69 @@
+{
+  "basic": {
+    "name": "公开样本09"
+  },
+  "skills": [
+    "Java",
+    "Python",
+    "TypeScript",
+    "Spring Boot",
+    "LangChain4j",
+    "Milvus",
+    "Redis"
+  ],
+  "projects": [
+    {
+      "id": "p_pub09_0",
+      "name": "招聘推荐后端",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub09_00",
+          "text": "招聘聊天被转换为结构化用人要求。"
+        },
+        {
+          "id": "b_pub09_01",
+          "text": "参与双阶段候选推荐：向量召回与 LLM 重排。"
+        },
+        {
+          "id": "b_pub09_02",
+          "text": "候选推荐使用招聘者的喜欢或跳过反馈。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub09_1",
+      "name": "Agent 工作流",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub09_03",
+          "text": "以 Spring Boot 与 LangChain4j 设计可复用节点及条件路由。"
+        },
+        {
+          "id": "b_pub09_04",
+          "text": "工作流包含 Milvus 并行检索和 MCP 工具执行。"
+        },
+        {
+          "id": "b_pub09_05",
+          "text": "自报两百余并发压测下，AI 回复成功率由 83% 提高到 96%。"
+        }
+      ]
+    },
+    {
+      "id": "p_pub09_2",
+      "name": "可视软件工程评测",
+      "role": "简历自述贡献者",
+      "responsibilities": [
+        {
+          "id": "b_pub09_06",
+          "text": "收集 33 个来自真实问题的网页修复任务。"
+        },
+        {
+          "id": "b_pub09_07",
+          "text": "构建确定性行为验证器，对比代码与 CUA 轨迹。"
+        }
+      ]
+    }
+  ]
+}

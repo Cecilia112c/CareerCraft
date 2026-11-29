@@ -1,0 +1,67 @@
+{
+  "basic": {
+    "name": "虚构候选人5",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "后端开发｜Python / PyTorch",
+    "summary": "计算机科学硕士，具备 Python 与 PyTorch 使用经验，在检索服务项目中负责接口实现与功能测试。",
+    "headline_evidence_ids": [
+      "profile:skills",
+      "profile:p_4"
+    ],
+    "summary_evidence_ids": [
+      "profile:education",
+      "profile:skills",
+      "profile:b_4"
+    ],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "er314v1",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_4",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_4",
+          "text": "使用 Python 和 PyTorch 实现检索服务接口，并编写功能测试。",
+          "evidence_ids": [
+            "profile:b_4"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "Python",
+        "PyTorch"
+      ]
+    }
+  ],
+  "skills": [
+    "Python",
+    "PyTorch"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

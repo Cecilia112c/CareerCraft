@@ -1,0 +1,180 @@
+{
+  "case_id": "case_08",
+  "candidate_id": "candidate_04",
+  "arm": "C",
+  "input_hash": "8667a545dd13cf72fd96d08f52d28015b91dd8d2e7927cea81849a113ec1513a",
+  "rounds": [
+    {
+      "round": 1,
+      "feedback": {
+        "coverage": [
+          {
+            "requirement": "具备 CUDA 内核优化经验",
+            "status": "missing",
+            "quote": ""
+          },
+          {
+            "requirement": "能够说明个人贡献和测试方法",
+            "status": "partial",
+            "quote": "参与检索服务开发，使用 Go 和 Gin 实现接口并编写功能测试"
+          }
+        ],
+        "issues": [
+          {
+            "category": "hard_requirement",
+            "severity": "high",
+            "quote": "",
+            "problem": "JD 明确要求 CUDA 内核优化经验，简历通篇未出现 CUDA、GPU、内核优化等任何相关内容，属于硬性要求完全缺失。",
+            "suggestion": "若确有 GPU/CUDA 相关课程项目或实验，应补充具体内核、优化手段（如共享内存、合并访存）与加速比；若确实没有，需评估是否值得投递，或在面试前准备可迁移的并行计算基础说明，但不得虚构经历。",
+            "likely_question": "JD 要求 CUDA 内核优化经验，你的简历里完全没有相关经历，你怎么看自己与这个岗位的匹配度？"
+          },
+          {
+            "category": "vague",
+            "severity": "high",
+            "quote": "参与检索服务开发",
+            "problem": "“参与”是典型模糊动词，看不出候选人具体负责哪个模块、写了多少代码、是核心开发还是边缘协助，无法判断真实贡献边界。",
+            "suggestion": "把“参与”改为具体动作，例如“负责检索接口 X 的设计与实现，独立完成 N 个 API 及对应单测”，并说明团队规模与自己承担的比例。",
+            "likely_question": "你说“参与检索服务开发”，具体哪部分是你独立完成的？哪些是别人做的？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "使用 Go 和 Gin 实现接口并编写功能测试",
+            "problem": "只有动作（实现接口、写功能测试），没有结果：接口数量、QPS、延迟、测试覆盖率、发现并修复了什么问题全部缺失，无法评估项目含金量。",
+            "suggestion": "补充 S/T/A/R：项目背景与规模、你的任务、具体技术动作、可量化结果（如接口 P99 延迟、测试覆盖率达到多少、上线后故障率变化）。",
+            "likely_question": "这个检索服务大概什么规模？你写的接口有多少个、测试覆盖了哪些场景、上线后效果如何？"
+          },
+          {
+            "category": "star_weak",
+            "severity": "high",
+            "quote": "编写功能测试",
+            "problem": "JD 职责是“建设服务测试与可观测性”，简历只提到“功能测试”，未涉及可观测性（日志、指标、链路追踪、告警）任何内容，与岗位核心职责错位。",
+            "suggestion": "若有日志/监控/告警/埋点相关实践应明确写出工具与指标；若没有，应在面试前系统准备可观测性三支柱（metrics/logs/traces）的基本概念与落地思路，并在简历中如实补充已做过的部分。",
+            "likely_question": "岗位要做服务测试与可观测性建设，你做过哪些监控指标、日志或链路追踪方面的工作？"
+          },
+          {
+            "category": "unverified_metric",
+            "severity": "medium",
+            "quote": "",
+            "problem": "简历没有任何数字：没有接口数量、测试用例数、覆盖率、性能指标，全部为定性描述，面试官无法判断项目深度。",
+            "suggestion": "为每段项目补充至少 2 个可核实的数字，并注明测量方式（如“用 go test -cover 测得覆盖率 X%”“压测工具测得 P99 为 Y ms”）。",
+            "likely_question": "你提到编写功能测试，覆盖率是多少？怎么统计的？"
+          },
+          {
+            "category": "keyword",
+            "severity": "medium",
+            "quote": "技术关键词：Go / Gin",
+            "problem": "JD 关键词“CUDA”“内核优化”“可观测性”“服务测试”在简历技能与项目部分基本未出现（仅简介中出现“可观测性”一词但无经历支撑），关键词覆盖度低。",
+            "suggestion": "技能栏按 JD 关键词重组，只保留有真实经历支撑的项；对“可观测性”等仅在简介出现的词，要么在项目中给出对应经历，要么删除以免被追问穿帮。",
+            "likely_question": "你简介里写聚焦可观测性建设，具体做过什么？"
+          },
+          {
+            "category": "inflation_risk",
+            "severity": "medium",
+            "quote": "目标平台工程岗位，聚焦服务测试与可观测性建设",
+            "problem": "个人简介声称聚焦“服务测试与可观测性建设”，但项目经历中只有“功能测试”，简介与经历不匹配，存在自我定位拔高的风险。",
+            "suggestion": "让简介与经历严格对应：简介中出现的每个方向都应在项目里有对应证据，否则改为“希望在该方向发展”的表述。",
+            "likely_question": "你说自己聚焦可观测性建设，能举一个你亲手搭建或改进监控的例子吗？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "",
+            "problem": "整体篇幅过短，项目经历仅两条要点，缺少项目背景、时间、团队规模、技术栈使用细节，信息密度不足以支撑筛选。",
+            "suggestion": "补充项目时间、团队规模、服务规模等上下文，按“背景—职责—动作—结果”四段式重写项目条目，控制在 1 页内但信息完整。",
+            "likely_question": "这个检索服务是课程项目、实习项目还是公司项目？团队几个人？"
+          },
+          {
+            "category": "structure",
+            "severity": "low",
+            "quote": "Go、Gin",
+            "problem": "专业技能栏仅列两个词，无熟练度区分、无测试/可观测性工具链，也未体现与平台工程相关的工程能力（如 CI、容器、监控）。",
+            "suggestion": "技能分层次列出：语言、框架、测试工具、可观测性工具，并只写真实掌握的；对不掌握的不要罗列。",
+            "likely_question": "除了 Go 和 Gin，你平时用什么工具做测试和监控？"
+          }
+        ],
+        "strengths": [
+          "技术栈与岗位方向一致：简历明确写有“Go / Gin”，并定位“平台工程岗位”，语言层面与后端平台类岗位匹配。",
+          "有测试相关动作：项目中写明“编写功能测试”，与 JD 职责“建设服务测试”存在初步交集。",
+          "有服务开发经历：写明“参与检索服务开发，使用 Go 和 Gin 实现接口”，具备后端接口开发的实践基础。",
+          "教育背景为计算机科学硕士，具备岗位所需的基础学科背景。"
+        ],
+        "coverage_rate": 0.25,
+        "fit": "weak"
+      },
+      "decisions": [
+        {
+          "reviewer": "Codex",
+          "reviewer_type": "ai",
+          "reviewed_at": "2026-11-23",
+          "independent_human_review": false,
+          "blinding": "arm_labels_hidden_prior_context_available",
+          "rubric_version": "pilot-ai-v2",
+          "round": 1,
+          "accepted_issue_indexes": [],
+          "confirmed_facts": [],
+          "final_confirmed": true,
+          "document_hash": "a97864d8b1f5181f1bcbb3048c02be292dc1f917305f8c8cbda1ec2b38cc9d97",
+          "authorization": "user requested AI substitute review and continued execution",
+          "issue_decisions": [
+            {
+              "index": 0,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 1,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 2,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 3,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 4,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 5,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 6,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 7,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            },
+            {
+              "index": 8,
+              "action": "retain_gap_no_new_facts",
+              "reason": "??????????????????????????????"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt_hash": "8c4af0946f804d85f2b1701a70ea72182fde48780ac93741395fb621acffc510",
+  "status": "done",
+  "human_confirmation": false,
+  "protocol_version": 2,
+  "stop_reason": "ai_review_confirmed",
+  "seconds": 13.469000000040978,
+  "model_calls": 4,
+  "confirmed_facts": [],
+  "ai_confirmation": true,
+  "confirmation_source": "ai"
+}

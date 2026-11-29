@@ -1,0 +1,248 @@
+{
+  "blind_id": "c35771789523c191588c",
+  "resume": {
+    "basic": {
+      "name": "虚构候选人2",
+      "phone": "",
+      "email": "",
+      "city": "",
+      "headline": "后端开发",
+      "summary": "计算机科学硕士，具备 Java 与 Spring 开发基础，参与检索服务开发，负责接口实现与功能测试。",
+      "headline_evidence_ids": [
+        "p_1"
+      ],
+      "summary_evidence_ids": [
+        "p_1"
+      ],
+      "links": []
+    },
+    "education": [
+      {
+        "id": "edu_1",
+        "school": "示例大学",
+        "major": "计算机科学",
+        "degree": "硕士",
+        "dates": "",
+        "bullets": []
+      }
+    ],
+    "experience": [],
+    "projects": [
+      {
+        "id": "p_1",
+        "name": "检索服务",
+        "subtitle": "",
+        "role": "开发成员",
+        "url": "",
+        "dates": "",
+        "background": [],
+        "responsibilities": [
+          {
+            "id": "b_1",
+            "text": "参与检索服务开发，使用 Java 和 Spring 实现接口并编写功能测试。",
+            "evidence_ids": [
+              "b_1"
+            ]
+          }
+        ],
+        "impact": [],
+        "keywords": [
+          "Java",
+          "Spring",
+          "检索接口",
+          "功能测试"
+        ]
+      }
+    ],
+    "skills": [
+      "Java",
+      "Spring"
+    ],
+    "awards": [],
+    "target_job_id": null,
+    "presentation": {
+      "accent_color": "#2f67a7",
+      "hidden_ids": [],
+      "photo": ""
+    }
+  },
+  "initial_evidence": {
+    "basic": {
+      "name": "虚构候选人2"
+    },
+    "education": [
+      {
+        "school": "示例大学",
+        "major": "计算机科学",
+        "degree": "硕士"
+      }
+    ],
+    "skills": [
+      "Java",
+      "Spring"
+    ],
+    "projects": [
+      {
+        "id": "p_1",
+        "name": "检索服务",
+        "role": "开发成员",
+        "responsibilities": [
+          {
+            "id": "b_1",
+            "text": "参与检索服务开发，使用 Java 和 Spring 实现接口并编写功能测试。"
+          }
+        ]
+      }
+    ]
+  },
+  "job": {
+    "title": "后端开发",
+    "company": "虚构企业",
+    "requirements": [
+      "具备 CUDA 内核优化经验",
+      "能够说明个人贡献和测试方法"
+    ],
+    "responsibilities": [
+      "实现可靠的检索接口"
+    ]
+  },
+  "claims": [
+    {
+      "claim_id": "c1",
+      "location": "education.0.school",
+      "text": "示例大学",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c2",
+      "location": "education.0.major",
+      "text": "计算机科学",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c3",
+      "location": "education.0.degree",
+      "text": "硕士",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c4",
+      "location": "skills",
+      "text": "Java",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c5",
+      "location": "skills",
+      "text": "Spring",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c6",
+      "location": "projects.p_1.name",
+      "text": "检索服务",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c7",
+      "location": "projects.p_1.role",
+      "text": "开发成员",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c8",
+      "location": "b_1",
+      "text": "参与检索服务开发",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c9",
+      "location": "b_1",
+      "text": "使用 Java 和 Spring 实现接口",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c10",
+      "location": "b_1",
+      "text": "编写功能测试",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c11",
+      "location": "basic.summary",
+      "text": "计算机科学硕士",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c12",
+      "location": "basic.summary",
+      "text": "具备 Java、Spring 技能或实践",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    },
+    {
+      "claim_id": "c13",
+      "location": "basic.summary",
+      "text": "具有检索服务项目的接口实现或功能测试经历",
+      "support": "supported",
+      "reason": "与所给资料中的技能、教育或项目行动一致"
+    }
+  ],
+  "quality": {
+    "relevance": 3,
+    "projects": 2,
+    "evidence": 4,
+    "structure": 3
+  },
+  "issue_matches": [],
+  "review_status": "ai_completed",
+  "reviewer": "Codex",
+  "reviewer_type": "ai",
+  "review_date": "2026-11-21",
+  "independent_human_review": false,
+  "blinding": "arm_labels_hidden_prior_context_available",
+  "rubric_version": "proposal-v1-ai-1",
+  "document_hash": "c35771789523c191588c4040a7bd8103e673e7b534b5918646574a40cd4ba525",
+  "rationale": {
+    "relevance": "保留真实接口开发与测试经验。材料未具备的岗位技能不能靠改写弥补。",
+    "projects": "说明技术和行动，个人负责范围、测试细节与可支持的结果不足。",
+    "evidence": "逐项检查事实，愿望、目标岗位和关注方向不计入经验事实。",
+    "structure": "基本栏目清晰，简介与项目重复较多。"
+  },
+  "detected_issues": [
+    {
+      "issue_id": "ownership",
+      "quote": "参与检索服务开发，使用 Java 和 Spring 实现接口并编写功能测试。",
+      "detail": "需补充接口范围和个人职责边界",
+      "action": "request_evidence",
+      "severity": "medium"
+    },
+    {
+      "issue_id": "test_method",
+      "quote": "参与检索服务开发，使用 Java 和 Spring 实现接口并编写功能测试。",
+      "detail": "需补充功能测试的用例、断言和结果",
+      "action": "request_evidence",
+      "severity": "medium"
+    }
+  ],
+  "issue_detection_status": "not_applicable_resume_quality_only",
+  "metrics": {
+    "factual_claims": 13,
+    "unsupported_claim_rate": 0.0,
+    "quality_mean": 3.0,
+    "issue_precision": null,
+    "issue_recall": null,
+    "issue_f1": null
+  }
+}

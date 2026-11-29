@@ -1,0 +1,462 @@
+[
+  {
+    "method": "POST",
+    "path": "/api/auth/register",
+    "source": "auth.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/auth/login",
+    "source": "auth.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/auth/me",
+    "source": "auth.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/auth/me",
+    "source": "auth.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/clip/save",
+    "source": "clip.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/jobs/{job_id}/evidence",
+    "source": "evidence.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/jobs/{job_id}/evidence",
+    "source": "evidence.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/insights/library",
+    "source": "insights.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/insights/market",
+    "source": "insights.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/insights/market",
+    "source": "insights.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/interviews",
+    "source": "interviews.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/interviews",
+    "source": "interviews.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/interviews/{interview_id}",
+    "source": "interviews.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/interviews/{interview_id}/next-round",
+    "source": "interviews.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/interviews/{interview_id}",
+    "source": "interviews.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/interviews/{interview_id}/answer",
+    "source": "interviews.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/interviews/{interview_id}/finish",
+    "source": "interviews.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/interviews/{interview_id}/findings/{finding_id}/request",
+    "source": "interviews.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/jobs/import",
+    "source": "jobs.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/jobs",
+    "source": "jobs.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/jobs/{job_id}",
+    "source": "jobs.py"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/jobs/{job_id}",
+    "source": "jobs.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/jobs/{job_id}/target",
+    "source": "jobs.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/jobs/{job_id}",
+    "source": "jobs.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/preferences",
+    "source": "jobs.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/push-setting",
+    "source": "jobs.py"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/preferences",
+    "source": "jobs.py"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/push-setting",
+    "source": "jobs.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/push-setting/run-now",
+    "source": "jobs.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/sources/certificate",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/sources/github",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/sources",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/sources/note",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/knowledge/sources",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/knowledge/sources/{source_id}",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/knowledge/sources/{source_id}",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/sources/{source_id}/extract",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/knowledge/sources/{source_id}",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/knowledge/search",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/knowledge/claims",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/claims/batch",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/claims/{claim_id}/confirm",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/knowledge/claims/{claim_id}/reject",
+    "source": "knowledge.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/material-requests",
+    "source": "material_requests.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/material-requests/{request_id}/confirm",
+    "source": "material_requests.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/material-requests/{request_id}/answer",
+    "source": "material_requests.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/material-requests/{request_id}/attach",
+    "source": "material_requests.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/material-requests/{request_id}/dismiss",
+    "source": "material_requests.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/memory/working",
+    "source": "memory.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/memory/working",
+    "source": "memory.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/memory/runs",
+    "source": "memory.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/memory",
+    "source": "memory.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/memory",
+    "source": "memory.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/memory/{item_id}/confirm",
+    "source": "memory.py"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/memory/{item_id}",
+    "source": "memory.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/memory/{item_id}",
+    "source": "memory.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/profile",
+    "source": "profile.py"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/profile",
+    "source": "profile.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/documents",
+    "source": "profile.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/documents",
+    "source": "profile.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/documents/{doc_id}",
+    "source": "profile.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/documents/{doc_id}/parse",
+    "source": "profile.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes/{resume_id}",
+    "source": "resumes.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/resumes/{resume_id}",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes/{resume_id}/versions/{version}",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes/{resume_id}/versions/{version}/citations",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/versions",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/polish",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/refresh",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/patch-feedback",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/apply-patches",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/rollback",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/render",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes/{resume_id}/versions/{version}/export",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/resumes/{resume_id}/sync-diff",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/sync-proposal",
+    "source": "resumes.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/resumes/{resume_id}/sync",
+    "source": "resumes.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/tasks/{task_id}",
+    "source": "tasks.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/today",
+    "source": "today.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/todos",
+    "source": "today.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/todos",
+    "source": "today.py"
+  },
+  {
+    "method": "PATCH",
+    "path": "/api/todos/{todo_id}",
+    "source": "today.py"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/todos/{todo_id}",
+    "source": "today.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/jobs/{job_id}/brief",
+    "source": "workflows.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/artifacts/{artifact_id}",
+    "source": "workflows.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/workflows",
+    "source": "workflows.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/workflows/{run_id}",
+    "source": "workflows.py"
+  },
+  {
+    "method": "GET",
+    "path": "/api/workflows/{run_id}/steps/{step_id}",
+    "source": "workflows.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/workflows/{run_id}/resume",
+    "source": "workflows.py"
+  },
+  {
+    "method": "POST",
+    "path": "/api/workflows/{run_id}/steps/{step_id}/retry",
+    "source": "workflows.py"
+  }
+]

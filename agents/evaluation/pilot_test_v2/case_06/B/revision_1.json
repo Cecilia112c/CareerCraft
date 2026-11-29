@@ -1,0 +1,65 @@
+{
+  "basic": {
+    "name": "虚构候选人3",
+    "phone": "",
+    "email": "",
+    "city": "",
+    "headline": "平台工程方向候选人",
+    "summary": "具备 TypeScript 与 Vue 开发经验，在检索服务中承担接口实现与功能测试工作，关注服务测试实践。",
+    "headline_evidence_ids": [
+      "b_2"
+    ],
+    "summary_evidence_ids": [
+      "b_2"
+    ],
+    "links": []
+  },
+  "education": [
+    {
+      "id": "",
+      "school": "示例大学",
+      "major": "计算机科学",
+      "degree": "硕士",
+      "dates": "",
+      "bullets": []
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "id": "p_2",
+      "name": "检索服务",
+      "subtitle": "",
+      "role": "开发成员",
+      "url": "",
+      "dates": "",
+      "background": [],
+      "responsibilities": [
+        {
+          "id": "b_2",
+          "text": "参与检索服务开发，使用 TypeScript 和 Vue 实现接口并编写功能测试。",
+          "evidence_ids": [
+            "b_2"
+          ]
+        }
+      ],
+      "impact": [],
+      "keywords": [
+        "TypeScript",
+        "Vue",
+        "功能测试"
+      ]
+    }
+  ],
+  "skills": [
+    "TypeScript",
+    "Vue"
+  ],
+  "awards": [],
+  "target_job_id": null,
+  "presentation": {
+    "accent_color": "#2f67a7",
+    "hidden_ids": [],
+    "photo": ""
+  }
+}

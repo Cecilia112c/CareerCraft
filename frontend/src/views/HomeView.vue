@@ -3,7 +3,7 @@
     <section class="banner">
       <div class="banner-inner hero">
         <div class="grow">
-          <div class="hello">CAREER DASHBOARD · 你好，{{ auth.user?.username }}</div>
+          <div class="hello">CAREER DASHBOARD · {{ language === 'en' ? 'Hello' : '你好' }}{{ auth.user?.username ? `, ${auth.user.username}` : '' }}</div>
           <h1>让每一份简历，都对准目标职位</h1>
           <div class="sub">完善资料 → 收藏职位 → 生成定向简历 → 模拟面试，四步完成求职准备</div>
           <div class="row mt24">
@@ -133,6 +133,7 @@
 </template>
 
 <script setup lang="ts">
+import { language } from '@/i18n'
 import { computed, onMounted, ref } from 'vue'
 import { useAuth } from '@/stores/auth'
 import { api } from '@/api'
@@ -272,7 +273,8 @@ onMounted(async () => {
 .step-no { color: var(--cc-primary); font-size: 28px; font-weight: 700; font-family: Inter, Arial, sans-serif; }
 .step-title { margin: var(--sp-1) 0; font-size: var(--fs-md); font-weight: 600; }
 
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); }
+.grid > .card { min-width: 0; }
 .grid .card + .card { margin-top: 0; }
 .span2 { grid-column: span 2; }
 .span3 { grid-column: span 3; }
@@ -281,10 +283,10 @@ onMounted(async () => {
 .line + .line { border-top: 1px solid var(--cc-border-light); }
 .line:hover { background: var(--cc-bg-2); }
 .line-title { font-size: var(--fs-md); font-weight: 500; flex: 1; min-width: 0; }
-.resume-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-3); }
-.resume { padding: var(--sp-4); border: 1px solid #dce9fb; border-radius: var(--cc-radius-sm); cursor: pointer; background: rgba(241,247,255,.8); }
+.resume-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-3); }
+.resume { min-width: 0; padding: var(--sp-4); border: 1px solid #dce9fb; border-radius: var(--cc-radius-sm); cursor: pointer; background: rgba(241,247,255,.8); }
 .resume:hover { border-color: var(--cc-primary-border); background: var(--cc-card); }
-.resume-title { font-weight: 600; }
+.resume-title { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
 .todo-line { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid #e1ebf8; }
 .todo-line b { font-size: 13px; font-weight: 600; }
 .todo-done { opacity: .55; text-decoration: line-through; }

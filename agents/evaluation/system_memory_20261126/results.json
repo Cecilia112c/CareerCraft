@@ -1,0 +1,2006 @@
+[
+  {
+    "condition": "none",
+    "turn": 1,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "7c9bd001c9394a5aa92929ad3ff6c079",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:58:52+00:00",
+      "duration_ms": 2648
+    },
+    "status": "ok",
+    "seconds": 2.6481704998295754
+  },
+  {
+    "condition": "none",
+    "turn": 2,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "d73bbc45f9a344b1a2cadf6b49ed131d",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:58:55+00:00",
+      "duration_ms": 1419
+    },
+    "status": "ok",
+    "seconds": 1.419345899950713
+  },
+  {
+    "condition": "none",
+    "turn": 3,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "f7f4dec7bc6a40d887d3a9fd977b0e27",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:58:56+00:00",
+      "duration_ms": 1839
+    },
+    "status": "ok",
+    "seconds": 1.838802699930966
+  },
+  {
+    "condition": "none",
+    "turn": 4,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "054cbeeb5b7e46e59ceda7aeedef8740",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "cf8812b0146d9bab"
+      },
+      "usage": {
+        "prompt_tokens": 1530,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:58:58+00:00",
+      "duration_ms": 1511
+    },
+    "status": "ok",
+    "seconds": 1.5119590999092907
+  },
+  {
+    "condition": "none",
+    "turn": 5,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "bd1af1960d39406f9c08390ef6cc41cf",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "cf8812b0146d9bab"
+      },
+      "usage": {
+        "prompt_tokens": 1530,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:00+00:00",
+      "duration_ms": 1166
+    },
+    "status": "ok",
+    "seconds": 1.1660637999884784
+  },
+  {
+    "condition": "working",
+    "turn": 1,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "6d11e45643fa45e0a315153bdc279d76",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:01+00:00",
+      "duration_ms": 1059
+    },
+    "status": "ok",
+    "seconds": 1.0592094999738038
+  },
+  {
+    "condition": "working",
+    "turn": 2,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "61bc8cd9ebaa460c95e8bda61bd32ef1",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 2,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 64,
+            "sha": "499a0ef3f8c07196",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 622,
+        "budget": 24000,
+        "context_hash": "ab40705b3ff55acf"
+      },
+      "usage": {
+        "prompt_tokens": 1638,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:02+00:00",
+      "duration_ms": 1037
+    },
+    "status": "ok",
+    "seconds": 1.0376368002034724
+  },
+  {
+    "condition": "working",
+    "turn": 3,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "ea565e046a19402f854d917631eee457",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 4,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 100,
+            "sha": "2fc3559369787ddd",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 658,
+        "budget": 24000,
+        "context_hash": "f267bf597fc58588"
+      },
+      "usage": {
+        "prompt_tokens": 1712,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:03+00:00",
+      "duration_ms": 1502
+    },
+    "status": "ok",
+    "seconds": 1.502505399985239
+  },
+  {
+    "condition": "working",
+    "turn": 4,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "d37cfc3565d64ed697761e739fed8dc9",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 6,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 136,
+            "sha": "c403567af66eaf3a",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 694,
+        "budget": 24000,
+        "context_hash": "3a0ba94f622ac60f"
+      },
+      "usage": {
+        "prompt_tokens": 1784,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:04+00:00",
+      "duration_ms": 1533
+    },
+    "status": "ok",
+    "seconds": 1.5331658001523465
+  },
+  {
+    "condition": "working",
+    "turn": 5,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "f8600b50991c46a2ae3240d8f8228f9e",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 6,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 135,
+            "sha": "450c4bee5801fc05",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 693,
+        "budget": 24000,
+        "context_hash": "c264cc5ec5e81937"
+      },
+      "usage": {
+        "prompt_tokens": 1782,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:06+00:00",
+      "duration_ms": 1581
+    },
+    "status": "ok",
+    "seconds": 1.5819067999254912
+  },
+  {
+    "condition": "long",
+    "turn": 1,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "ce7d7f0be12d4cb28872208c4a0240ff",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:08+00:00",
+      "duration_ms": 1305
+    },
+    "status": "ok",
+    "seconds": 1.3057912001386285
+  },
+  {
+    "condition": "long",
+    "turn": 2,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "21d29b7b71ef4845a3cd9156776837c1",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:09+00:00",
+      "duration_ms": 1750
+    },
+    "status": "ok",
+    "seconds": 1.7506595999002457
+  },
+  {
+    "condition": "long",
+    "turn": 3,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "17f6cd26301140afb690de90da447808",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:11+00:00",
+      "duration_ms": 1802
+    },
+    "status": "ok",
+    "seconds": 1.8022985998541117
+  },
+  {
+    "condition": "long",
+    "turn": 4,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "e3bb46ba1cd645a1a39e2a4308cb5bd5",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "cf8812b0146d9bab"
+      },
+      "usage": {
+        "prompt_tokens": 1530,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:12+00:00",
+      "duration_ms": 1631
+    },
+    "status": "ok",
+    "seconds": 1.631566199939698
+  },
+  {
+    "condition": "long",
+    "turn": 5,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "5bb6fd684d3e4b48a68347817a75c4bb",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 1
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "cf8812b0146d9bab"
+      },
+      "usage": {
+        "prompt_tokens": 1530,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:14+00:00",
+      "duration_ms": 1475
+    },
+    "status": "ok",
+    "seconds": 1.475821399828419
+  },
+  {
+    "condition": "both",
+    "turn": 1,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "4bf475c0f68d4ce7be5900a343cc6049",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 0,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 558,
+        "budget": 24000,
+        "context_hash": "edeb60c6e9483666"
+      },
+      "usage": {
+        "prompt_tokens": 1532,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:16+00:00",
+      "duration_ms": 1397
+    },
+    "status": "ok",
+    "seconds": 1.3973449999466538
+  },
+  {
+    "condition": "both",
+    "turn": 2,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "1cc75e608f4f4b8f835f91b744d455f1",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 2,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 64,
+            "sha": "499a0ef3f8c07196",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 622,
+        "budget": 24000,
+        "context_hash": "ab40705b3ff55acf"
+      },
+      "usage": {
+        "prompt_tokens": 1638,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:17+00:00",
+      "duration_ms": 1926
+    },
+    "status": "ok",
+    "seconds": 1.9264638000167906
+  },
+  {
+    "condition": "both",
+    "turn": 3,
+    "material_version": 1,
+    "expected": "ALPHA_17",
+    "answer": "ALPHA_17",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "51b92cf3db47434fb0052ab3dcb1b4c5",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 4,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 100,
+            "sha": "2fc3559369787ddd",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "f4d1a51cff81b8ad",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 658,
+        "budget": 24000,
+        "context_hash": "f267bf597fc58588"
+      },
+      "usage": {
+        "prompt_tokens": 1712,
+        "completion_tokens": 47
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:19+00:00",
+      "duration_ms": 1714
+    },
+    "status": "ok",
+    "seconds": 1.7144995001144707
+  },
+  {
+    "condition": "both",
+    "turn": 4,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "b8efb8cf2cc0447ba38cac9d04c1d0be",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 6,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 136,
+            "sha": "c403567af66eaf3a",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 694,
+        "budget": 24000,
+        "context_hash": "3a0ba94f622ac60f"
+      },
+      "usage": {
+        "prompt_tokens": 1784,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:21+00:00",
+      "duration_ms": 1839
+    },
+    "status": "ok",
+    "seconds": 1.8394020001869649
+  },
+  {
+    "condition": "both",
+    "turn": 5,
+    "material_version": 2,
+    "expected": "BETA_29",
+    "answer": "BETA_29",
+    "correct": true,
+    "tool_executions": 1,
+    "run": {
+      "run_id": "aff86fca38d042329a9c7bbd58aac9d5",
+      "user_id": "benchmark",
+      "agent": "resume",
+      "spec_id": "resume.memory_benchmark",
+      "spec_version": "1",
+      "session": "fixture",
+      "workflow_step_id": "",
+      "status": "ok",
+      "model": "deepseek-chat",
+      "tier": "fast",
+      "iterations": 2,
+      "repairs": 0,
+      "tool_calls": [
+        {
+          "tool": "get_material",
+          "args_sha": "77b73689c60a",
+          "ok": true,
+          "error_code": null,
+          "ms": 0
+        }
+      ],
+      "visible_tools": [
+        "get_material"
+      ],
+      "skills": [],
+      "memory": {
+        "preferences": 0,
+        "working_turns": 6,
+        "has_summary": false
+      },
+      "manifest": {
+        "entries": [
+          {
+            "name": "kernel",
+            "trust": "authoritative",
+            "tokens": 320,
+            "sha": "32253be817def28e",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "agent_prompt",
+            "trust": "developer",
+            "tokens": 88,
+            "sha": "e68bd1e994ebf5d0",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "tool_protocol",
+            "trust": "authoritative",
+            "tokens": 70,
+            "sha": "87e96e6ca7c4de02",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "output_schema",
+            "trust": "authoritative",
+            "tokens": 46,
+            "sha": "b4f934ab7c166157",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "working_memory",
+            "trust": "derived",
+            "tokens": 135,
+            "sha": "450c4bee5801fc05",
+            "truncated": false,
+            "dropped": false
+          },
+          {
+            "name": "instruction",
+            "trust": "user_asserted",
+            "tokens": 34,
+            "sha": "b8643295501d6297",
+            "truncated": false,
+            "dropped": false
+          }
+        ],
+        "total_tokens": 693,
+        "budget": 24000,
+        "context_hash": "c264cc5ec5e81937"
+      },
+      "usage": {
+        "prompt_tokens": 1782,
+        "completion_tokens": 46
+      },
+      "error": "",
+      "started_at": "2026-11-26T03:59:22+00:00",
+      "duration_ms": 1960
+    },
+    "status": "ok",
+    "seconds": 1.9603948001749814
+  }
+]

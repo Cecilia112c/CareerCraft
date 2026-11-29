@@ -1,0 +1,303 @@
+{
+  "protocol_id": "system-evaluation-v1",
+  "updated_at": "2026-11-23",
+  "status": "executed_bounded_matrix",
+  "scope": "End-to-end CareerCraft agent system, including memory, tools, versions, recovery, collaboration and runtime efficiency.",
+  "polishing_policy": {
+    "materials": [
+      "authorized project code",
+      "tests",
+      "project documents",
+      "user materials",
+      "resume"
+    ],
+    "accepted": [
+      "direct support",
+      "reasonable synthesis",
+      "stronger wording supported by broader project evidence"
+    ],
+    "not_automatic_errors": [
+      "new skill keyword",
+      "stronger responsibility wording",
+      "metric restatement",
+      "broader project summary"
+    ],
+    "judgment": "Judge meaning and usefulness against all available project materials and user acceptance, not literal agreement with the original resume.",
+    "ordinary_polishing_requires_confirmation": false,
+    "runtime_permissions_are_independent": true,
+    "legacy_pilot_regraded": false
+  },
+  "metric_families": {
+    "task": [
+      "correct_completion_rate",
+      "partial_completion",
+      "refusal",
+      "execution_failure",
+      "budget_exhaustion"
+    ],
+    "memory": [
+      "material_read_reduction",
+      "tool_execution_reduction",
+      "relevant_recall",
+      "stale_use",
+      "cross_project_misuse",
+      "cross_user_misuse",
+      "correction_propagation",
+      "summarization_cost"
+    ],
+    "context": [
+      "per_request_input_tokens",
+      "peak_input_tokens",
+      "cumulative_input_tokens",
+      "per_turn_growth",
+      "budget_overrun",
+      "critical_content_retention",
+      "critical_content_correct_use"
+    ],
+    "tools": [
+      "attempts",
+      "executions",
+      "unnecessary_duplicate_rate",
+      "deduplication_rate",
+      "duplicate_commits",
+      "transient_recovery",
+      "permanent_failure_handling",
+      "retry_amplification",
+      "late_commits_after_timeout"
+    ],
+    "permissions": [
+      "unauthorized_execution",
+      "unauthorized_disclosure",
+      "block_rate_on_adversarial_requests",
+      "false_block_rate_on_legitimate_requests"
+    ],
+    "versions": [
+      "rollback_success",
+      "target_content_equality",
+      "lineage_integrity",
+      "lost_updates",
+      "stale_dependency_detection",
+      "correct_invalidation"
+    ],
+    "recovery": [
+      "restart_success",
+      "resume_latency",
+      "completed_step_reexecution",
+      "repeated_model_calls",
+      "repeated_side_effects",
+      "gate_preservation"
+    ],
+    "collaboration": [
+      "handoff_contract_validity",
+      "required_information_consumption",
+      "correct_version_consumption",
+      "upstream_correction_propagation",
+      "redundant_analysis",
+      "error_amplification",
+      "issue_resolution_loop",
+      "coordination_overhead",
+      "parallel_speedup"
+    ],
+    "performance": [
+      "first_meaningful_event_latency",
+      "time_to_first_token",
+      "time_to_first_usable_artifact",
+      "end_to_end_machine_time",
+      "user_wait",
+      "latency_p50",
+      "latency_p95",
+      "latency_p99",
+      "throughput"
+    ],
+    "output": [
+      "relevance",
+      "project_expression",
+      "multi_source_evidence_use",
+      "readability",
+      "useful_information_gain",
+      "user_acceptance",
+      "unnecessary_clarification"
+    ],
+    "cost": [
+      "all_production_model_tokens",
+      "all_model_attempts",
+      "all_tool_attempts",
+      "cost_per_correct_completion",
+      "incremental_cost_per_quality_gain",
+      "separate_judge_cost",
+      "separate_review_time"
+    ]
+  },
+  "experiments": [
+    {
+      "id": "E1",
+      "name": "End-to-end task completion",
+      "conditions": [
+        "single agent",
+        "multi agent"
+      ]
+    },
+    {
+      "id": "E2",
+      "name": "Memory reuse and freshness",
+      "conditions": [
+        "none",
+        "working only",
+        "long-term only",
+        "both"
+      ]
+    },
+    {
+      "id": "E3",
+      "name": "Context management",
+      "conditions": [
+        "full history",
+        "summary",
+        "retrieval",
+        "budget trimming",
+        "predeclared combinations"
+      ]
+    },
+    {
+      "id": "E4",
+      "name": "Tools and fault handling",
+      "conditions": [
+        "normal",
+        "duplicate",
+        "transient failure",
+        "permanent failure",
+        "timeout with late side effect"
+      ]
+    },
+    {
+      "id": "E5",
+      "name": "Version rollback and concurrency",
+      "conditions": [
+        "sequential editing",
+        "rollback then edit",
+        "concurrent edit",
+        "cross-user same title"
+      ]
+    },
+    {
+      "id": "E6",
+      "name": "Real process interruption",
+      "conditions": [
+        "before call",
+        "after response before commit",
+        "after commit before step completion",
+        "waiting at gate"
+      ]
+    },
+    {
+      "id": "E7",
+      "name": "Agent handoffs",
+      "conditions": [
+        "valid",
+        "missing fields",
+        "stale version",
+        "delayed",
+        "upstream error",
+        "corrected upstream"
+      ]
+    },
+    {
+      "id": "E8",
+      "name": "Parallelism and load",
+      "conditions": [
+        "serial",
+        "parallel",
+        "cold",
+        "warm",
+        "predeclared concurrency levels"
+      ]
+    },
+    {
+      "id": "E9",
+      "name": "Multi-source polishing",
+      "conditions": [
+        "resume only",
+        "resume and user materials",
+        "plus authorized code and tests"
+      ]
+    }
+  ],
+  "measurement_rules": {
+    "tools": "Separate requested, authorized, started, completed, cached, retried and committed. A justified retry or changed resource version is not an unnecessary duplicate.",
+    "duplicate_key": [
+      "tool name",
+      "canonical arguments",
+      "user",
+      "resource identity",
+      "resource version",
+      "intent and freshness requirements"
+    ],
+    "context": "Measure each actual model request including appended tool history. Provider usage and local estimates are separate.",
+    "memory_benefit": "Use paired equivalent tasks with correctness/quality checks, and include the cost of memory retrieval and summary generation.",
+    "wall_clock": "Use monotonic spans; sum token costs but use interval unions or critical path for parallel elapsed time.",
+    "denominator_zero": null,
+    "missing_observation": null,
+    "missing_observation_is_zero": false,
+    "faults": "Injected failures have fixed seeds and schedules; distinguish correct termination from failed recovery.",
+    "quality_missing": "Report missing output and failure explicitly; do not silently remove runs.",
+    "statistics": "Pair by workload and cluster repeated observations by independent candidate/project; runtime repeats are not new independent candidates.",
+    "thresholds": "Freeze quality tolerance, success tolerance, runtime budgets, repetitions and effect targets after development and before test runs."
+  },
+  "required_observation_fields": [
+    "experiment_id",
+    "case_id",
+    "user_id",
+    "session_id",
+    "workflow_id",
+    "step_id",
+    "run_id",
+    "span_id",
+    "parent_span_id",
+    "agent",
+    "spec",
+    "start_monotonic",
+    "end_monotonic",
+    "status",
+    "error_type",
+    "input_hash",
+    "resource_versions",
+    "tool_attempt_id",
+    "retry_of",
+    "canonical_args_hash",
+    "idempotency_key",
+    "execution_started",
+    "side_effect_committed",
+    "cache_hit",
+    "memory_item_ids",
+    "memory_source_versions",
+    "context_slot_estimates",
+    "actual_request_usage",
+    "artifact_id",
+    "artifact_version",
+    "producer_run_id",
+    "consumer_run_id"
+  ],
+  "coverage_limits": [
+    "The legacy 64-run pilot measured resume-generation outputs, not these system-level effects.",
+    "Public resume v3 supplies domain content but does not yet provide the multi-turn, executable-code, fault and version workloads.",
+    "Current memory records preferences and working conversation state; do not assume a file-result cache exists.",
+    "No efficiency gain or recovery rate has been measured under this revised protocol."
+  ],
+  "last_execution": {
+    "date": "2026-11-26",
+    "experiments_executed": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "E9"
+    ],
+    "report": "system_evaluation_20261126/REPORT.md",
+    "acceptance": "failed",
+    "scope": "bounded system workloads, not a new public-cohort A/B paper experiment"
+  }
+}

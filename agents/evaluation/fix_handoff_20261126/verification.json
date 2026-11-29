@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-26",
+  "scope": [
+    "version concurrency",
+    "agent handoff",
+    "tool reliability"
+  ],
+  "tests_passed": 124,
+  "new_tests": 16,
+  "http_concurrent_pairs": 20,
+  "http_expected_statuses": [
+    200,
+    409
+  ],
+  "live_handoff_conditions": 2,
+  "both_markers_visible": true,
+  "initial_request_hashes_changed": true,
+  "existing_business_duplicate_groups_read_only": 0,
+  "runtime_skill_loader_changed": false,
+  "cross_process_exactly_once_claimed": false,
+  "source_sha256": {
+    "backend/app/models.py": "8fe313cf7dbf0f534ab45edfa0e01ab679c60c91be803399026974375f1d5e03",
+    "backend/app/db.py": "8fbcc3d7adeafc318934961adce73dcf282c0034d3fa6a14a6a7b550ff8d04ea",
+    "backend/app/services/resume_ops.py": "66a8adad7570c2887d76f2c370c0f0ed8a6502f629280adc42832635b15ea8f9",
+    "backend/app/services/version_schema.py": "3bc1bf22253b4767a9001f620871b27907a63b2a581865f9877c401f8cfdfaea",
+    "backend/app/services/resume_handoff.py": "041895f9261ed89c205f8bb7bdc1762126ceb3df92f4b79d4c0a9b607af81caf",
+    "backend/app/routers/resumes.py": "41f78bf51cea46e55b073057c45c4aa144b8f7d6ca18a9185253e25675f1845c",
+    "backend/app/workflows/artifacts.py": "88344d4bc711bc408caa54b7b9058b6411d55625ced649d9b669bee0b31d0d3c",
+    "agents/resume_agent/agent.py": "455cdfb38ab54b46554eb3d13ebf5ff29211f3ecfd011c205a697afda70ba908",
+    "agents/harness/tools/execution.py": "fbb3f52f7260476ba9a4090c0a760784415dfdae51678024a4601f64bcdc62cc",
+    "agents/harness/tools/executor.py": "7ca733da014b3540fd1e4067b09306f6e2b5313808297611457067791b4ac140",
+    "agents/harness/tools/base.py": "e79985d3de4240b2bd2c91baabcb2252fd9a119d681332482dfaa2aecce9bb9b",
+    "agents/harness/tools/builtin/memory.py": "fe45c2f6c1122608698ea46649db6efb77bc5e4fa3bbcfaf0f98016f734dd683"
+  }
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "input_hash": "c835391866c852b0d34c6fc2221c5f9da6b099c52262d3619a7c9f2cc6a13066",
+    "message_characters": 1312,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 772,
+      "completion_tokens": 38
+    },
+    "tool_requests": [
+      "get_material"
+    ],
+    "status": "ok",
+    "seconds": 1.665828200057149
+  },
+  {
+    "input_hash": "feae2a75dbf8e52e90b5aae9d6a81c520ba3358f28966d0ffca9776291baa5c1",
+    "message_characters": 1466,
+    "model": "deepseek-chat",
+    "usage": {
+      "prompt_tokens": 874,
+      "completion_tokens": 16
+    },
+    "tool_requests": [],
+    "status": "ok",
+    "seconds": 0.9963559999596328
+  },
+  {
+    "input_hash": "c835391866c852b0d34c6fc2221c5f9da6b099c52262d3619a7c9f2cc6a13066",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 5.509666699916124
+  },
+  {
+    "input_hash": "c835391866c852b0d34c6fc2221c5f9da6b099c52262d3619a7c9f2cc6a13066",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.53632489987649
+  },
+  {
+    "input_hash": "3cb54ede8b1f0d4b044ab9c42f3dfbed2b5689f9d53c5369b354779567422a4e",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.3107591001316905
+  },
+  {
+    "input_hash": "3cb54ede8b1f0d4b044ab9c42f3dfbed2b5689f9d53c5369b354779567422a4e",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.525474600028247
+  },
+  {
+    "input_hash": "32f4d0432499345af1bc0e60e30f6cb972a616664de3cc357e3e69b89e4645a4",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.326020699925721
+  },
+  {
+    "input_hash": "3a25265bb8c868fb940cb9284d47b8f88fee83996c05eb3d67c343e43ae96e21",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.456896299961954
+  },
+  {
+    "input_hash": "3cb54ede8b1f0d4b044ab9c42f3dfbed2b5689f9d53c5369b354779567422a4e",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.427256500115618
+  },
+  {
+    "input_hash": "5047f8a85ba5382b15bc79b3ffbc882d7e317c4dfbcb48082bd067565a8aada0",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.312418600078672
+  },
+  {
+    "input_hash": "5047f8a85ba5382b15bc79b3ffbc882d7e317c4dfbcb48082bd067565a8aada0",
+    "message_characters": 1312,
+    "status": "failed",
+    "error": "ProviderError",
+    "seconds": 7.325420100009069
+  }
+]
